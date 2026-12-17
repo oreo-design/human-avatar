@@ -3,6 +3,7 @@ import { avatars, collections, getAvatar, pickAvatar, avatarUrl, type Avatar } f
 import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
 import { track } from './analytics';
+import { smoothCorners } from './squircle';
 
 const $ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector(sel) as T;
 const $$ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = document) => [...root.querySelectorAll(sel)] as T[];
@@ -318,26 +319,44 @@ const dialog = $<HTMLDialogElement>('#detail');
 const dImg = $<HTMLImageElement>('#detail-img');
 let current: Avatar | null = null;
 
+let dlSize = 1024;
+const sizeButtons = $$<HTMLButtonElement>('.seg [role="radio"]');
+const capital = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+
+function syncDownload() {
+  if (!current) return;
+  const a = $<HTMLAnchorElement>('#download');
+  a.href = local(current, dlSize);
+  a.setAttribute('download', `${current.id}-${dlSize}.webp`);
+  a.textContent = `Download ${dlSize}px`;
+  sizeButtons.forEach((b) => b.setAttribute('aria-checked', String(Number(b.dataset.size) === dlSize)));
+}
+
 function fillDetail(a: Avatar) {
   current = a;
   const col = collections.find((c) => c.id === a.collection)!;
-  dImg.style.setProperty('--bg', a.backdrop);
+  dialog.style.setProperty('--tint', a.backdrop);
+  dialog.style.setProperty('--bg', a.backdrop);
   dImg.style.backgroundImage = `url(${thumbHashToDataURL(Uint8Array.from(atob(a.thumbhash), (c) => c.charCodeAt(0)))})`;
   dImg.src = local(a, 1024);
   dImg.alt = a.alt;
-  $('#detail-collection').textContent = `${col.name} · #${String(a.order).padStart(3, '0')} of ${avatars.length}`;
+  const kicker = $('#detail-collection');
+  kicker.textContent = `${col.name} · ${String(a.order).padStart(3, '0')} / ${avatars.length}`;
+  kicker.title = col.description;
   $('#detail-id').textContent = a.id;
-  $('#detail-desc').textContent = col.description;
+  $('#detail-desc').textContent = `${capital(a.alt)}.`;
   $('#detail-attrs').innerHTML = [
     ['Tone', a.tone],
     ['Light', a.light],
     ['Setting', a.setting],
     ['Backdrop', `<span class="swatch" style="background:${a.backdrop}"></span>${a.backdrop}`],
   ]
-    .map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`)
+    .map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`)
     .join('');
-  $<HTMLAnchorElement>('#download').href = local(a, 1024);
-  $<HTMLAnchorElement>('#download').setAttribute('download', `${a.id}.webp`);
+  $('#detail-sizes').innerHTML = [64, 48, 32, 24]
+    .map((n) => `<figure><img src="${local(a, n * 2 > 128 ? 256 : 128)}" width="${n}" height="${n}" alt=""><figcaption>${n}</figcaption></figure>`)
+    .join('');
+  syncDownload();
 }
 
 function visibleAvatars() {
@@ -349,6 +368,7 @@ const faceOf = (a: Avatar) => tiles.find((t) => t.dataset.id === a.id && !t.hidd
 function openDetail(a: Avatar, from: HTMLElement | null) {
   resetLens();
   if (from) from.style.viewTransitionName = 'detail-face';
+  document.documentElement.classList.add('vt-open');
   withTransition(() => {
     if (from) from.style.viewTransitionName = '';
     dImg.style.viewTransitionName = 'detail-face';
@@ -357,7 +377,10 @@ function openDetail(a: Avatar, from: HTMLElement | null) {
       lenis?.stop();
       dialog.showModal();
     }
-  }).then(() => (dImg.style.viewTransitionName = ''));
+  }).then(() => {
+    dImg.style.viewTransitionName = '';
+    document.documentElement.classList.remove('vt-open');
+  });
   track('avatar_open', { avatar_id: a.id, collection: a.collection });
 }
 
@@ -365,6 +388,7 @@ function closeDetail() {
   if (!dialog.open || !current) return;
   const face = inView(faceOf(current) ?? document.body, 0) ? faceOf(current) : null;
   if (face) dImg.style.viewTransitionName = 'detail-face';
+  document.documentElement.classList.add('vt-close');
   withTransition(() => {
     dImg.style.viewTransitionName = '';
     dialog.close();
@@ -372,6 +396,7 @@ function closeDetail() {
     if (face) face.style.viewTransitionName = 'detail-face';
   }).then(() => {
     if (face) face.style.viewTransitionName = '';
+    document.documentElement.classList.remove('vt-close');
     (faceOf(current!) ?? undefined)?.focus({ preventScroll: true });
   });
 }
@@ -407,8 +432,19 @@ $('#close').addEventListener('click', closeDetail);
 $('#next').addEventListener('click', () => step(1));
 $('#prev').addEventListener('click', () => step(-1));
 $('#copy-id').addEventListener('click', () => current && (copy(current.id, 'ID copied'), track('copy_id', { avatar_id: current.id })));
-$('#copy-url').addEventListener('click', () => current && (copy(avatarUrl(current, { size: 512 }), 'CDN URL copied'), track('copy_url', { avatar_id: current.id })));
-$('#download').addEventListener('click', () => current && track('download', { avatar_id: current.id }));
+$('#copy-url').addEventListener('click', () => current && (copy(avatarUrl(current, { size: dlSize }), 'CDN URL copied'), track('copy_url', { avatar_id: current.id, size: dlSize })));
+sizeButtons.forEach((b) =>
+  b.addEventListener('click', () => {
+    dlSize = Number(b.dataset.size);
+    syncDownload();
+  }),
+);
+$('#download').addEventListener('click', () => current && track('download', { avatar_id: current.id, size: dlSize }));
+
+// smooth corners for browsers without corner-shape (Safari, Firefox)
+const narrow = matchMedia('(max-width: 860px)');
+smoothCorners(dialog, () => (narrow.matches ? [28, 28, 0, 0] : [28, 28, 28, 28]));
+smoothCorners($('.code-panel'), () => [20, 20, 20, 20]);
 
 /* ── seed playground ─────────────────────── */
 const seedInput = $<HTMLInputElement>('#seed-input');

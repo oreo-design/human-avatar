@@ -140,22 +140,38 @@ https://human-avatar.bymona.dev/avatars/…</code></pre>
 
     <dialog id="detail" aria-labelledby="detail-id" data-lenis-prevent>
       <div class="sheet">
-        <div class="portrait"><img id="detail-img" alt="" width="1024" height="1024" /></div>
+        <figure class="portrait"><img id="detail-img" alt="" width="1024" height="1024" /></figure>
         <div class="info">
-          <p class="kicker" id="detail-collection"></p>
+          <header class="info-top">
+            <p class="kicker" id="detail-collection"></p>
+            <button type="button" id="close" class="icon-btn" aria-label="Close">
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none" /></svg>
+            </button>
+          </header>
           <h2 id="detail-id" aria-live="polite"></h2>
           <p id="detail-desc" class="desc"></p>
-          <dl id="detail-attrs"></dl>
-          <div class="actions">
-            <button type="button" id="copy-id" data-track="copy_id">Copy ID</button>
-            <button type="button" id="copy-url" data-track="copy_url">Copy CDN URL</button>
-            <a id="download" download data-track="download">Download 1024px</a>
+          <dl id="detail-attrs" class="spec"></dl>
+          <div class="at-size">
+            <p class="label">At size</p>
+            <div id="detail-sizes" class="sizes"></div>
           </div>
-          <div class="nav">
-            <button type="button" id="prev" aria-label="Previous avatar">←</button>
-            <button type="button" id="next" aria-label="Next avatar">→</button>
-            <button type="button" id="close" aria-label="Close">Close <kbd>esc</kbd></button>
+          <div class="get">
+            <div class="seg" role="radiogroup" aria-label="Download size">
+              <button type="button" role="radio" aria-checked="false" data-size="256">256</button>
+              <button type="button" role="radio" aria-checked="false" data-size="512">512</button>
+              <button type="button" role="radio" aria-checked="true" data-size="1024">1024</button>
+            </div>
+            <div class="actions">
+              <a id="download" class="primary" download data-track="download">Download</a>
+              <button type="button" id="copy-url">Copy URL</button>
+              <button type="button" id="copy-id">Copy ID</button>
+            </div>
           </div>
+          <footer class="info-nav">
+            <button type="button" id="prev">← Previous</button>
+            <span class="hint" aria-hidden="true">← → browse · esc close</span>
+            <button type="button" id="next">Next →</button>
+          </footer>
         </div>
       </div>
     </dialog>
