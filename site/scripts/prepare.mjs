@@ -31,8 +31,8 @@ for (const f of ['geist-sans/Geist-Variable.woff2', 'geist-mono/GeistMono-Variab
 }
 
 // Favicon: one of the library's own faces (Bold collection), chosen because it still
-// reads at 16px — flat yellow ground, dark bob and glasses, frontal.
-const FAVICON_ID = 'bold-12';
+// reads at 16px — flat yellow ground, black hat in profile.
+const FAVICON_ID = 'bold-35';
 const faviconSrc = path.join(root, 'avatars/1024', `${FAVICON_ID}.webp`);
 const circle = (n) => Buffer.from(`<svg width="${n}" height="${n}"><circle cx="${n / 2}" cy="${n / 2}" r="${n / 2}"/></svg>`);
 const roundIcon = (n) => sharp(faviconSrc).resize(n, n, { kernel: 'lanczos3' }).composite([{ input: circle(n), blend: 'dest-in' }]).png({ compressionLevel: 9 }).toBuffer();
