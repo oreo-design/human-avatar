@@ -6,7 +6,7 @@ export const formats = FORMATS;
 export const tones = TONES;
 export const lights = LIGHTS;
 export const settings = SETTINGS;
-export const DEFAULT_BASE_URL = 'https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/';
+export const DEFAULT_BASE_URL = 'https://cdn.jsdelivr.net/gh/oreo-design/human-avatar@1/';
 const byId = new Map(avatars.map((a) => [a.id, a]));
 export function isAvatarId(value) {
     return byId.has(value);

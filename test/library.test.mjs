@@ -54,7 +54,7 @@ test('pickAvatar keeps seeds stable when the pool grows', () => {
 });
 
 test('urls snap to published sizes', () => {
-  assert.equal(avatarUrl('bold-01'), 'https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/avatars/256/bold-01.webp');
+  assert.equal(avatarUrl('bold-01'), 'https://cdn.jsdelivr.net/gh/oreo-design/human-avatar@1/avatars/256/bold-01.webp');
   assert.equal(avatarUrl(getAvatar('bold-01'), { size: 300, format: 'avif', baseUrl: 'https://x.dev' }), 'https://x.dev/avatars/512/bold-01.avif');
   assert.equal(avatarUrl('bold-01', { size: 9999 }).includes('/1024/'), true);
   assert.equal(avatarSrcSet('bold-01', { baseUrl: '/' }), '/avatars/128/bold-01.webp 128w, /avatars/256/bold-01.webp 256w, /avatars/512/bold-01.webp 512w, /avatars/1024/bold-01.webp 1024w');

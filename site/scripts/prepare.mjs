@@ -99,17 +99,17 @@ await fs.writeFile(path.join(pub, 'llms.txt'), `# human-avatar
 
 > ${manifest.avatars.length} synthetic portrait avatars generated with OpenAI's GPT image model, curated into ${manifest.collections.length} collections. CC0 (public domain). No real people are depicted.
 
-- Source: https://github.com/BIAsia/human-avatar
+- Source: https://github.com/oreo-design/human-avatar
 - Manifest (JSON, all metadata): ${SITE_URL}/manifest.json
 - JSON Schema: ${SITE_URL}/schema/manifest.schema.json
-- Image URL pattern: ${SITE_URL}/avatars/{size}/{id}.{format} or https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/avatars/{size}/{id}.{format}
+- Image URL pattern: ${SITE_URL}/avatars/{size}/{id}.{format} or https://cdn.jsdelivr.net/gh/oreo-design/human-avatar@1/avatars/{size}/{id}.{format}
 - Sizes: ${manifest.sizes.join(', ')}. Formats: ${manifest.formats.join(', ')}.
 
 ## Collections
 ${manifest.collections.map((c) => `- ${c.id} (${c.count}): ${c.description}`).join('\n')}
 
 ## Install
-\`npm i github:BIAsia/human-avatar\`
+\`npm i github:oreo-design/human-avatar\`
 
 \`\`\`js
 import { pickAvatar, avatarUrl } from 'human-avatar';

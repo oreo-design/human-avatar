@@ -50,7 +50,7 @@ export declare const formats: readonly AvatarFormat[];
 export declare const tones: readonly Tone[];
 export declare const lights: readonly Light[];
 export declare const settings: readonly Setting[];
-export declare const DEFAULT_BASE_URL = "https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/";
+export declare const DEFAULT_BASE_URL = "https://cdn.jsdelivr.net/gh/oreo-design/human-avatar@1/";
 export declare function isAvatarId(value: string): value is AvatarId;
 export declare function getAvatar(id: AvatarId): Avatar;
 export declare function getAvatar(id: string): Avatar | undefined;

@@ -1,6 +1,6 @@
 {
   "name": "human-avatar",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "200 synthetic portrait avatars generated with OpenAI's GPT image model, curated into five collections. CC0.",
   "keywords": [
     "avatar",
@@ -18,9 +18,9 @@
   "homepage": "https://human-avatar.bymona.dev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/BIAsia/human-avatar.git"
+    "url": "git+https://github.com/oreo-design/human-avatar.git"
   },
-  "bugs": "https://github.com/BIAsia/human-avatar/issues",
+  "bugs": "https://github.com/oreo-design/human-avatar/issues",
   "type": "module",
   "sideEffects": false,
   "exports": {

@@ -57,7 +57,7 @@ export const tones: readonly Tone[] = TONES;
 export const lights: readonly Light[] = LIGHTS;
 export const settings: readonly Setting[] = SETTINGS;
 
-export const DEFAULT_BASE_URL = 'https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/';
+export const DEFAULT_BASE_URL = 'https://cdn.jsdelivr.net/gh/oreo-design/human-avatar@1/';
 
 const byId = new Map<string, Avatar>(avatars.map((a) => [a.id, a]));
 

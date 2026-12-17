@@ -46,7 +46,7 @@ Black and white with sculpted light. For magazines, portfolios and quiet luxury.
 ## Install
 
 ```sh
-npm i github:BIAsia/human-avatar
+npm i github:oreo-design/human-avatar
 ```
 
 The package ships metadata and a tiny API (no images, ~9 kB gzipped). Images load from jsDelivr by default, or from any host that serves the `avatars/` folder.
@@ -75,7 +75,7 @@ getAvatar('editorial-07');
 ### Plain URLs
 
 ```
-https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/avatars/{size}/{id}.{format}
+https://cdn.jsdelivr.net/gh/oreo-design/human-avatar@1/avatars/{size}/{id}.{format}
 https://human-avatar.bymona.dev/avatars/{size}/{id}.{format}
 ```
 

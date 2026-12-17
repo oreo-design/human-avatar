@@ -54,13 +54,13 @@ function prerender(): Plugin {
             keywords: ['avatars', 'AI-generated portraits', 'placeholder avatars', 'CC0', ...manifest.collections.map((c) => c.name)],
             distribution: [
               { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE_URL}/manifest.json` },
-              { '@type': 'DataDownload', encodingFormat: 'application/zip', contentUrl: `https://github.com/BIAsia/human-avatar/archive/refs/tags/v${pkg.version}.zip` },
+              { '@type': 'DataDownload', encodingFormat: 'application/zip', contentUrl: `https://github.com/oreo-design/human-avatar/archive/refs/tags/v${pkg.version}.zip` },
             ],
           },
           {
             '@type': 'SoftwareSourceCode',
             name: 'human-avatar',
-            codeRepository: 'https://github.com/BIAsia/human-avatar',
+            codeRepository: 'https://github.com/oreo-design/human-avatar',
             programmingLanguage: 'TypeScript',
             license: 'https://creativecommons.org/publicdomain/zero/1.0/',
             version: pkg.version,
