@@ -20,12 +20,17 @@ const withTransition = (update: () => void): Promise<void> => {
     update();
     return Promise.resolve();
   }
+  // the progressive blur can't be captured live, so frost the header for the duration
+  document.documentElement.classList.add('vt');
   const vt = doc.startViewTransition(update);
   // a skipped transition (e.g. a newer one started) rejects these; that is expected
   vt.ready.catch(() => {});
   vt.updateCallbackDone.catch(() => {});
   transitioning++;
-  return vt.finished.catch(() => {}).finally(() => transitioning--);
+  return vt.finished.catch(() => {}).finally(() => {
+    transitioning--;
+    if (!transitioning) document.documentElement.classList.remove('vt');
+  });
 };
 
 /* ── smooth scroll ────────────────────────── */
@@ -182,6 +187,10 @@ function tick(now: number) {
     const gx = dx * push;
     const gy = dy * push;
     const gs = 1 + 0.62 * f;
+    const moving =
+      Math.abs(body.x - gx) + Math.abs(body.y - gy) > 0.02 || Math.abs(body.s - gs) > 2e-4 ||
+      Math.abs(body.vx) + Math.abs(body.vy) > 0.05 || Math.abs(body.vs) > 1e-3;
+    if (!moving && f > 0) return; // at rest under a still cursor: no write, no wake-up
     [body.x, body.vx] = spring(body.x, body.vx, gx, HALF_LIFE.tile, dt);
     [body.y, body.vy] = spring(body.y, body.vy, gy, HALF_LIFE.tile, dt);
     [body.s, body.vs] = spring(body.s, body.vs, gs, HALF_LIFE.tile, dt);
@@ -218,7 +227,10 @@ function tick(now: number) {
   if (busy) loop = requestAnimationFrame(tick);
   else {
     last = 0;
-    if (strength.goal === 0) stage.classList.remove('is-live'); // demote layers, drop the backdrop pass
+    if (strength.goal === 0) {
+      stage.classList.remove('is-live'); // demote layers, drop the backdrop pass
+      client = null;
+    }
   }
 }
 const wake = () => (loop ||= requestAnimationFrame(tick));
@@ -257,7 +269,7 @@ function enableLens() {
     wake();
   });
   // smooth scrolling moves the grid under a still cursor; keep the lens tracking it
-  addEventListener('scroll', () => client && wake(), { passive: true });
+  addEventListener('scroll', () => client && (strength.goal || strength.k) && wake(), { passive: true });
 }
 
 /* ── collection filter (View Transitions) ───── */
@@ -439,6 +451,35 @@ $('#people').innerHTML = people
     return `<li><img src="${local(a, 128)}" alt="" width="36" height="36" loading="lazy" style="background:${a.backdrop}"><span>${esc(name)}<small>${esc(seed)} → ${a.id}</small></span></li>`;
   })
   .join('');
+
+/* ── usage: example tabs + copy ───────────── */
+const tabs = $$<HTMLButtonElement>('.code-bar [role="tab"]');
+function selectTab(tab: HTMLButtonElement, focus = false) {
+  tabs.forEach((t) => {
+    const on = t === tab;
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute('aria-controls')!)!.classList.toggle('on', on);
+  });
+  if (focus) tab.focus();
+}
+tabs.forEach((tab, i) => {
+  tab.addEventListener('click', () => {
+    selectTab(tab);
+    track('usage_tab', { tab: tab.textContent ?? '' });
+  });
+  tab.addEventListener('keydown', (e) => {
+    const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!step) return;
+    e.preventDefault();
+    selectTab(tabs[(i + step + tabs.length) % tabs.length]!, true);
+  });
+});
+$('.code-copy').addEventListener('click', () => {
+  const panel = $('.code-stack pre.on');
+  void copy(panel.textContent ?? '', 'Snippet copied');
+  track('copy_snippet', { tab: panel.id });
+});
 
 /* ── boot ───────────────────────────────── */
 const initial = new URL(location.href).searchParams.get('collection');

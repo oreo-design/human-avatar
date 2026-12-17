@@ -8,7 +8,8 @@
     <link rel="canonical" href="%SITE_URL%/" />
     <meta name="theme-color" content="#ffffff" />
     <meta name="color-scheme" content="light" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preload" href="/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin />
@@ -76,22 +77,57 @@
       </section>
 
       <section class="usage" aria-labelledby="usage-title">
-        <h2 id="usage-title">Use it</h2>
-        <div class="cols">
-          <div>
-            <p class="kicker">JavaScript / TypeScript</p>
-<pre><code>import { pickAvatar, avatarUrl } from 'human-avatar';
-
-const avatar = pickAvatar(user.id, { collection: 'everyday' });
-
-&lt;img src={avatarUrl(avatar, { size: 96 })} alt={avatar.alt} /&gt;</code></pre>
+        <div class="usage-copy">
+          <p class="kicker">Install</p>
+          <h2 id="usage-title">Use it<br />anywhere.</h2>
+          <p>A typed, dependency-free API over one JSON manifest. Images ship from jsDelivr, so there is nothing to host.</p>
+          <button class="install" type="button" data-copy="npm i github:BIAsia/human-avatar" data-track="copy_install">
+            <code>npm i github:BIAsia/human-avatar</code><span class="copy-hint" aria-hidden="true">copy</span>
+          </button>
+          <ul class="resources">
+            <li><a href="/manifest.json"><code>manifest.json</code><span>Every avatar, collection and attribute</span><i aria-hidden="true">↗</i></a></li>
+            <li><a href="/schema/manifest.schema.json"><code>JSON Schema</code><span>Validate the manifest (2020-12)</span><i aria-hidden="true">↗</i></a></li>
+            <li><a href="/llms.txt"><code>llms.txt</code><span>A plain-text brief for AI agents</span><i aria-hidden="true">↗</i></a></li>
+            <li><a href="https://github.com/BIAsia/human-avatar#readme" rel="noopener"><code>GitHub</code><span>Source, README and releases</span><i aria-hidden="true">↗</i></a></li>
+          </ul>
+        </div>
+        <div class="code-panel">
+          <div class="code-bar">
+            <div role="tablist" aria-label="Examples">
+              <button role="tab" id="tab-ts" aria-controls="code-ts" aria-selected="true" type="button">TypeScript</button>
+              <button role="tab" id="tab-react" aria-controls="code-react" aria-selected="false" tabindex="-1" type="button">React</button>
+              <button role="tab" id="tab-url" aria-controls="code-url" aria-selected="false" tabindex="-1" type="button">URL</button>
+            </div>
+            <button class="code-copy" type="button" data-track="copy_snippet">Copy</button>
           </div>
-          <div>
-            <p class="kicker">Plain URL</p>
-<pre><code>https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/
-  avatars/{128|256|512|1024}/{id}.{avif|webp}</code></pre>
-            <p class="kicker">Everything else</p>
-            <p class="links"><a href="/manifest.json">manifest.json</a> <a href="/schema/manifest.schema.json">JSON Schema</a> <a href="/llms.txt">llms.txt</a> <a href="https://github.com/BIAsia/human-avatar#readme" rel="noopener">README</a></p>
+          <div class="code-stack">
+<pre id="code-ts" role="tabpanel" aria-labelledby="tab-ts" tabindex="0" class="on"><code><span class="k">import</span> { pickAvatar, avatarUrl } <span class="k">from</span> <span class="s">'human-avatar'</span>;
+
+<span class="k">const</span> avatar = <span class="f">pickAvatar</span>(<span class="s">'ada@example.com'</span>, {
+  collection: <span class="s">'everyday'</span>,
+});
+<span class="c">// → everyday-02, on every device</span>
+
+<span class="f">avatarUrl</span>(avatar, { size: <span class="n">96</span> });
+<span class="c">// → …/avatars/128/everyday-02.webp</span></code></pre>
+<pre id="code-react" role="tabpanel" aria-labelledby="tab-react" tabindex="0"><code><span class="k">function</span> <span class="f">UserAvatar</span>({ user }) {
+  <span class="k">const</span> a = <span class="f">pickAvatar</span>(user.id);
+  <span class="k">return</span> (
+    &lt;<span class="t">img</span> src={<span class="f">avatarUrl</span>(a, { size: <span class="n">48</span> })}
+      srcSet={<span class="f">avatarSrcSet</span>(a)} sizes=<span class="s">"48px"</span>
+      alt={a.alt} style={{ background: a.backdrop }}
+      className=<span class="s">"rounded-full"</span> /&gt;
+  );
+}</code></pre>
+<pre id="code-url" role="tabpanel" aria-labelledby="tab-url" tabindex="0"><code>https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/
+  avatars/<span class="v">{size}</span>/<span class="v">{id}</span>.<span class="v">{format}</span>
+
+<span class="c">size   </span> 128 · 256 · 512 · 1024
+<span class="c">format </span> avif · webp
+<span class="c">id     </span> everyday-02, bold-12, editorial-07 …
+
+<span class="c">// also served from</span>
+https://human-avatar.bymona.dev/avatars/…</code></pre>
           </div>
         </div>
       </section>

@@ -30,11 +30,32 @@ for (const f of ['geist-sans/Geist-Variable.woff2', 'geist-mono/GeistMono-Variab
   console.log('font', path.basename(f), `${Math.round(src.length / 1024)}kB -> ${Math.round(out.length / 1024)}kB`);
 }
 
-// Favicon: an avatar glyph, adapts to dark UI chrome.
-const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><style>circle.b{fill:#0a0a0a}path,circle.h{fill:#fff}@media (prefers-color-scheme:dark){circle.b{fill:#fff}path,circle.h{fill:#0a0a0a}}</style><circle class="b" cx="32" cy="32" r="32"/><circle class="h" cx="32" cy="26" r="11"/><path d="M11 56c3-11 11-16 21-16s18 5 21 16a32 32 0 0 1-42 0z"/></svg>`;
-await fs.writeFile(path.join(pub, 'favicon.svg'), favicon);
-await sharp(Buffer.from(favicon.replace(/<style>.*<\/style>/, '<style>circle.b{fill:#0a0a0a}path,circle.h{fill:#fff}</style>')))
-  .resize(180, 180).flatten({ background: '#ffffff' }).png().toFile(path.join(pub, 'apple-touch-icon.png'));
+// Favicon: one of the library's own faces (Bold collection), chosen because it still
+// reads at 16px — flat yellow ground, dark bob and glasses, frontal.
+const FAVICON_ID = 'bold-12';
+const faviconSrc = path.join(root, 'avatars/1024', `${FAVICON_ID}.webp`);
+const circle = (n) => Buffer.from(`<svg width="${n}" height="${n}"><circle cx="${n / 2}" cy="${n / 2}" r="${n / 2}"/></svg>`);
+const roundIcon = (n) => sharp(faviconSrc).resize(n, n, { kernel: 'lanczos3' }).composite([{ input: circle(n), blend: 'dest-in' }]).png({ compressionLevel: 9 }).toBuffer();
+await fs.rm(path.join(pub, 'favicon.svg'), { force: true });
+await fs.writeFile(path.join(pub, 'icon-192.png'), await roundIcon(192));
+// iOS masks the tile itself, so the touch icon is full-bleed
+await sharp(faviconSrc).resize(180, 180, { kernel: 'lanczos3' }).png({ compressionLevel: 9 }).toFile(path.join(pub, 'apple-touch-icon.png'));
+// favicon.ico with PNG-encoded 16/32/48 entries (ICO allows embedded PNG since Vista)
+{
+  const sizes = [16, 32, 48];
+  const pngs = await Promise.all(sizes.map(roundIcon));
+  const header = Buffer.alloc(6 + 16 * sizes.length);
+  header.writeUInt16LE(0, 0); header.writeUInt16LE(1, 2); header.writeUInt16LE(sizes.length, 4);
+  let offset = header.length;
+  sizes.forEach((n, i) => {
+    const e = 6 + i * 16;
+    header.writeUInt8(n, e); header.writeUInt8(n, e + 1); header.writeUInt8(0, e + 2); header.writeUInt8(0, e + 3);
+    header.writeUInt16LE(1, e + 4); header.writeUInt16LE(32, e + 6);
+    header.writeUInt32LE(pngs[i].length, e + 8); header.writeUInt32LE(offset, e + 12);
+    offset += pngs[i].length;
+  });
+  await fs.writeFile(path.join(pub, 'favicon.ico'), Buffer.concat([header, ...pngs]));
+}
 
 // Open Graph image: a dense, edge-bleeding circle grid with one hard headline.
 const W = 1200, H = 630, cell = 92, gap = 14, step = cell + gap;
