@@ -35,7 +35,8 @@
     },
     "everyday-04": {
       "asset": "51W1FHC5AM4FX6K2273RYQSJT2",
-      "look": "campus-snapshot"
+      "look": "campus-snapshot",
+      "retired": true
     },
     "editorial-02": {
       "asset": "1PKEM3AJQFXH4WXMY0SPHAES21",
@@ -159,7 +160,8 @@
     },
     "everyday-15": {
       "asset": "37AA4Y8TXP1N46Z6QH9KSZX5EG",
-      "look": "vintage-khaki"
+      "look": "vintage-khaki",
+      "retired": true
     },
     "professional-07": {
       "asset": "06DXGBJWHV1J2TXDX844XE655D",
@@ -211,7 +213,8 @@
     },
     "professional-09": {
       "asset": "2WBMNBPJ59JV3P81EJ0CR32ZMF",
-      "look": "teal-studio"
+      "look": "teal-studio",
+      "retired": true
     },
     "bold-10": {
       "asset": "2R2NQ0PK2S8BZS0B96CDJ326KQ",
@@ -231,7 +234,8 @@
     },
     "bold-11": {
       "asset": "5FCT6N9AZ2B605E3HNKJ9GN8E8",
-      "look": "goldfish-reverie"
+      "look": "goldfish-reverie",
+      "retired": true
     },
     "bold-12": {
       "asset": "2B992XS9V6C64D6WQD4GQGW29G",
@@ -259,7 +263,8 @@
     },
     "everyday-22": {
       "asset": "7TJW4BB5PKYKRG4ZXG7QZ7P74S",
-      "look": "indoor-flash"
+      "look": "indoor-flash",
+      "retired": true
     },
     "bold-14": {
       "asset": "36KZ61VMGB92MNWXX4AQN27G61",
@@ -367,7 +372,8 @@
     },
     "everyday-30": {
       "asset": "4VBRYKHHWTF6257NMNJ2ZN4CAW",
-      "look": "open-field-dusk"
+      "look": "open-field-dusk",
+      "retired": true
     },
     "bold-21": {
       "asset": "7HJ1BNC7DC2CHCKT0FXVTJ8TWT",
@@ -439,7 +445,8 @@
     },
     "bold-24": {
       "asset": "023CE1AVQQ918JNGT4VQB5YW7S",
-      "look": "sky-closeup"
+      "look": "sky-closeup",
+      "retired": true
     },
     "bold-25": {
       "asset": "0PVDGBV4MQVG4MXWZR6P50Z531",
@@ -539,7 +546,8 @@
     },
     "bold-33": {
       "asset": "71C2ST4NDM6XB9KE4B7BPYSVWE",
-      "look": "sport-color-block"
+      "look": "sport-color-block",
+      "retired": true
     },
     "bold-34": {
       "asset": "63WSTN09YAK7J6P3GXQ27Z48CC",
@@ -615,7 +623,8 @@
     },
     "cinematic-20": {
       "asset": "4F7B4TRCSEHPG1F8JHEJXVDXD8",
-      "look": "teal-window-glow"
+      "look": "teal-window-glow",
+      "retired": true
     },
     "cinematic-21": {
       "asset": "41X2QHW3B4XFD8KC3QMRAJSCZ2",

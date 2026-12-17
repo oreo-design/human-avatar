@@ -4,27 +4,27 @@ export declare const COLLECTION_IDS: readonly ["everyday", "professional", "bold
 export declare const TONES: readonly ["color", "monochrome", "duotone", "illustrated"];
 export declare const LIGHTS: readonly ["natural", "soft", "hard", "flash", "dappled", "golden-hour", "low-key", "window", "backlit", "rim", "flat"];
 export declare const SETTINGS: readonly ["studio", "indoor", "outdoor"];
-export declare const AVATAR_IDS: readonly ["everyday-01", "everyday-02", "professional-01", "cinematic-01", "editorial-01", "professional-02", "everyday-03", "cinematic-02", "everyday-04", "editorial-02", "cinematic-03", "everyday-05", "editorial-03", "everyday-06", "bold-01", "professional-03", "bold-02", "everyday-07", "everyday-08", "professional-04", "everyday-09", "professional-05", "everyday-10", "editorial-04", "editorial-05", "bold-03", "professional-06", "editorial-06", "bold-04", "bold-05", "everyday-11", "everyday-12", "bold-06", "cinematic-04", "everyday-13", "editorial-07", "bold-07", "everyday-14", "cinematic-05", "everyday-15", "professional-07", "professional-08", "editorial-08", "cinematic-06", "everyday-16", "everyday-17", "editorial-09", "everyday-18", "everyday-19", "bold-08", "everyday-20", "bold-09", "professional-09", "bold-10", "editorial-10", "professional-10", "cinematic-07", "bold-11", "bold-12", "editorial-11", "bold-13", "professional-11", "editorial-12", "everyday-21", "everyday-22", "bold-14", "editorial-13", "editorial-14", "bold-15", "professional-12", "everyday-23", "cinematic-08", "bold-16", "bold-17", "professional-13", "everyday-24", "everyday-25", "bold-18", "everyday-26", "everyday-27", "editorial-15", "everyday-28", "editorial-16", "everyday-29", "professional-14", "cinematic-09", "professional-15", "editorial-17", "cinematic-10", "bold-19", "bold-20", "everyday-30", "bold-21", "everyday-31", "everyday-32", "everyday-33", "bold-22", "everyday-34", "editorial-18", "bold-23", "professional-16", "everyday-35", "everyday-36", "cinematic-11", "editorial-19", "cinematic-12", "editorial-20", "professional-17", "cinematic-13", "bold-24", "bold-25", "everyday-37", "bold-26", "bold-27", "everyday-38", "cinematic-14", "bold-28", "editorial-21", "everyday-39", "bold-29", "editorial-22", "professional-18", "everyday-40", "cinematic-15", "bold-30", "editorial-23", "everyday-41", "bold-31", "everyday-42", "professional-19", "professional-20", "bold-32", "cinematic-16", "editorial-24", "bold-33", "bold-34", "cinematic-17", "editorial-25", "editorial-26", "cinematic-18", "editorial-27", "bold-35", "bold-36", "everyday-43", "everyday-44", "everyday-45", "everyday-46", "bold-37", "everyday-47", "cinematic-19", "everyday-48", "bold-38", "professional-21", "cinematic-20", "cinematic-21", "cinematic-22", "cinematic-23", "cinematic-24", "everyday-49", "everyday-50", "everyday-51", "everyday-52", "everyday-53", "cinematic-25", "cinematic-26", "cinematic-27", "cinematic-28", "bold-39", "bold-40", "bold-41", "bold-42", "everyday-54", "everyday-55", "everyday-56", "everyday-57", "everyday-58", "professional-22", "professional-23", "professional-24", "professional-25", "professional-26", "professional-27", "professional-28", "professional-29", "bold-43", "professional-30", "bold-44", "bold-45", "bold-46", "bold-47", "professional-31", "professional-32", "professional-33", "professional-34", "professional-35", "professional-36", "professional-37", "professional-38", "everyday-59", "everyday-60", "everyday-61", "everyday-62", "everyday-63", "everyday-64", "everyday-65", "everyday-66", "professional-39", "everyday-67", "everyday-68"];
+export declare const AVATAR_IDS: readonly ["everyday-01", "everyday-02", "professional-01", "cinematic-01", "editorial-01", "professional-02", "everyday-03", "cinematic-02", "editorial-02", "cinematic-03", "everyday-05", "editorial-03", "everyday-06", "bold-01", "professional-03", "bold-02", "everyday-07", "everyday-08", "professional-04", "everyday-09", "professional-05", "everyday-10", "editorial-04", "editorial-05", "bold-03", "professional-06", "editorial-06", "bold-04", "bold-05", "everyday-11", "everyday-12", "bold-06", "cinematic-04", "everyday-13", "editorial-07", "bold-07", "everyday-14", "cinematic-05", "professional-07", "professional-08", "editorial-08", "cinematic-06", "everyday-16", "everyday-17", "editorial-09", "everyday-18", "everyday-19", "bold-08", "everyday-20", "bold-09", "bold-10", "editorial-10", "professional-10", "cinematic-07", "bold-12", "editorial-11", "bold-13", "professional-11", "editorial-12", "everyday-21", "bold-14", "editorial-13", "editorial-14", "bold-15", "professional-12", "everyday-23", "cinematic-08", "bold-16", "bold-17", "professional-13", "everyday-24", "everyday-25", "bold-18", "everyday-26", "everyday-27", "editorial-15", "everyday-28", "editorial-16", "everyday-29", "professional-14", "cinematic-09", "professional-15", "editorial-17", "cinematic-10", "bold-19", "bold-20", "bold-21", "everyday-31", "everyday-32", "everyday-33", "bold-22", "everyday-34", "editorial-18", "bold-23", "professional-16", "everyday-35", "everyday-36", "cinematic-11", "editorial-19", "cinematic-12", "editorial-20", "professional-17", "cinematic-13", "bold-25", "everyday-37", "bold-26", "bold-27", "everyday-38", "cinematic-14", "bold-28", "editorial-21", "everyday-39", "bold-29", "editorial-22", "professional-18", "everyday-40", "cinematic-15", "bold-30", "editorial-23", "everyday-41", "bold-31", "everyday-42", "professional-19", "professional-20", "bold-32", "cinematic-16", "editorial-24", "bold-34", "cinematic-17", "editorial-25", "editorial-26", "cinematic-18", "editorial-27", "bold-35", "bold-36", "everyday-43", "everyday-44", "everyday-45", "everyday-46", "bold-37", "everyday-47", "cinematic-19", "everyday-48", "bold-38", "professional-21", "cinematic-21", "cinematic-22", "cinematic-23", "cinematic-24", "everyday-49", "everyday-50", "everyday-51", "everyday-52", "everyday-53", "cinematic-25", "cinematic-26", "cinematic-27", "cinematic-28", "bold-39", "bold-40", "bold-41", "bold-42", "everyday-54", "everyday-55", "everyday-56", "everyday-57", "everyday-58", "professional-22", "professional-23", "professional-24", "professional-25", "professional-26", "professional-27", "professional-28", "professional-29", "bold-43", "professional-30", "bold-44", "bold-45", "bold-46", "bold-47", "professional-31", "professional-32", "professional-33", "professional-34", "professional-35", "professional-36", "professional-37", "professional-38", "everyday-59", "everyday-60", "everyday-61", "everyday-62", "everyday-63", "everyday-64", "everyday-65", "everyday-66", "professional-39", "everyday-67", "everyday-68"];
 export declare const COLLECTIONS: readonly [{
     readonly id: "everyday";
     readonly name: "Everyday";
     readonly description: "Natural light, real places, easy expressions. For consumer apps, communities and social products.";
-    readonly count: 68;
+    readonly count: 64;
 }, {
     readonly id: "professional";
     readonly name: "Professional";
     readonly description: "Clean backdrops and composed gazes. For team pages, testimonials and B2B products.";
-    readonly count: 39;
+    readonly count: 38;
 }, {
     readonly id: "bold";
     readonly name: "Bold";
     readonly description: "Saturated color fields, hard light and graphic crops. For brands that want to be noticed.";
-    readonly count: 47;
+    readonly count: 44;
 }, {
     readonly id: "cinematic";
     readonly name: "Cinematic";
     readonly description: "Low-key, warm and film-graded. For storytelling, media and premium products.";
-    readonly count: 28;
+    readonly count: 27;
 }, {
     readonly id: "editorial";
     readonly name: "Editorial";
@@ -112,19 +112,9 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "0gcGJwZrpqlo22dgaYeZlnh4h3B3CHcG";
     readonly alt: "AI-generated color portrait with low-key light";
 }, {
-    readonly id: "everyday-04";
-    readonly collection: "everyday";
-    readonly order: 9;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#b7bdc9";
-    readonly thumbhash: "JAgOJwb32GaGeod3eaWYd2d6d2BYB4YE";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
     readonly id: "editorial-02";
     readonly collection: "editorial";
-    readonly order: 10;
+    readonly order: 9;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -134,7 +124,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-03";
     readonly collection: "cinematic";
-    readonly order: 11;
+    readonly order: 10;
     readonly tone: "color";
     readonly light: "window";
     readonly setting: "indoor";
@@ -144,7 +134,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-05";
     readonly collection: "everyday";
-    readonly order: 12;
+    readonly order: 11;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -154,7 +144,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-03";
     readonly collection: "editorial";
-    readonly order: 13;
+    readonly order: 12;
     readonly tone: "monochrome";
     readonly light: "backlit";
     readonly setting: "studio";
@@ -164,7 +154,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-06";
     readonly collection: "everyday";
-    readonly order: 14;
+    readonly order: 13;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -174,7 +164,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-01";
     readonly collection: "bold";
-    readonly order: 15;
+    readonly order: 14;
     readonly tone: "duotone";
     readonly light: "soft";
     readonly setting: "studio";
@@ -184,7 +174,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-03";
     readonly collection: "professional";
-    readonly order: 16;
+    readonly order: 15;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -194,7 +184,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-02";
     readonly collection: "bold";
-    readonly order: 17;
+    readonly order: 16;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -204,7 +194,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-07";
     readonly collection: "everyday";
-    readonly order: 18;
+    readonly order: 17;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -214,7 +204,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-08";
     readonly collection: "everyday";
-    readonly order: 19;
+    readonly order: 18;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -224,7 +214,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-04";
     readonly collection: "professional";
-    readonly order: 20;
+    readonly order: 19;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -234,7 +224,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-09";
     readonly collection: "everyday";
-    readonly order: 21;
+    readonly order: 20;
     readonly tone: "color";
     readonly light: "flash";
     readonly setting: "indoor";
@@ -244,7 +234,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-05";
     readonly collection: "professional";
-    readonly order: 22;
+    readonly order: 21;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -254,7 +244,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-10";
     readonly collection: "everyday";
-    readonly order: 23;
+    readonly order: 22;
     readonly tone: "color";
     readonly light: "flash";
     readonly setting: "indoor";
@@ -264,7 +254,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-04";
     readonly collection: "editorial";
-    readonly order: 24;
+    readonly order: 23;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -274,7 +264,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-05";
     readonly collection: "editorial";
-    readonly order: 25;
+    readonly order: 24;
     readonly tone: "monochrome";
     readonly light: "soft";
     readonly setting: "studio";
@@ -284,7 +274,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-03";
     readonly collection: "bold";
-    readonly order: 26;
+    readonly order: 25;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -294,7 +284,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-06";
     readonly collection: "professional";
-    readonly order: 27;
+    readonly order: 26;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -304,7 +294,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-06";
     readonly collection: "editorial";
-    readonly order: 28;
+    readonly order: 27;
     readonly tone: "monochrome";
     readonly light: "soft";
     readonly setting: "studio";
@@ -314,7 +304,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-04";
     readonly collection: "bold";
-    readonly order: 29;
+    readonly order: 28;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -324,7 +314,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-05";
     readonly collection: "bold";
-    readonly order: 30;
+    readonly order: 29;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "outdoor";
@@ -334,7 +324,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-11";
     readonly collection: "everyday";
-    readonly order: 31;
+    readonly order: 30;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -344,7 +334,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-12";
     readonly collection: "everyday";
-    readonly order: 32;
+    readonly order: 31;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -354,7 +344,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-06";
     readonly collection: "bold";
-    readonly order: 33;
+    readonly order: 32;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -364,7 +354,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-04";
     readonly collection: "cinematic";
-    readonly order: 34;
+    readonly order: 33;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -374,7 +364,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-13";
     readonly collection: "everyday";
-    readonly order: 35;
+    readonly order: 34;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -384,7 +374,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-07";
     readonly collection: "editorial";
-    readonly order: 36;
+    readonly order: 35;
     readonly tone: "monochrome";
     readonly light: "soft";
     readonly setting: "studio";
@@ -394,7 +384,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-07";
     readonly collection: "bold";
-    readonly order: 37;
+    readonly order: 36;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -404,7 +394,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-14";
     readonly collection: "everyday";
-    readonly order: 38;
+    readonly order: 37;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -414,7 +404,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-05";
     readonly collection: "cinematic";
-    readonly order: 39;
+    readonly order: 38;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -422,19 +412,9 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "TxgGDwLfxryNiplTl6eImGiJ6HMHD3UA";
     readonly alt: "AI-generated color portrait with low-key light, indoors";
 }, {
-    readonly id: "everyday-15";
-    readonly collection: "everyday";
-    readonly order: 40;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#bc9a69";
-    readonly thumbhash: "YikGHwL6Z1iGiHd7dbdXeHeIaG939XYE";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
     readonly id: "professional-07";
     readonly collection: "professional";
-    readonly order: 41;
+    readonly order: 39;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -444,7 +424,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-08";
     readonly collection: "professional";
-    readonly order: 42;
+    readonly order: 40;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -454,7 +434,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-08";
     readonly collection: "editorial";
-    readonly order: 43;
+    readonly order: 41;
     readonly tone: "monochrome";
     readonly light: "rim";
     readonly setting: "studio";
@@ -464,7 +444,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-06";
     readonly collection: "cinematic";
-    readonly order: 44;
+    readonly order: 42;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -474,7 +454,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-16";
     readonly collection: "everyday";
-    readonly order: 45;
+    readonly order: 43;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -484,7 +464,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-17";
     readonly collection: "everyday";
-    readonly order: 46;
+    readonly order: 44;
     readonly tone: "color";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -494,7 +474,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-09";
     readonly collection: "editorial";
-    readonly order: 47;
+    readonly order: 45;
     readonly tone: "monochrome";
     readonly light: "rim";
     readonly setting: "studio";
@@ -504,7 +484,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-18";
     readonly collection: "everyday";
-    readonly order: 48;
+    readonly order: 46;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "studio";
@@ -514,7 +494,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-19";
     readonly collection: "everyday";
-    readonly order: 49;
+    readonly order: 47;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -524,7 +504,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-08";
     readonly collection: "bold";
-    readonly order: 50;
+    readonly order: 48;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -534,7 +514,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-20";
     readonly collection: "everyday";
-    readonly order: 51;
+    readonly order: 49;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -544,7 +524,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-09";
     readonly collection: "bold";
-    readonly order: 52;
+    readonly order: 50;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -552,19 +532,9 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "UvcFLwhnk5mfe5WKpohnSJZ7lwB3CIEH";
     readonly alt: "AI-generated color portrait with hard light";
 }, {
-    readonly id: "professional-09";
-    readonly collection: "professional";
-    readonly order: 53;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#5f858c";
-    readonly thumbhash: "HvgFJwh/dZekPJZO5Mg3Spp5WHB6BacH";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
     readonly id: "bold-10";
     readonly collection: "bold";
-    readonly order: 54;
+    readonly order: 51;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -574,7 +544,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-10";
     readonly collection: "editorial";
-    readonly order: 55;
+    readonly order: 52;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -584,7 +554,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-10";
     readonly collection: "professional";
-    readonly order: 56;
+    readonly order: 53;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -594,7 +564,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-07";
     readonly collection: "cinematic";
-    readonly order: 57;
+    readonly order: 54;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -602,19 +572,9 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "y/cFFwLOt3qfendjmjZ3qXiKV1BnB4YF";
     readonly alt: "AI-generated color portrait with low-key light";
 }, {
-    readonly id: "bold-11";
-    readonly collection: "bold";
-    readonly order: 58;
-    readonly tone: "color";
-    readonly light: "low-key";
-    readonly setting: "studio";
-    readonly backdrop: "#91857b";
-    readonly thumbhash: "lSgKDwK+9ZWtnklhiXZ2hoib6KANDtoA";
-    readonly alt: "AI-generated color portrait with low-key light";
-}, {
     readonly id: "bold-12";
     readonly collection: "bold";
-    readonly order: 59;
+    readonly order: 55;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -624,7 +584,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-11";
     readonly collection: "editorial";
-    readonly order: 60;
+    readonly order: 56;
     readonly tone: "monochrome";
     readonly light: "soft";
     readonly setting: "studio";
@@ -634,7 +594,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-13";
     readonly collection: "bold";
-    readonly order: 61;
+    readonly order: 57;
     readonly tone: "duotone";
     readonly light: "soft";
     readonly setting: "studio";
@@ -644,7 +604,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-11";
     readonly collection: "professional";
-    readonly order: 62;
+    readonly order: 58;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -654,7 +614,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-12";
     readonly collection: "editorial";
-    readonly order: 63;
+    readonly order: 59;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -664,7 +624,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-21";
     readonly collection: "everyday";
-    readonly order: 64;
+    readonly order: 60;
     readonly tone: "color";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -672,19 +632,9 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "GikODwKviHd0iHdph3iIt3eIaEAMAYEC";
     readonly alt: "AI-generated color portrait with dappled light, outdoors";
 }, {
-    readonly id: "everyday-22";
-    readonly collection: "everyday";
-    readonly order: 65;
-    readonly tone: "color";
-    readonly light: "flash";
-    readonly setting: "indoor";
-    readonly backdrop: "#715a4a";
-    readonly thumbhash: "GzkOFwJlh4Zgi1qEZ6d4Z5h3aA2ap7AJ";
-    readonly alt: "AI-generated color portrait with direct flash, indoors";
-}, {
     readonly id: "bold-14";
     readonly collection: "bold";
-    readonly order: 66;
+    readonly order: 61;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -694,7 +644,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-13";
     readonly collection: "editorial";
-    readonly order: 67;
+    readonly order: 62;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -704,7 +654,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-14";
     readonly collection: "editorial";
-    readonly order: 68;
+    readonly order: 63;
     readonly tone: "monochrome";
     readonly light: "soft";
     readonly setting: "studio";
@@ -714,7 +664,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-15";
     readonly collection: "bold";
-    readonly order: 69;
+    readonly order: 64;
     readonly tone: "duotone";
     readonly light: "soft";
     readonly setting: "studio";
@@ -724,7 +674,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-12";
     readonly collection: "professional";
-    readonly order: 70;
+    readonly order: 65;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -734,7 +684,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-23";
     readonly collection: "everyday";
-    readonly order: 71;
+    readonly order: 66;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -744,7 +694,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-08";
     readonly collection: "cinematic";
-    readonly order: 72;
+    readonly order: 67;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -754,7 +704,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-16";
     readonly collection: "bold";
-    readonly order: 73;
+    readonly order: 68;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -764,7 +714,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-17";
     readonly collection: "bold";
-    readonly order: 74;
+    readonly order: 69;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -774,7 +724,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-13";
     readonly collection: "professional";
-    readonly order: 75;
+    readonly order: 70;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -784,7 +734,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-24";
     readonly collection: "everyday";
-    readonly order: 76;
+    readonly order: 71;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -794,7 +744,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-25";
     readonly collection: "everyday";
-    readonly order: 77;
+    readonly order: 72;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "studio";
@@ -804,7 +754,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-18";
     readonly collection: "bold";
-    readonly order: 78;
+    readonly order: 73;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -814,7 +764,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-26";
     readonly collection: "everyday";
-    readonly order: 79;
+    readonly order: 74;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "studio";
@@ -824,7 +774,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-27";
     readonly collection: "everyday";
-    readonly order: 80;
+    readonly order: 75;
     readonly tone: "color";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -834,7 +784,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-15";
     readonly collection: "editorial";
-    readonly order: 81;
+    readonly order: 76;
     readonly tone: "monochrome";
     readonly light: "rim";
     readonly setting: "studio";
@@ -844,7 +794,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-28";
     readonly collection: "everyday";
-    readonly order: 82;
+    readonly order: 77;
     readonly tone: "color";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -854,7 +804,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-16";
     readonly collection: "editorial";
-    readonly order: 83;
+    readonly order: 78;
     readonly tone: "monochrome";
     readonly light: "backlit";
     readonly setting: "studio";
@@ -864,7 +814,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-29";
     readonly collection: "everyday";
-    readonly order: 84;
+    readonly order: 79;
     readonly tone: "color";
     readonly light: "flash";
     readonly setting: "indoor";
@@ -874,7 +824,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-14";
     readonly collection: "professional";
-    readonly order: 85;
+    readonly order: 80;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -884,7 +834,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-09";
     readonly collection: "cinematic";
-    readonly order: 86;
+    readonly order: 81;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -894,7 +844,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-15";
     readonly collection: "professional";
-    readonly order: 87;
+    readonly order: 82;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -904,7 +854,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-17";
     readonly collection: "editorial";
-    readonly order: 88;
+    readonly order: 83;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -914,7 +864,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-10";
     readonly collection: "cinematic";
-    readonly order: 89;
+    readonly order: 84;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -924,7 +874,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-19";
     readonly collection: "bold";
-    readonly order: 90;
+    readonly order: 85;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -934,7 +884,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-20";
     readonly collection: "bold";
-    readonly order: 91;
+    readonly order: 86;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -942,19 +892,9 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "SygGJw5neHeAeYh7d1aImHeGeAW4V4AL";
     readonly alt: "AI-generated color portrait with low-key light, outdoors";
 }, {
-    readonly id: "everyday-30";
-    readonly collection: "everyday";
-    readonly order: 92;
-    readonly tone: "color";
-    readonly light: "golden-hour";
-    readonly setting: "outdoor";
-    readonly backdrop: "#46577b";
-    readonly thumbhash: "2QcKJwTpaGhwdnl2loeXiGiJeDB4B4UH";
-    readonly alt: "AI-generated color portrait with golden-hour light, outdoors";
-}, {
     readonly id: "bold-21";
     readonly collection: "bold";
-    readonly order: 93;
+    readonly order: 87;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "outdoor";
@@ -964,7 +904,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-31";
     readonly collection: "everyday";
-    readonly order: 94;
+    readonly order: 88;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -974,7 +914,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-32";
     readonly collection: "everyday";
-    readonly order: 95;
+    readonly order: 89;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -984,7 +924,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-33";
     readonly collection: "everyday";
-    readonly order: 96;
+    readonly order: 90;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -994,7 +934,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-22";
     readonly collection: "bold";
-    readonly order: 97;
+    readonly order: 91;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -1004,7 +944,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-34";
     readonly collection: "everyday";
-    readonly order: 98;
+    readonly order: 92;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1014,7 +954,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-18";
     readonly collection: "editorial";
-    readonly order: 99;
+    readonly order: 93;
     readonly tone: "monochrome";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -1024,7 +964,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-23";
     readonly collection: "bold";
-    readonly order: 100;
+    readonly order: 94;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -1034,7 +974,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-16";
     readonly collection: "professional";
-    readonly order: 101;
+    readonly order: 95;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1044,7 +984,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-35";
     readonly collection: "everyday";
-    readonly order: 102;
+    readonly order: 96;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -1054,7 +994,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-36";
     readonly collection: "everyday";
-    readonly order: 103;
+    readonly order: 97;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -1064,7 +1004,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-11";
     readonly collection: "cinematic";
-    readonly order: 104;
+    readonly order: 98;
     readonly tone: "color";
     readonly light: "window";
     readonly setting: "indoor";
@@ -1074,7 +1014,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-19";
     readonly collection: "editorial";
-    readonly order: 105;
+    readonly order: 99;
     readonly tone: "monochrome";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -1084,7 +1024,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-12";
     readonly collection: "cinematic";
-    readonly order: 106;
+    readonly order: 100;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -1094,7 +1034,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-20";
     readonly collection: "editorial";
-    readonly order: 107;
+    readonly order: 101;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1104,7 +1044,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-17";
     readonly collection: "professional";
-    readonly order: 108;
+    readonly order: 102;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1114,7 +1054,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-13";
     readonly collection: "cinematic";
-    readonly order: 109;
+    readonly order: 103;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1122,19 +1062,9 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "EFkKFwIHqHd1iXiGiFaYl3iHh3BXrG8A";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
-    readonly id: "bold-24";
-    readonly collection: "bold";
-    readonly order: 110;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "outdoor";
-    readonly backdrop: "#1d232d";
-    readonly thumbhash: "USgONwx6hWhQl3h1iZaJd3h491RlT0UG";
-    readonly alt: "AI-generated color portrait with hard light, outdoors";
-}, {
     readonly id: "bold-25";
     readonly collection: "bold";
-    readonly order: 111;
+    readonly order: 104;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -1144,7 +1074,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-37";
     readonly collection: "everyday";
-    readonly order: 112;
+    readonly order: 105;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -1154,7 +1084,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-26";
     readonly collection: "bold";
-    readonly order: 113;
+    readonly order: 106;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -1164,7 +1094,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-27";
     readonly collection: "bold";
-    readonly order: 114;
+    readonly order: 107;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -1174,7 +1104,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-38";
     readonly collection: "everyday";
-    readonly order: 115;
+    readonly order: 108;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -1184,7 +1114,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-14";
     readonly collection: "cinematic";
-    readonly order: 116;
+    readonly order: 109;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -1194,7 +1124,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-28";
     readonly collection: "bold";
-    readonly order: 117;
+    readonly order: 110;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "outdoor";
@@ -1204,7 +1134,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-21";
     readonly collection: "editorial";
-    readonly order: 118;
+    readonly order: 111;
     readonly tone: "monochrome";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -1214,7 +1144,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-39";
     readonly collection: "everyday";
-    readonly order: 119;
+    readonly order: 112;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1224,7 +1154,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-29";
     readonly collection: "bold";
-    readonly order: 120;
+    readonly order: 113;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -1234,7 +1164,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-22";
     readonly collection: "editorial";
-    readonly order: 121;
+    readonly order: 114;
     readonly tone: "monochrome";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -1244,7 +1174,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-18";
     readonly collection: "professional";
-    readonly order: 122;
+    readonly order: 115;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1254,7 +1184,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-40";
     readonly collection: "everyday";
-    readonly order: 123;
+    readonly order: 116;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -1264,7 +1194,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-15";
     readonly collection: "cinematic";
-    readonly order: 124;
+    readonly order: 117;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -1274,7 +1204,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-30";
     readonly collection: "bold";
-    readonly order: 125;
+    readonly order: 118;
     readonly tone: "duotone";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1284,7 +1214,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-23";
     readonly collection: "editorial";
-    readonly order: 126;
+    readonly order: 119;
     readonly tone: "monochrome";
     readonly light: "backlit";
     readonly setting: "studio";
@@ -1294,7 +1224,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-41";
     readonly collection: "everyday";
-    readonly order: 127;
+    readonly order: 120;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "studio";
@@ -1304,7 +1234,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-31";
     readonly collection: "bold";
-    readonly order: 128;
+    readonly order: 121;
     readonly tone: "illustrated";
     readonly light: "flat";
     readonly setting: "studio";
@@ -1314,7 +1244,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-42";
     readonly collection: "everyday";
-    readonly order: 129;
+    readonly order: 122;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1324,7 +1254,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-19";
     readonly collection: "professional";
-    readonly order: 130;
+    readonly order: 123;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1334,7 +1264,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-20";
     readonly collection: "professional";
-    readonly order: 131;
+    readonly order: 124;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1344,7 +1274,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-32";
     readonly collection: "bold";
-    readonly order: 132;
+    readonly order: 125;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -1354,7 +1284,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-16";
     readonly collection: "cinematic";
-    readonly order: 133;
+    readonly order: 126;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1364,7 +1294,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-24";
     readonly collection: "editorial";
-    readonly order: 134;
+    readonly order: 127;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1372,19 +1302,9 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "B/gFBwAvkHuLZohklomGWKeJR6B3CIgH";
     readonly alt: "AI-generated black-and-white portrait with low-key light";
 }, {
-    readonly id: "bold-33";
-    readonly collection: "bold";
-    readonly order: 135;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "studio";
-    readonly backdrop: "#d81506";
-    readonly thumbhash: "lckKPxhRn4awS3iMaGR3qGh5ds+H93sJ";
-    readonly alt: "AI-generated color portrait with hard light";
-}, {
     readonly id: "bold-34";
     readonly collection: "bold";
-    readonly order: 136;
+    readonly order: 128;
     readonly tone: "illustrated";
     readonly light: "flat";
     readonly setting: "studio";
@@ -1394,7 +1314,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-17";
     readonly collection: "cinematic";
-    readonly order: 137;
+    readonly order: 129;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1404,7 +1324,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-25";
     readonly collection: "editorial";
-    readonly order: 138;
+    readonly order: 130;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1414,7 +1334,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-26";
     readonly collection: "editorial";
-    readonly order: 139;
+    readonly order: 131;
     readonly tone: "monochrome";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -1424,7 +1344,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-18";
     readonly collection: "cinematic";
-    readonly order: 140;
+    readonly order: 132;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1434,7 +1354,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-27";
     readonly collection: "editorial";
-    readonly order: 141;
+    readonly order: 133;
     readonly tone: "monochrome";
     readonly light: "backlit";
     readonly setting: "studio";
@@ -1444,7 +1364,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-35";
     readonly collection: "bold";
-    readonly order: 142;
+    readonly order: 134;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -1454,7 +1374,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-36";
     readonly collection: "bold";
-    readonly order: 143;
+    readonly order: 135;
     readonly tone: "duotone";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1464,7 +1384,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-43";
     readonly collection: "everyday";
-    readonly order: 144;
+    readonly order: 136;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1474,7 +1394,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-44";
     readonly collection: "everyday";
-    readonly order: 145;
+    readonly order: 137;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -1484,7 +1404,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-45";
     readonly collection: "everyday";
-    readonly order: 146;
+    readonly order: 138;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1494,7 +1414,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-46";
     readonly collection: "everyday";
-    readonly order: 147;
+    readonly order: 139;
     readonly tone: "color";
     readonly light: "flash";
     readonly setting: "indoor";
@@ -1504,7 +1424,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-37";
     readonly collection: "bold";
-    readonly order: 148;
+    readonly order: 140;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "outdoor";
@@ -1514,7 +1434,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-47";
     readonly collection: "everyday";
-    readonly order: 149;
+    readonly order: 141;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1524,7 +1444,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-19";
     readonly collection: "cinematic";
-    readonly order: 150;
+    readonly order: 142;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -1534,7 +1454,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-48";
     readonly collection: "everyday";
-    readonly order: 151;
+    readonly order: 143;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1544,7 +1464,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-38";
     readonly collection: "bold";
-    readonly order: 152;
+    readonly order: 144;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -1554,7 +1474,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-21";
     readonly collection: "professional";
-    readonly order: 153;
+    readonly order: 145;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1562,19 +1482,9 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "IggSDwLIpYiPeHV1dqhnmHd3Z5AnBnkC";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
-    readonly id: "cinematic-20";
-    readonly collection: "cinematic";
-    readonly order: 154;
-    readonly tone: "color";
-    readonly light: "golden-hour";
-    readonly setting: "indoor";
-    readonly backdrop: "#1e2c22";
-    readonly thumbhash: "UTkKHwhobldgZmilaneHmHaGZgNVNUAF";
-    readonly alt: "AI-generated color portrait with golden-hour light, indoors";
-}, {
     readonly id: "cinematic-21";
     readonly collection: "cinematic";
-    readonly order: 155;
+    readonly order: 146;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "indoor";
@@ -1584,7 +1494,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-22";
     readonly collection: "cinematic";
-    readonly order: 156;
+    readonly order: 147;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "indoor";
@@ -1594,7 +1504,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-23";
     readonly collection: "cinematic";
-    readonly order: 157;
+    readonly order: 148;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "indoor";
@@ -1604,7 +1514,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-24";
     readonly collection: "cinematic";
-    readonly order: 158;
+    readonly order: 149;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "indoor";
@@ -1614,7 +1524,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-49";
     readonly collection: "everyday";
-    readonly order: 159;
+    readonly order: 150;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1624,7 +1534,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-50";
     readonly collection: "everyday";
-    readonly order: 160;
+    readonly order: 151;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1634,7 +1544,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-51";
     readonly collection: "everyday";
-    readonly order: 161;
+    readonly order: 152;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1644,7 +1554,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-52";
     readonly collection: "everyday";
-    readonly order: 162;
+    readonly order: 153;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1654,7 +1564,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-53";
     readonly collection: "everyday";
-    readonly order: 163;
+    readonly order: 154;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1664,7 +1574,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-25";
     readonly collection: "cinematic";
-    readonly order: 164;
+    readonly order: 155;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1674,7 +1584,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-26";
     readonly collection: "cinematic";
-    readonly order: 165;
+    readonly order: 156;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1684,7 +1594,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-27";
     readonly collection: "cinematic";
-    readonly order: 166;
+    readonly order: 157;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1694,7 +1604,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-28";
     readonly collection: "cinematic";
-    readonly order: 167;
+    readonly order: 158;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1704,7 +1614,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-39";
     readonly collection: "bold";
-    readonly order: 168;
+    readonly order: 159;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "indoor";
@@ -1714,7 +1624,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-40";
     readonly collection: "bold";
-    readonly order: 169;
+    readonly order: 160;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "indoor";
@@ -1724,7 +1634,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-41";
     readonly collection: "bold";
-    readonly order: 170;
+    readonly order: 161;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "indoor";
@@ -1734,7 +1644,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-42";
     readonly collection: "bold";
-    readonly order: 171;
+    readonly order: 162;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "indoor";
@@ -1744,7 +1654,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-54";
     readonly collection: "everyday";
-    readonly order: 172;
+    readonly order: 163;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1754,7 +1664,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-55";
     readonly collection: "everyday";
-    readonly order: 173;
+    readonly order: 164;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1764,7 +1674,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-56";
     readonly collection: "everyday";
-    readonly order: 174;
+    readonly order: 165;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1774,7 +1684,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-57";
     readonly collection: "everyday";
-    readonly order: 175;
+    readonly order: 166;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1784,7 +1694,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-58";
     readonly collection: "everyday";
-    readonly order: 176;
+    readonly order: 167;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1794,7 +1704,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-22";
     readonly collection: "professional";
-    readonly order: 177;
+    readonly order: 168;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1804,7 +1714,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-23";
     readonly collection: "professional";
-    readonly order: 178;
+    readonly order: 169;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1814,7 +1724,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-24";
     readonly collection: "professional";
-    readonly order: 179;
+    readonly order: 170;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1824,7 +1734,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-25";
     readonly collection: "professional";
-    readonly order: 180;
+    readonly order: 171;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1834,7 +1744,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-26";
     readonly collection: "professional";
-    readonly order: 181;
+    readonly order: 172;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1844,7 +1754,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-27";
     readonly collection: "professional";
-    readonly order: 182;
+    readonly order: 173;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1854,7 +1764,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-28";
     readonly collection: "professional";
-    readonly order: 183;
+    readonly order: 174;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1864,7 +1774,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-29";
     readonly collection: "professional";
-    readonly order: 184;
+    readonly order: 175;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1874,7 +1784,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-43";
     readonly collection: "bold";
-    readonly order: 185;
+    readonly order: 176;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "indoor";
@@ -1884,7 +1794,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-30";
     readonly collection: "professional";
-    readonly order: 186;
+    readonly order: 177;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1894,7 +1804,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-44";
     readonly collection: "bold";
-    readonly order: 187;
+    readonly order: 178;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "indoor";
@@ -1904,7 +1814,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-45";
     readonly collection: "bold";
-    readonly order: 188;
+    readonly order: 179;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "indoor";
@@ -1914,7 +1824,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-46";
     readonly collection: "bold";
-    readonly order: 189;
+    readonly order: 180;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "indoor";
@@ -1924,7 +1834,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-47";
     readonly collection: "bold";
-    readonly order: 190;
+    readonly order: 181;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "indoor";
@@ -1934,7 +1844,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-31";
     readonly collection: "professional";
-    readonly order: 191;
+    readonly order: 182;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1944,7 +1854,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-32";
     readonly collection: "professional";
-    readonly order: 192;
+    readonly order: 183;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1954,7 +1864,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-33";
     readonly collection: "professional";
-    readonly order: 193;
+    readonly order: 184;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1964,7 +1874,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-34";
     readonly collection: "professional";
-    readonly order: 194;
+    readonly order: 185;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1974,7 +1884,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-35";
     readonly collection: "professional";
-    readonly order: 195;
+    readonly order: 186;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1984,7 +1894,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-36";
     readonly collection: "professional";
-    readonly order: 196;
+    readonly order: 187;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1994,7 +1904,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-37";
     readonly collection: "professional";
-    readonly order: 197;
+    readonly order: 188;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -2004,7 +1914,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-38";
     readonly collection: "professional";
-    readonly order: 198;
+    readonly order: 189;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -2014,7 +1924,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-59";
     readonly collection: "everyday";
-    readonly order: 199;
+    readonly order: 190;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -2024,7 +1934,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-60";
     readonly collection: "everyday";
-    readonly order: 200;
+    readonly order: 191;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -2034,7 +1944,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-61";
     readonly collection: "everyday";
-    readonly order: 201;
+    readonly order: 192;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -2044,7 +1954,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-62";
     readonly collection: "everyday";
-    readonly order: 202;
+    readonly order: 193;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -2054,7 +1964,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-63";
     readonly collection: "everyday";
-    readonly order: 203;
+    readonly order: 194;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -2064,7 +1974,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-64";
     readonly collection: "everyday";
-    readonly order: 204;
+    readonly order: 195;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -2074,7 +1984,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-65";
     readonly collection: "everyday";
-    readonly order: 205;
+    readonly order: 196;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -2084,7 +1994,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-66";
     readonly collection: "everyday";
-    readonly order: 206;
+    readonly order: 197;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -2094,7 +2004,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-39";
     readonly collection: "professional";
-    readonly order: 207;
+    readonly order: 198;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -2104,7 +2014,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-67";
     readonly collection: "everyday";
-    readonly order: 208;
+    readonly order: 199;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -2114,7 +2024,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-68";
     readonly collection: "everyday";
-    readonly order: 209;
+    readonly order: 200;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";

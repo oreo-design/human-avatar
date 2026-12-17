@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/manifest.schema.json",
   "name": "human-avatar",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "license": "CC0-1.0",
   "generator": {
     "vendor": "OpenAI",
@@ -25,25 +25,25 @@
       "id": "everyday",
       "name": "Everyday",
       "description": "Natural light, real places, easy expressions. For consumer apps, communities and social products.",
-      "count": 68
+      "count": 64
     },
     {
       "id": "professional",
       "name": "Professional",
       "description": "Clean backdrops and composed gazes. For team pages, testimonials and B2B products.",
-      "count": 39
+      "count": 38
     },
     {
       "id": "bold",
       "name": "Bold",
       "description": "Saturated color fields, hard light and graphic crops. For brands that want to be noticed.",
-      "count": 47
+      "count": 44
     },
     {
       "id": "cinematic",
       "name": "Cinematic",
       "description": "Low-key, warm and film-graded. For storytelling, media and premium products.",
-      "count": 28
+      "count": 27
     },
     {
       "id": "editorial",
@@ -142,20 +142,9 @@
       "alt": "AI-generated color portrait with low-key light"
     },
     {
-      "id": "everyday-04",
-      "collection": "everyday",
-      "order": 9,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#b7bdc9",
-      "thumbhash": "JAgOJwb32GaGeod3eaWYd2d6d2BYB4YE",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
       "id": "editorial-02",
       "collection": "editorial",
-      "order": 10,
+      "order": 9,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -166,7 +155,7 @@
     {
       "id": "cinematic-03",
       "collection": "cinematic",
-      "order": 11,
+      "order": 10,
       "tone": "color",
       "light": "window",
       "setting": "indoor",
@@ -177,7 +166,7 @@
     {
       "id": "everyday-05",
       "collection": "everyday",
-      "order": 12,
+      "order": 11,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -188,7 +177,7 @@
     {
       "id": "editorial-03",
       "collection": "editorial",
-      "order": 13,
+      "order": 12,
       "tone": "monochrome",
       "light": "backlit",
       "setting": "studio",
@@ -199,7 +188,7 @@
     {
       "id": "everyday-06",
       "collection": "everyday",
-      "order": 14,
+      "order": 13,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -210,7 +199,7 @@
     {
       "id": "bold-01",
       "collection": "bold",
-      "order": 15,
+      "order": 14,
       "tone": "duotone",
       "light": "soft",
       "setting": "studio",
@@ -221,7 +210,7 @@
     {
       "id": "professional-03",
       "collection": "professional",
-      "order": 16,
+      "order": 15,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -232,7 +221,7 @@
     {
       "id": "bold-02",
       "collection": "bold",
-      "order": 17,
+      "order": 16,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -243,7 +232,7 @@
     {
       "id": "everyday-07",
       "collection": "everyday",
-      "order": 18,
+      "order": 17,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -254,7 +243,7 @@
     {
       "id": "everyday-08",
       "collection": "everyday",
-      "order": 19,
+      "order": 18,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -265,7 +254,7 @@
     {
       "id": "professional-04",
       "collection": "professional",
-      "order": 20,
+      "order": 19,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -276,7 +265,7 @@
     {
       "id": "everyday-09",
       "collection": "everyday",
-      "order": 21,
+      "order": 20,
       "tone": "color",
       "light": "flash",
       "setting": "indoor",
@@ -287,7 +276,7 @@
     {
       "id": "professional-05",
       "collection": "professional",
-      "order": 22,
+      "order": 21,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -298,7 +287,7 @@
     {
       "id": "everyday-10",
       "collection": "everyday",
-      "order": 23,
+      "order": 22,
       "tone": "color",
       "light": "flash",
       "setting": "indoor",
@@ -309,7 +298,7 @@
     {
       "id": "editorial-04",
       "collection": "editorial",
-      "order": 24,
+      "order": 23,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -320,7 +309,7 @@
     {
       "id": "editorial-05",
       "collection": "editorial",
-      "order": 25,
+      "order": 24,
       "tone": "monochrome",
       "light": "soft",
       "setting": "studio",
@@ -331,7 +320,7 @@
     {
       "id": "bold-03",
       "collection": "bold",
-      "order": 26,
+      "order": 25,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -342,7 +331,7 @@
     {
       "id": "professional-06",
       "collection": "professional",
-      "order": 27,
+      "order": 26,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -353,7 +342,7 @@
     {
       "id": "editorial-06",
       "collection": "editorial",
-      "order": 28,
+      "order": 27,
       "tone": "monochrome",
       "light": "soft",
       "setting": "studio",
@@ -364,7 +353,7 @@
     {
       "id": "bold-04",
       "collection": "bold",
-      "order": 29,
+      "order": 28,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -375,7 +364,7 @@
     {
       "id": "bold-05",
       "collection": "bold",
-      "order": 30,
+      "order": 29,
       "tone": "color",
       "light": "hard",
       "setting": "outdoor",
@@ -386,7 +375,7 @@
     {
       "id": "everyday-11",
       "collection": "everyday",
-      "order": 31,
+      "order": 30,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -397,7 +386,7 @@
     {
       "id": "everyday-12",
       "collection": "everyday",
-      "order": 32,
+      "order": 31,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -408,7 +397,7 @@
     {
       "id": "bold-06",
       "collection": "bold",
-      "order": 33,
+      "order": 32,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -419,7 +408,7 @@
     {
       "id": "cinematic-04",
       "collection": "cinematic",
-      "order": 34,
+      "order": 33,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -430,7 +419,7 @@
     {
       "id": "everyday-13",
       "collection": "everyday",
-      "order": 35,
+      "order": 34,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -441,7 +430,7 @@
     {
       "id": "editorial-07",
       "collection": "editorial",
-      "order": 36,
+      "order": 35,
       "tone": "monochrome",
       "light": "soft",
       "setting": "studio",
@@ -452,7 +441,7 @@
     {
       "id": "bold-07",
       "collection": "bold",
-      "order": 37,
+      "order": 36,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -463,7 +452,7 @@
     {
       "id": "everyday-14",
       "collection": "everyday",
-      "order": 38,
+      "order": 37,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -474,7 +463,7 @@
     {
       "id": "cinematic-05",
       "collection": "cinematic",
-      "order": 39,
+      "order": 38,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -483,20 +472,9 @@
       "alt": "AI-generated color portrait with low-key light, indoors"
     },
     {
-      "id": "everyday-15",
-      "collection": "everyday",
-      "order": 40,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#bc9a69",
-      "thumbhash": "YikGHwL6Z1iGiHd7dbdXeHeIaG939XYE",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
       "id": "professional-07",
       "collection": "professional",
-      "order": 41,
+      "order": 39,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -507,7 +485,7 @@
     {
       "id": "professional-08",
       "collection": "professional",
-      "order": 42,
+      "order": 40,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -518,7 +496,7 @@
     {
       "id": "editorial-08",
       "collection": "editorial",
-      "order": 43,
+      "order": 41,
       "tone": "monochrome",
       "light": "rim",
       "setting": "studio",
@@ -529,7 +507,7 @@
     {
       "id": "cinematic-06",
       "collection": "cinematic",
-      "order": 44,
+      "order": 42,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -540,7 +518,7 @@
     {
       "id": "everyday-16",
       "collection": "everyday",
-      "order": 45,
+      "order": 43,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -551,7 +529,7 @@
     {
       "id": "everyday-17",
       "collection": "everyday",
-      "order": 46,
+      "order": 44,
       "tone": "color",
       "light": "dappled",
       "setting": "outdoor",
@@ -562,7 +540,7 @@
     {
       "id": "editorial-09",
       "collection": "editorial",
-      "order": 47,
+      "order": 45,
       "tone": "monochrome",
       "light": "rim",
       "setting": "studio",
@@ -573,7 +551,7 @@
     {
       "id": "everyday-18",
       "collection": "everyday",
-      "order": 48,
+      "order": 46,
       "tone": "color",
       "light": "natural",
       "setting": "studio",
@@ -584,7 +562,7 @@
     {
       "id": "everyday-19",
       "collection": "everyday",
-      "order": 49,
+      "order": 47,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -595,7 +573,7 @@
     {
       "id": "bold-08",
       "collection": "bold",
-      "order": 50,
+      "order": 48,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -606,7 +584,7 @@
     {
       "id": "everyday-20",
       "collection": "everyday",
-      "order": 51,
+      "order": 49,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -617,7 +595,7 @@
     {
       "id": "bold-09",
       "collection": "bold",
-      "order": 52,
+      "order": 50,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -626,20 +604,9 @@
       "alt": "AI-generated color portrait with hard light"
     },
     {
-      "id": "professional-09",
-      "collection": "professional",
-      "order": 53,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#5f858c",
-      "thumbhash": "HvgFJwh/dZekPJZO5Mg3Spp5WHB6BacH",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
       "id": "bold-10",
       "collection": "bold",
-      "order": 54,
+      "order": 51,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -650,7 +617,7 @@
     {
       "id": "editorial-10",
       "collection": "editorial",
-      "order": 55,
+      "order": 52,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -661,7 +628,7 @@
     {
       "id": "professional-10",
       "collection": "professional",
-      "order": 56,
+      "order": 53,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -672,7 +639,7 @@
     {
       "id": "cinematic-07",
       "collection": "cinematic",
-      "order": 57,
+      "order": 54,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -681,20 +648,9 @@
       "alt": "AI-generated color portrait with low-key light"
     },
     {
-      "id": "bold-11",
-      "collection": "bold",
-      "order": 58,
-      "tone": "color",
-      "light": "low-key",
-      "setting": "studio",
-      "backdrop": "#91857b",
-      "thumbhash": "lSgKDwK+9ZWtnklhiXZ2hoib6KANDtoA",
-      "alt": "AI-generated color portrait with low-key light"
-    },
-    {
       "id": "bold-12",
       "collection": "bold",
-      "order": 59,
+      "order": 55,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -705,7 +661,7 @@
     {
       "id": "editorial-11",
       "collection": "editorial",
-      "order": 60,
+      "order": 56,
       "tone": "monochrome",
       "light": "soft",
       "setting": "studio",
@@ -716,7 +672,7 @@
     {
       "id": "bold-13",
       "collection": "bold",
-      "order": 61,
+      "order": 57,
       "tone": "duotone",
       "light": "soft",
       "setting": "studio",
@@ -727,7 +683,7 @@
     {
       "id": "professional-11",
       "collection": "professional",
-      "order": 62,
+      "order": 58,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -738,7 +694,7 @@
     {
       "id": "editorial-12",
       "collection": "editorial",
-      "order": 63,
+      "order": 59,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -749,7 +705,7 @@
     {
       "id": "everyday-21",
       "collection": "everyday",
-      "order": 64,
+      "order": 60,
       "tone": "color",
       "light": "dappled",
       "setting": "outdoor",
@@ -758,20 +714,9 @@
       "alt": "AI-generated color portrait with dappled light, outdoors"
     },
     {
-      "id": "everyday-22",
-      "collection": "everyday",
-      "order": 65,
-      "tone": "color",
-      "light": "flash",
-      "setting": "indoor",
-      "backdrop": "#715a4a",
-      "thumbhash": "GzkOFwJlh4Zgi1qEZ6d4Z5h3aA2ap7AJ",
-      "alt": "AI-generated color portrait with direct flash, indoors"
-    },
-    {
       "id": "bold-14",
       "collection": "bold",
-      "order": 66,
+      "order": 61,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -782,7 +727,7 @@
     {
       "id": "editorial-13",
       "collection": "editorial",
-      "order": 67,
+      "order": 62,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -793,7 +738,7 @@
     {
       "id": "editorial-14",
       "collection": "editorial",
-      "order": 68,
+      "order": 63,
       "tone": "monochrome",
       "light": "soft",
       "setting": "studio",
@@ -804,7 +749,7 @@
     {
       "id": "bold-15",
       "collection": "bold",
-      "order": 69,
+      "order": 64,
       "tone": "duotone",
       "light": "soft",
       "setting": "studio",
@@ -815,7 +760,7 @@
     {
       "id": "professional-12",
       "collection": "professional",
-      "order": 70,
+      "order": 65,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -826,7 +771,7 @@
     {
       "id": "everyday-23",
       "collection": "everyday",
-      "order": 71,
+      "order": 66,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -837,7 +782,7 @@
     {
       "id": "cinematic-08",
       "collection": "cinematic",
-      "order": 72,
+      "order": 67,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -848,7 +793,7 @@
     {
       "id": "bold-16",
       "collection": "bold",
-      "order": 73,
+      "order": 68,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -859,7 +804,7 @@
     {
       "id": "bold-17",
       "collection": "bold",
-      "order": 74,
+      "order": 69,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -870,7 +815,7 @@
     {
       "id": "professional-13",
       "collection": "professional",
-      "order": 75,
+      "order": 70,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -881,7 +826,7 @@
     {
       "id": "everyday-24",
       "collection": "everyday",
-      "order": 76,
+      "order": 71,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -892,7 +837,7 @@
     {
       "id": "everyday-25",
       "collection": "everyday",
-      "order": 77,
+      "order": 72,
       "tone": "color",
       "light": "natural",
       "setting": "studio",
@@ -903,7 +848,7 @@
     {
       "id": "bold-18",
       "collection": "bold",
-      "order": 78,
+      "order": 73,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -914,7 +859,7 @@
     {
       "id": "everyday-26",
       "collection": "everyday",
-      "order": 79,
+      "order": 74,
       "tone": "color",
       "light": "natural",
       "setting": "studio",
@@ -925,7 +870,7 @@
     {
       "id": "everyday-27",
       "collection": "everyday",
-      "order": 80,
+      "order": 75,
       "tone": "color",
       "light": "dappled",
       "setting": "outdoor",
@@ -936,7 +881,7 @@
     {
       "id": "editorial-15",
       "collection": "editorial",
-      "order": 81,
+      "order": 76,
       "tone": "monochrome",
       "light": "rim",
       "setting": "studio",
@@ -947,7 +892,7 @@
     {
       "id": "everyday-28",
       "collection": "everyday",
-      "order": 82,
+      "order": 77,
       "tone": "color",
       "light": "dappled",
       "setting": "outdoor",
@@ -958,7 +903,7 @@
     {
       "id": "editorial-16",
       "collection": "editorial",
-      "order": 83,
+      "order": 78,
       "tone": "monochrome",
       "light": "backlit",
       "setting": "studio",
@@ -969,7 +914,7 @@
     {
       "id": "everyday-29",
       "collection": "everyday",
-      "order": 84,
+      "order": 79,
       "tone": "color",
       "light": "flash",
       "setting": "indoor",
@@ -980,7 +925,7 @@
     {
       "id": "professional-14",
       "collection": "professional",
-      "order": 85,
+      "order": 80,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -991,7 +936,7 @@
     {
       "id": "cinematic-09",
       "collection": "cinematic",
-      "order": 86,
+      "order": 81,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -1002,7 +947,7 @@
     {
       "id": "professional-15",
       "collection": "professional",
-      "order": 87,
+      "order": 82,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1013,7 +958,7 @@
     {
       "id": "editorial-17",
       "collection": "editorial",
-      "order": 88,
+      "order": 83,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -1024,7 +969,7 @@
     {
       "id": "cinematic-10",
       "collection": "cinematic",
-      "order": 89,
+      "order": 84,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -1035,7 +980,7 @@
     {
       "id": "bold-19",
       "collection": "bold",
-      "order": 90,
+      "order": 85,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1046,7 +991,7 @@
     {
       "id": "bold-20",
       "collection": "bold",
-      "order": 91,
+      "order": 86,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -1055,20 +1000,9 @@
       "alt": "AI-generated color portrait with low-key light, outdoors"
     },
     {
-      "id": "everyday-30",
-      "collection": "everyday",
-      "order": 92,
-      "tone": "color",
-      "light": "golden-hour",
-      "setting": "outdoor",
-      "backdrop": "#46577b",
-      "thumbhash": "2QcKJwTpaGhwdnl2loeXiGiJeDB4B4UH",
-      "alt": "AI-generated color portrait with golden-hour light, outdoors"
-    },
-    {
       "id": "bold-21",
       "collection": "bold",
-      "order": 93,
+      "order": 87,
       "tone": "color",
       "light": "hard",
       "setting": "outdoor",
@@ -1079,7 +1013,7 @@
     {
       "id": "everyday-31",
       "collection": "everyday",
-      "order": 94,
+      "order": 88,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1090,7 +1024,7 @@
     {
       "id": "everyday-32",
       "collection": "everyday",
-      "order": 95,
+      "order": 89,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -1101,7 +1035,7 @@
     {
       "id": "everyday-33",
       "collection": "everyday",
-      "order": 96,
+      "order": 90,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1112,7 +1046,7 @@
     {
       "id": "bold-22",
       "collection": "bold",
-      "order": 97,
+      "order": 91,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1123,7 +1057,7 @@
     {
       "id": "everyday-34",
       "collection": "everyday",
-      "order": 98,
+      "order": 92,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1134,7 +1068,7 @@
     {
       "id": "editorial-18",
       "collection": "editorial",
-      "order": 99,
+      "order": 93,
       "tone": "monochrome",
       "light": "dappled",
       "setting": "outdoor",
@@ -1145,7 +1079,7 @@
     {
       "id": "bold-23",
       "collection": "bold",
-      "order": 100,
+      "order": 94,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1156,7 +1090,7 @@
     {
       "id": "professional-16",
       "collection": "professional",
-      "order": 101,
+      "order": 95,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1167,7 +1101,7 @@
     {
       "id": "everyday-35",
       "collection": "everyday",
-      "order": 102,
+      "order": 96,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -1178,7 +1112,7 @@
     {
       "id": "everyday-36",
       "collection": "everyday",
-      "order": 103,
+      "order": 97,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -1189,7 +1123,7 @@
     {
       "id": "cinematic-11",
       "collection": "cinematic",
-      "order": 104,
+      "order": 98,
       "tone": "color",
       "light": "window",
       "setting": "indoor",
@@ -1200,7 +1134,7 @@
     {
       "id": "editorial-19",
       "collection": "editorial",
-      "order": 105,
+      "order": 99,
       "tone": "monochrome",
       "light": "dappled",
       "setting": "outdoor",
@@ -1211,7 +1145,7 @@
     {
       "id": "cinematic-12",
       "collection": "cinematic",
-      "order": 106,
+      "order": 100,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -1222,7 +1156,7 @@
     {
       "id": "editorial-20",
       "collection": "editorial",
-      "order": 107,
+      "order": 101,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -1233,7 +1167,7 @@
     {
       "id": "professional-17",
       "collection": "professional",
-      "order": 108,
+      "order": 102,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1244,7 +1178,7 @@
     {
       "id": "cinematic-13",
       "collection": "cinematic",
-      "order": 109,
+      "order": 103,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1253,20 +1187,9 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
-      "id": "bold-24",
-      "collection": "bold",
-      "order": 110,
-      "tone": "color",
-      "light": "hard",
-      "setting": "outdoor",
-      "backdrop": "#1d232d",
-      "thumbhash": "USgONwx6hWhQl3h1iZaJd3h491RlT0UG",
-      "alt": "AI-generated color portrait with hard light, outdoors"
-    },
-    {
       "id": "bold-25",
       "collection": "bold",
-      "order": 111,
+      "order": 104,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -1277,7 +1200,7 @@
     {
       "id": "everyday-37",
       "collection": "everyday",
-      "order": 112,
+      "order": 105,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -1288,7 +1211,7 @@
     {
       "id": "bold-26",
       "collection": "bold",
-      "order": 113,
+      "order": 106,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -1299,7 +1222,7 @@
     {
       "id": "bold-27",
       "collection": "bold",
-      "order": 114,
+      "order": 107,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1310,7 +1233,7 @@
     {
       "id": "everyday-38",
       "collection": "everyday",
-      "order": 115,
+      "order": 108,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -1321,7 +1244,7 @@
     {
       "id": "cinematic-14",
       "collection": "cinematic",
-      "order": 116,
+      "order": 109,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -1332,7 +1255,7 @@
     {
       "id": "bold-28",
       "collection": "bold",
-      "order": 117,
+      "order": 110,
       "tone": "color",
       "light": "hard",
       "setting": "outdoor",
@@ -1343,7 +1266,7 @@
     {
       "id": "editorial-21",
       "collection": "editorial",
-      "order": 118,
+      "order": 111,
       "tone": "monochrome",
       "light": "dappled",
       "setting": "outdoor",
@@ -1354,7 +1277,7 @@
     {
       "id": "everyday-39",
       "collection": "everyday",
-      "order": 119,
+      "order": 112,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1365,7 +1288,7 @@
     {
       "id": "bold-29",
       "collection": "bold",
-      "order": 120,
+      "order": 113,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1376,7 +1299,7 @@
     {
       "id": "editorial-22",
       "collection": "editorial",
-      "order": 121,
+      "order": 114,
       "tone": "monochrome",
       "light": "dappled",
       "setting": "outdoor",
@@ -1387,7 +1310,7 @@
     {
       "id": "professional-18",
       "collection": "professional",
-      "order": 122,
+      "order": 115,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1398,7 +1321,7 @@
     {
       "id": "everyday-40",
       "collection": "everyday",
-      "order": 123,
+      "order": 116,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -1409,7 +1332,7 @@
     {
       "id": "cinematic-15",
       "collection": "cinematic",
-      "order": 124,
+      "order": 117,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -1420,7 +1343,7 @@
     {
       "id": "bold-30",
       "collection": "bold",
-      "order": 125,
+      "order": 118,
       "tone": "duotone",
       "light": "soft",
       "setting": "studio",
@@ -1431,7 +1354,7 @@
     {
       "id": "editorial-23",
       "collection": "editorial",
-      "order": 126,
+      "order": 119,
       "tone": "monochrome",
       "light": "backlit",
       "setting": "studio",
@@ -1442,7 +1365,7 @@
     {
       "id": "everyday-41",
       "collection": "everyday",
-      "order": 127,
+      "order": 120,
       "tone": "color",
       "light": "natural",
       "setting": "studio",
@@ -1453,7 +1376,7 @@
     {
       "id": "bold-31",
       "collection": "bold",
-      "order": 128,
+      "order": 121,
       "tone": "illustrated",
       "light": "flat",
       "setting": "studio",
@@ -1464,7 +1387,7 @@
     {
       "id": "everyday-42",
       "collection": "everyday",
-      "order": 129,
+      "order": 122,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1475,7 +1398,7 @@
     {
       "id": "professional-19",
       "collection": "professional",
-      "order": 130,
+      "order": 123,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1486,7 +1409,7 @@
     {
       "id": "professional-20",
       "collection": "professional",
-      "order": 131,
+      "order": 124,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1497,7 +1420,7 @@
     {
       "id": "bold-32",
       "collection": "bold",
-      "order": 132,
+      "order": 125,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -1508,7 +1431,7 @@
     {
       "id": "cinematic-16",
       "collection": "cinematic",
-      "order": 133,
+      "order": 126,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -1519,7 +1442,7 @@
     {
       "id": "editorial-24",
       "collection": "editorial",
-      "order": 134,
+      "order": 127,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -1528,20 +1451,9 @@
       "alt": "AI-generated black-and-white portrait with low-key light"
     },
     {
-      "id": "bold-33",
-      "collection": "bold",
-      "order": 135,
-      "tone": "color",
-      "light": "hard",
-      "setting": "studio",
-      "backdrop": "#d81506",
-      "thumbhash": "lckKPxhRn4awS3iMaGR3qGh5ds+H93sJ",
-      "alt": "AI-generated color portrait with hard light"
-    },
-    {
       "id": "bold-34",
       "collection": "bold",
-      "order": 136,
+      "order": 128,
       "tone": "illustrated",
       "light": "flat",
       "setting": "studio",
@@ -1552,7 +1464,7 @@
     {
       "id": "cinematic-17",
       "collection": "cinematic",
-      "order": 137,
+      "order": 129,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1563,7 +1475,7 @@
     {
       "id": "editorial-25",
       "collection": "editorial",
-      "order": 138,
+      "order": 130,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -1574,7 +1486,7 @@
     {
       "id": "editorial-26",
       "collection": "editorial",
-      "order": 139,
+      "order": 131,
       "tone": "monochrome",
       "light": "dappled",
       "setting": "outdoor",
@@ -1585,7 +1497,7 @@
     {
       "id": "cinematic-18",
       "collection": "cinematic",
-      "order": 140,
+      "order": 132,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1596,7 +1508,7 @@
     {
       "id": "editorial-27",
       "collection": "editorial",
-      "order": 141,
+      "order": 133,
       "tone": "monochrome",
       "light": "backlit",
       "setting": "studio",
@@ -1607,7 +1519,7 @@
     {
       "id": "bold-35",
       "collection": "bold",
-      "order": 142,
+      "order": 134,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1618,7 +1530,7 @@
     {
       "id": "bold-36",
       "collection": "bold",
-      "order": 143,
+      "order": 135,
       "tone": "duotone",
       "light": "soft",
       "setting": "studio",
@@ -1629,7 +1541,7 @@
     {
       "id": "everyday-43",
       "collection": "everyday",
-      "order": 144,
+      "order": 136,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1640,7 +1552,7 @@
     {
       "id": "everyday-44",
       "collection": "everyday",
-      "order": 145,
+      "order": 137,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -1651,7 +1563,7 @@
     {
       "id": "everyday-45",
       "collection": "everyday",
-      "order": 146,
+      "order": 138,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1662,7 +1574,7 @@
     {
       "id": "everyday-46",
       "collection": "everyday",
-      "order": 147,
+      "order": 139,
       "tone": "color",
       "light": "flash",
       "setting": "indoor",
@@ -1673,7 +1585,7 @@
     {
       "id": "bold-37",
       "collection": "bold",
-      "order": 148,
+      "order": 140,
       "tone": "color",
       "light": "hard",
       "setting": "outdoor",
@@ -1684,7 +1596,7 @@
     {
       "id": "everyday-47",
       "collection": "everyday",
-      "order": 149,
+      "order": 141,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1695,7 +1607,7 @@
     {
       "id": "cinematic-19",
       "collection": "cinematic",
-      "order": 150,
+      "order": 142,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -1706,7 +1618,7 @@
     {
       "id": "everyday-48",
       "collection": "everyday",
-      "order": 151,
+      "order": 143,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1717,7 +1629,7 @@
     {
       "id": "bold-38",
       "collection": "bold",
-      "order": 152,
+      "order": 144,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1728,7 +1640,7 @@
     {
       "id": "professional-21",
       "collection": "professional",
-      "order": 153,
+      "order": 145,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1737,20 +1649,9 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
-      "id": "cinematic-20",
-      "collection": "cinematic",
-      "order": 154,
-      "tone": "color",
-      "light": "golden-hour",
-      "setting": "indoor",
-      "backdrop": "#1e2c22",
-      "thumbhash": "UTkKHwhobldgZmilaneHmHaGZgNVNUAF",
-      "alt": "AI-generated color portrait with golden-hour light, indoors"
-    },
-    {
       "id": "cinematic-21",
       "collection": "cinematic",
-      "order": 155,
+      "order": 146,
       "tone": "color",
       "light": "golden-hour",
       "setting": "indoor",
@@ -1761,7 +1662,7 @@
     {
       "id": "cinematic-22",
       "collection": "cinematic",
-      "order": 156,
+      "order": 147,
       "tone": "color",
       "light": "golden-hour",
       "setting": "indoor",
@@ -1772,7 +1673,7 @@
     {
       "id": "cinematic-23",
       "collection": "cinematic",
-      "order": 157,
+      "order": 148,
       "tone": "color",
       "light": "golden-hour",
       "setting": "indoor",
@@ -1783,7 +1684,7 @@
     {
       "id": "cinematic-24",
       "collection": "cinematic",
-      "order": 158,
+      "order": 149,
       "tone": "color",
       "light": "golden-hour",
       "setting": "indoor",
@@ -1794,7 +1695,7 @@
     {
       "id": "everyday-49",
       "collection": "everyday",
-      "order": 159,
+      "order": 150,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1805,7 +1706,7 @@
     {
       "id": "everyday-50",
       "collection": "everyday",
-      "order": 160,
+      "order": 151,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1816,7 +1717,7 @@
     {
       "id": "everyday-51",
       "collection": "everyday",
-      "order": 161,
+      "order": 152,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1827,7 +1728,7 @@
     {
       "id": "everyday-52",
       "collection": "everyday",
-      "order": 162,
+      "order": 153,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1838,7 +1739,7 @@
     {
       "id": "everyday-53",
       "collection": "everyday",
-      "order": 163,
+      "order": 154,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1849,7 +1750,7 @@
     {
       "id": "cinematic-25",
       "collection": "cinematic",
-      "order": 164,
+      "order": 155,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1860,7 +1761,7 @@
     {
       "id": "cinematic-26",
       "collection": "cinematic",
-      "order": 165,
+      "order": 156,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1871,7 +1772,7 @@
     {
       "id": "cinematic-27",
       "collection": "cinematic",
-      "order": 166,
+      "order": 157,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1882,7 +1783,7 @@
     {
       "id": "cinematic-28",
       "collection": "cinematic",
-      "order": 167,
+      "order": 158,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1893,7 +1794,7 @@
     {
       "id": "bold-39",
       "collection": "bold",
-      "order": 168,
+      "order": 159,
       "tone": "color",
       "light": "hard",
       "setting": "indoor",
@@ -1904,7 +1805,7 @@
     {
       "id": "bold-40",
       "collection": "bold",
-      "order": 169,
+      "order": 160,
       "tone": "color",
       "light": "hard",
       "setting": "indoor",
@@ -1915,7 +1816,7 @@
     {
       "id": "bold-41",
       "collection": "bold",
-      "order": 170,
+      "order": 161,
       "tone": "color",
       "light": "hard",
       "setting": "indoor",
@@ -1926,7 +1827,7 @@
     {
       "id": "bold-42",
       "collection": "bold",
-      "order": 171,
+      "order": 162,
       "tone": "color",
       "light": "hard",
       "setting": "indoor",
@@ -1937,7 +1838,7 @@
     {
       "id": "everyday-54",
       "collection": "everyday",
-      "order": 172,
+      "order": 163,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1948,7 +1849,7 @@
     {
       "id": "everyday-55",
       "collection": "everyday",
-      "order": 173,
+      "order": 164,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1959,7 +1860,7 @@
     {
       "id": "everyday-56",
       "collection": "everyday",
-      "order": 174,
+      "order": 165,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1970,7 +1871,7 @@
     {
       "id": "everyday-57",
       "collection": "everyday",
-      "order": 175,
+      "order": 166,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1981,7 +1882,7 @@
     {
       "id": "everyday-58",
       "collection": "everyday",
-      "order": 176,
+      "order": 167,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1992,7 +1893,7 @@
     {
       "id": "professional-22",
       "collection": "professional",
-      "order": 177,
+      "order": 168,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2003,7 +1904,7 @@
     {
       "id": "professional-23",
       "collection": "professional",
-      "order": 178,
+      "order": 169,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2014,7 +1915,7 @@
     {
       "id": "professional-24",
       "collection": "professional",
-      "order": 179,
+      "order": 170,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2025,7 +1926,7 @@
     {
       "id": "professional-25",
       "collection": "professional",
-      "order": 180,
+      "order": 171,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -2036,7 +1937,7 @@
     {
       "id": "professional-26",
       "collection": "professional",
-      "order": 181,
+      "order": 172,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2047,7 +1948,7 @@
     {
       "id": "professional-27",
       "collection": "professional",
-      "order": 182,
+      "order": 173,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2058,7 +1959,7 @@
     {
       "id": "professional-28",
       "collection": "professional",
-      "order": 183,
+      "order": 174,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -2069,7 +1970,7 @@
     {
       "id": "professional-29",
       "collection": "professional",
-      "order": 184,
+      "order": 175,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -2080,7 +1981,7 @@
     {
       "id": "bold-43",
       "collection": "bold",
-      "order": 185,
+      "order": 176,
       "tone": "color",
       "light": "hard",
       "setting": "indoor",
@@ -2091,7 +1992,7 @@
     {
       "id": "professional-30",
       "collection": "professional",
-      "order": 186,
+      "order": 177,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -2102,7 +2003,7 @@
     {
       "id": "bold-44",
       "collection": "bold",
-      "order": 187,
+      "order": 178,
       "tone": "color",
       "light": "hard",
       "setting": "indoor",
@@ -2113,7 +2014,7 @@
     {
       "id": "bold-45",
       "collection": "bold",
-      "order": 188,
+      "order": 179,
       "tone": "color",
       "light": "hard",
       "setting": "indoor",
@@ -2124,7 +2025,7 @@
     {
       "id": "bold-46",
       "collection": "bold",
-      "order": 189,
+      "order": 180,
       "tone": "color",
       "light": "hard",
       "setting": "indoor",
@@ -2135,7 +2036,7 @@
     {
       "id": "bold-47",
       "collection": "bold",
-      "order": 190,
+      "order": 181,
       "tone": "color",
       "light": "hard",
       "setting": "indoor",
@@ -2146,7 +2047,7 @@
     {
       "id": "professional-31",
       "collection": "professional",
-      "order": 191,
+      "order": 182,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2157,7 +2058,7 @@
     {
       "id": "professional-32",
       "collection": "professional",
-      "order": 192,
+      "order": 183,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2168,7 +2069,7 @@
     {
       "id": "professional-33",
       "collection": "professional",
-      "order": 193,
+      "order": 184,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2179,7 +2080,7 @@
     {
       "id": "professional-34",
       "collection": "professional",
-      "order": 194,
+      "order": 185,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2190,7 +2091,7 @@
     {
       "id": "professional-35",
       "collection": "professional",
-      "order": 195,
+      "order": 186,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2201,7 +2102,7 @@
     {
       "id": "professional-36",
       "collection": "professional",
-      "order": 196,
+      "order": 187,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2212,7 +2113,7 @@
     {
       "id": "professional-37",
       "collection": "professional",
-      "order": 197,
+      "order": 188,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2223,7 +2124,7 @@
     {
       "id": "professional-38",
       "collection": "professional",
-      "order": 198,
+      "order": 189,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2234,7 +2135,7 @@
     {
       "id": "everyday-59",
       "collection": "everyday",
-      "order": 199,
+      "order": 190,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -2245,7 +2146,7 @@
     {
       "id": "everyday-60",
       "collection": "everyday",
-      "order": 200,
+      "order": 191,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -2256,7 +2157,7 @@
     {
       "id": "everyday-61",
       "collection": "everyday",
-      "order": 201,
+      "order": 192,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -2267,7 +2168,7 @@
     {
       "id": "everyday-62",
       "collection": "everyday",
-      "order": 202,
+      "order": 193,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -2278,7 +2179,7 @@
     {
       "id": "everyday-63",
       "collection": "everyday",
-      "order": 203,
+      "order": 194,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -2289,7 +2190,7 @@
     {
       "id": "everyday-64",
       "collection": "everyday",
-      "order": 204,
+      "order": 195,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -2300,7 +2201,7 @@
     {
       "id": "everyday-65",
       "collection": "everyday",
-      "order": 205,
+      "order": 196,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -2311,7 +2212,7 @@
     {
       "id": "everyday-66",
       "collection": "everyday",
-      "order": 206,
+      "order": 197,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -2322,7 +2223,7 @@
     {
       "id": "professional-39",
       "collection": "professional",
-      "order": 207,
+      "order": 198,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -2333,7 +2234,7 @@
     {
       "id": "everyday-67",
       "collection": "everyday",
-      "order": 208,
+      "order": 199,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -2344,7 +2245,7 @@
     {
       "id": "everyday-68",
       "collection": "everyday",
-      "order": 209,
+      "order": 200,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
