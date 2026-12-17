@@ -612,6 +612,230 @@
     "professional-21": {
       "asset": "1QTBAV1CRYT6EEYAQD925KD2CM",
       "look": "minimal-tailoring"
+    },
+    "cinematic-20": {
+      "asset": "4F7B4TRCSEHPG1F8JHEJXVDXD8",
+      "look": "teal-window-glow"
+    },
+    "cinematic-21": {
+      "asset": "41X2QHW3B4XFD8KC3QMRAJSCZ2",
+      "look": "teal-window-glow"
+    },
+    "cinematic-22": {
+      "asset": "719JFPN3E8FDV4KN07P8AZ0GVY",
+      "look": "teal-window-glow"
+    },
+    "cinematic-23": {
+      "asset": "0BQ9JR99WPT4R474MXFHZMW2C8",
+      "look": "teal-window-glow"
+    },
+    "cinematic-24": {
+      "asset": "2NAGKMWMBGJFD0VB0Z4RMGHTTJ",
+      "look": "teal-window-glow"
+    },
+    "everyday-49": {
+      "asset": "1S30BHC38CZFD33M6F5SJW8WSJ",
+      "look": "lilac-casual"
+    },
+    "everyday-50": {
+      "asset": "4MSQQCY201EASZSX9PEX88KEHV",
+      "look": "lilac-casual"
+    },
+    "everyday-51": {
+      "asset": "74PM91QT3SYR7QSKEAYEG13KP7",
+      "look": "lilac-casual"
+    },
+    "everyday-52": {
+      "asset": "7WEN37FY0HAAHJ9ZFEZYG3JEPB",
+      "look": "lilac-casual"
+    },
+    "everyday-53": {
+      "asset": "3VJ8TVRSYYT5CD62MDPKFHC2CG",
+      "look": "lilac-casual"
+    },
+    "cinematic-25": {
+      "asset": "631B6TSFYP344APCNNTH3KWRCG",
+      "look": "damask-portrait"
+    },
+    "cinematic-26": {
+      "asset": "4C9PKDZ81H3A9Z95BE0WMBKRHV",
+      "look": "damask-portrait"
+    },
+    "cinematic-27": {
+      "asset": "4N6GNV5CDGMW72VB23HA4YGZZ6",
+      "look": "damask-portrait"
+    },
+    "cinematic-28": {
+      "asset": "47ZA4QRCX60MM4ZRNH0GDWXVFG",
+      "look": "damask-portrait"
+    },
+    "bold-39": {
+      "asset": "0BRARVHBVPMMY372MSG1BVWBE4",
+      "look": "teal-sun-flare"
+    },
+    "bold-40": {
+      "asset": "08G4Z1Z755AB1Y0EEPAXTDVAJV",
+      "look": "teal-sun-flare"
+    },
+    "bold-41": {
+      "asset": "1A5WY03HQVD2YZ5DW4H6727W45",
+      "look": "teal-sun-flare"
+    },
+    "bold-42": {
+      "asset": "1VMA4GG7XPHNPC6JNH20KSXNCM",
+      "look": "teal-sun-flare"
+    },
+    "everyday-54": {
+      "asset": "6BP9GXH5XE1MA862HST1QMCH8C",
+      "look": "pine-panel"
+    },
+    "everyday-55": {
+      "asset": "7VBT8YSZSJYQ8D6DJ9GKBWNKE8",
+      "look": "pine-panel"
+    },
+    "everyday-56": {
+      "asset": "6PRW65B2KBP2WHWKSMBQS77Y61",
+      "look": "pine-panel"
+    },
+    "everyday-57": {
+      "asset": "6RAQVBQF4SK9FY0ZFYCEJA20Q7",
+      "look": "pine-panel"
+    },
+    "everyday-58": {
+      "asset": "76GCE7JJQQG0PKW6WM6414ZY55",
+      "look": "pine-panel"
+    },
+    "professional-22": {
+      "asset": "7Y7C8BACNFMHWRDGTR3QDFFB51",
+      "look": "grey-corporate"
+    },
+    "professional-23": {
+      "asset": "38Z51B7F6X2VBQ009AVC2EAZKZ",
+      "look": "grey-corporate"
+    },
+    "professional-24": {
+      "asset": "7D3HNKMCE07XF2BD23TA4HGXYP",
+      "look": "grey-corporate"
+    },
+    "professional-25": {
+      "asset": "3B98JNRXZPA5M86RGXPJ7JXJ90",
+      "look": "black-low-key"
+    },
+    "professional-26": {
+      "asset": "5PZC252ENFV3TVX8RCV51FER4X",
+      "look": "grey-corporate"
+    },
+    "professional-27": {
+      "asset": "0B6V8HSQZAWQR16FJS4G3V5KCR",
+      "look": "grey-corporate"
+    },
+    "professional-28": {
+      "asset": "4BSRGNSXXA5QC77DP9GKZZ4XA0",
+      "look": "black-low-key"
+    },
+    "professional-29": {
+      "asset": "3G7M7C7V3SBBFGGXB6QE272WNQ",
+      "look": "black-low-key"
+    },
+    "bold-43": {
+      "asset": "7FDR8W12WT9N64ESG9731X4HB4",
+      "look": "stage-blue"
+    },
+    "professional-30": {
+      "asset": "50C7F3F31D38SMGTB6VXABAGNV",
+      "look": "black-low-key"
+    },
+    "bold-44": {
+      "asset": "5HF39Q59CW2Z30JC2B5BEZ83TY",
+      "look": "stage-blue"
+    },
+    "bold-45": {
+      "asset": "4H1J1JCBDR3Y91JD4BHTAR01RT",
+      "look": "stage-blue"
+    },
+    "bold-46": {
+      "asset": "5E1EC4T8MZNJRQCCW0EQN8ED5S",
+      "look": "stage-blue"
+    },
+    "bold-47": {
+      "asset": "7HJJDMCVFG8XHEKK3KZV2THZZT",
+      "look": "stage-blue"
+    },
+    "professional-31": {
+      "asset": "5EPYYDTCPB420JDVWM2N5E760S",
+      "look": "canvas-backdrop"
+    },
+    "professional-32": {
+      "asset": "62QCR523GQKJ6JNGZRZ5VBZ94N",
+      "look": "mauve-seamless"
+    },
+    "professional-33": {
+      "asset": "5CD7H7ZE4N1SDP889T6ZR2THJK",
+      "look": "canvas-backdrop"
+    },
+    "professional-34": {
+      "asset": "0J6D8D37GFNGERNAW894V6ES4N",
+      "look": "mauve-seamless"
+    },
+    "professional-35": {
+      "asset": "241N3CZR39MAXMSNBEYWM33AM3",
+      "look": "canvas-backdrop"
+    },
+    "professional-36": {
+      "asset": "2JCWJ0J5KVD2ENM3VCE6Z26W05",
+      "look": "canvas-backdrop"
+    },
+    "professional-37": {
+      "asset": "0V3B8HG3TY0NE860GS80VJC3C4",
+      "look": "mauve-seamless"
+    },
+    "professional-38": {
+      "asset": "4HCKDRWDBRZY96KF6KWTPH0NVA",
+      "look": "mauve-seamless"
+    },
+    "everyday-59": {
+      "asset": "07B8MT8JYEFMW9Z4G1FG1WCDEG",
+      "look": "seaside"
+    },
+    "everyday-60": {
+      "asset": "36RZ4F3PJVSJ2YXVZG36146D6D",
+      "look": "garden-green"
+    },
+    "everyday-61": {
+      "asset": "6DPJNN56CGTZQCBK33XARTGVT6",
+      "look": "seaside"
+    },
+    "everyday-62": {
+      "asset": "2HB29YMNCWTXQDJR5VT8EJ8QXP",
+      "look": "garden-green"
+    },
+    "everyday-63": {
+      "asset": "1R17B9F76XF8XV1GFEHYT9BMQK",
+      "look": "seaside"
+    },
+    "everyday-64": {
+      "asset": "760XM1JGNKRJJNWFW0Y6X2QZ0X",
+      "look": "garden-green"
+    },
+    "everyday-65": {
+      "asset": "0PDXE3VTK361GRWHXMYM13PT6S",
+      "look": "seaside"
+    },
+    "everyday-66": {
+      "asset": "7YPCMEACM79GCJDEYG9PD4Z531",
+      "look": "garden-green"
+    },
+    "professional-39": {
+      "asset": "66AWT0A6QVS2WTXFVWNM166W11",
+      "look": "mauve-seamless"
+    },
+    "everyday-67": {
+      "asset": "0KTAMRHHX6ZNPBQ6GHY37RWH9M",
+      "look": "seaside"
+    },
+    "everyday-68": {
+      "asset": "4RY5VDFX4DGASY0PCYQXYDBTNV",
+      "look": "garden-green"
     }
   }
 }

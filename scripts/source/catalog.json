@@ -248,6 +248,78 @@
       "tone": "monochrome",
       "light": "rim",
       "setting": "studio"
+    },
+    "teal-window-glow": {
+      "collection": "cinematic",
+      "tone": "color",
+      "light": "golden-hour",
+      "setting": "indoor"
+    },
+    "lilac-casual": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "damask-portrait": {
+      "collection": "cinematic",
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor"
+    },
+    "teal-sun-flare": {
+      "collection": "bold",
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor"
+    },
+    "pine-panel": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor"
+    },
+    "grey-corporate": {
+      "collection": "professional",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "black-low-key": {
+      "collection": "professional",
+      "tone": "color",
+      "light": "low-key",
+      "setting": "studio"
+    },
+    "stage-blue": {
+      "collection": "bold",
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor"
+    },
+    "canvas-backdrop": {
+      "collection": "professional",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "mauve-seamless": {
+      "collection": "professional",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "seaside": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor"
+    },
+    "garden-green": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor"
     }
   }
 }
