@@ -1,0 +1,56 @@
+{
+  "name": "human-avatar",
+  "version": "1.0.0",
+  "description": "153 synthetic portrait avatars generated with OpenAI's GPT image model, curated into five collections. CC0.",
+  "keywords": [
+    "avatar",
+    "avatars",
+    "placeholder",
+    "portrait",
+    "profile-picture",
+    "ai-generated",
+    "synthetic",
+    "cc0",
+    "thumbhash"
+  ],
+  "license": "CC0-1.0",
+  "author": "Mona (https://bymona.dev)",
+  "homepage": "https://human-avatar.bymona.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BIAsia/human-avatar.git"
+  },
+  "bugs": "https://github.com/BIAsia/human-avatar/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./manifest.json": "./manifest.json",
+    "./schema.json": "./schema/manifest.schema.json",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "manifest.json",
+    "schema"
+  ],
+  "scripts": {
+    "download": "node scripts/download.mjs",
+    "build:assets": "node scripts/build-assets.mjs",
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs",
+    "site:dev": "pnpm --dir site dev",
+    "site:build": "pnpm --dir site build"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "sharp": "^0.35.6",
+    "thumbhash": "^0.1.1",
+    "typescript": "^7.0.2"
+  }
+}

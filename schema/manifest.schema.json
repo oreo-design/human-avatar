@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://human-avatar.bymona.dev/schema/manifest.schema.json",
+  "title": "human-avatar manifest",
+  "type": "object",
+  "required": ["name", "version", "license", "generator", "digitalSourceType", "sizes", "formats", "path", "collections", "avatars"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "const": "human-avatar" },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+" },
+    "license": { "const": "CC0-1.0" },
+    "generator": {
+      "type": "object",
+      "required": ["vendor", "model"],
+      "properties": { "vendor": { "type": "string" }, "model": { "type": "string" }, "note": { "type": "string" } }
+    },
+    "digitalSourceType": { "const": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia" },
+    "sizes": { "type": "array", "items": { "type": "integer", "minimum": 16 }, "minItems": 1 },
+    "formats": { "type": "array", "items": { "enum": ["avif", "webp"] }, "minItems": 1 },
+    "path": { "const": "avatars/{size}/{id}.{format}" },
+    "collections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "description", "count"],
+        "properties": {
+          "id": { "$ref": "#/$defs/collectionId" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "count": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "avatars": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "collection", "order", "tone", "light", "setting", "backdrop", "thumbhash", "alt"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z]+-\\d{2,}$" },
+          "collection": { "$ref": "#/$defs/collectionId" },
+          "order": { "type": "integer", "minimum": 1 },
+          "tone": { "enum": ["color", "monochrome", "duotone", "illustrated"] },
+          "light": { "enum": ["natural", "soft", "hard", "flash", "dappled", "golden-hour", "low-key", "window", "backlit", "rim", "flat"] },
+          "setting": { "enum": ["studio", "indoor", "outdoor"] },
+          "backdrop": { "type": "string", "pattern": "^#[0-9a-f]{6}$" },
+          "thumbhash": { "type": "string", "contentEncoding": "base64" },
+          "alt": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "collectionId": { "enum": ["everyday", "professional", "bold", "cinematic", "editorial"] }
+  }
+}

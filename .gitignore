@@ -1,0 +1,7 @@
+node_modules/
+.cache/
+.vercel/
+.DS_Store
+site/dist/
+site/public/avatars/
+site/node_modules/
