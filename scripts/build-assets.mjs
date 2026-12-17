@@ -1,6 +1,9 @@
-// Builds every published asset from the Paper export snapshot:
+// Builds every published asset from the curation export:
 //   avatars/<size>/<id>.<format>, manifest.json, src/data.ts, docs/preview.jpg
 // Originals are read from .cache/originals (see scripts/download.mjs).
+// Ids come from scripts/source/registry.json, which is append-only: an asset keeps
+// its id forever, new assets get the next free number in their collection, and
+// removed assets are retired (never reused).
 // Usage: node scripts/build-assets.mjs [--force]
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -9,8 +12,10 @@ import { rgbaToThumbHash } from 'thumbhash';
 
 const root = path.resolve(import.meta.dirname, '..');
 const read = async (p) => JSON.parse(await fs.readFile(path.join(root, p), 'utf8'));
-const source = await read('scripts/source/paper-export.json');
+const curation = await read('scripts/source/curation.json');
 const catalog = await read('scripts/source/catalog.json');
+const registry = await read('scripts/source/registry.json');
+const schema = await read('schema/manifest.schema.json');
 const pkg = await read('package.json');
 const force = process.argv.includes('--force');
 
@@ -38,10 +43,10 @@ const xmp = (id) => `<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
 <?xpacket end="w"?>`;
 
 /** Square crop that reproduces the Paper component: background-size cover × zoom, background-position x/y. */
-async function squareMaster(ulid, look) {
-  const file = path.join(root, '.cache/originals', `${ulid}.png`);
+async function squareMaster(asset, look) {
+  const file = path.join(root, '.cache/originals', `${asset}.png`);
   const { width: w, height: h } = await sharp(file).metadata();
-  const c = source.crop[look] ?? { zoom: 1, x: 0.5, y: 0.5 };
+  const c = catalog.looks[look].crop ?? { zoom: 1, x: 0.5, y: 0.5 };
   const scale = Math.max(MASTER / w, MASTER / h) * c.zoom;
   const sw = Math.max(MASTER, Math.round(w * scale));
   const sh = Math.max(MASTER, Math.round(h * scale));
@@ -73,27 +78,64 @@ async function thumbhash(master) {
 const exists = (p) => fs.access(p).then(() => true, () => false);
 
 const collections = catalog.collections;
-const collectionById = Object.fromEntries(collections.map((c) => [c.id, c]));
-const counters = Object.fromEntries(collections.map((c) => [c.id, 0]));
+const enums = Object.fromEntries(
+  ['tone', 'light', 'setting'].map((k) => [k, schema.properties.avatars.items.properties[k].enum]),
+);
+const collectionIds = schema.$defs.collectionId.enum;
+for (const c of collections) if (!collectionIds.includes(c.id)) throw new Error(`Collection ${c.id} is missing from the schema`);
+for (const [look, meta] of Object.entries(catalog.looks)) {
+  if (!collectionIds.includes(meta.collection)) throw new Error(`${look}: unknown collection ${meta.collection}`);
+  for (const k of Object.keys(enums)) if (!enums[k].includes(meta[k])) throw new Error(`${look}: ${k} "${meta[k]}" is not in the schema`);
+}
+
+// ── id assignment (append-only registry) ──
+const idByAsset = new Map(Object.entries(registry.ids).filter(([, r]) => !r.retired).map(([id, r]) => [r.asset, id]));
+const nextNumber = Object.fromEntries(collections.map((c) => [c.id, 0]));
+for (const id of Object.keys(registry.ids)) {
+  const [, col, n] = id.match(/^([a-z]+)-(\d+)$/);
+  nextNumber[col] = Math.max(nextNumber[col] ?? 0, Number(n));
+}
+const picked = new Set(curation.picks.map((p) => p.asset));
+if (picked.size !== curation.picks.length) throw new Error('Duplicate asset in curation picks');
+const fresh = new Set();
+for (const { asset, look } of curation.picks) {
+  const collection = catalog.looks[look]?.collection;
+  if (!collection) throw new Error(`No catalog entry for look ${look}`);
+  const existing = idByAsset.get(asset);
+  if (existing) {
+    if (!existing.startsWith(`${collection}-`)) throw new Error(`${existing} would move to ${collection}; ids never change collection. Retire it and add the asset again instead.`);
+    registry.ids[existing].look = look;
+    continue;
+  }
+  const id = `${collection}-${String(++nextNumber[collection]).padStart(2, '0')}`;
+  registry.ids[id] = { asset, look };
+  idByAsset.set(asset, id);
+  fresh.add(id);
+}
+for (const [id, r] of Object.entries(registry.ids)) {
+  if (r.retired || picked.has(r.asset)) continue;
+  r.retired = true;
+  for (const size of SIZES) for (const format of FORMATS) await fs.rm(path.join(root, 'avatars', String(size), `${id}.${format}`), { force: true });
+  console.log('retired', id);
+}
+
 const lightPhrase = { natural: 'natural light', soft: 'soft light', hard: 'hard light', flash: 'direct flash', dappled: 'dappled light', 'golden-hour': 'golden-hour light', 'low-key': 'low-key light', window: 'window light', backlit: 'backlight', rim: 'rim light', flat: 'flat color' };
 const tonePhrase = { color: 'color', monochrome: 'black-and-white', duotone: 'blue duotone', illustrated: 'illustrated' };
 
 const avatars = [];
 const masters = [];
-for (const [i, [look, portrait]] of source.picks.entries()) {
+for (const [i, { asset, look }] of curation.picks.entries()) {
   const meta = catalog.looks[look];
-  if (!meta) throw new Error(`No catalog entry for look ${look}`);
-  const ulid = source.looks[look][portrait - 1];
-  const collection = meta.collection;
-  const id = `${collection}-${String(++counters[collection]).padStart(2, '0')}`;
-  const master = await squareMaster(ulid, look);
+  const id = idByAsset.get(asset);
+  const master = await squareMaster(asset, look);
   masters.push(master);
 
   for (const size of SIZES) {
     await fs.mkdir(path.join(root, 'avatars', String(size)), { recursive: true });
     for (const format of FORMATS) {
       const out = path.join(root, 'avatars', String(size), `${id}.${format}`);
-      if (!force && (await exists(out))) continue;
+      // an id always maps to the same asset, so an existing file is current unless forced
+      if (!force && !fresh.has(id) && (await exists(out))) continue;
       let img = sharp(master).resize(size, size, { kernel: 'lanczos3' }).withXmp(xmp(id));
       img = format === 'avif' ? img.avif({ quality: size >= 512 ? 58 : 62, effort: 6 }) : img.webp({ quality: size >= 512 ? 82 : 86, effort: 6 });
       await img.toFile(out);
@@ -102,7 +144,7 @@ for (const [i, [look, portrait]] of source.picks.entries()) {
 
   avatars.push({
     id,
-    collection,
+    collection: meta.collection,
     order: i + 1,
     tone: meta.tone,
     light: meta.light,
@@ -110,9 +152,8 @@ for (const [i, [look, portrait]] of source.picks.entries()) {
     backdrop: await backdropColor(master),
     thumbhash: await thumbhash(master),
     alt: `AI-generated ${tonePhrase[meta.tone]} portrait with ${lightPhrase[meta.light]}${meta.setting === 'outdoor' ? ', outdoors' : meta.setting === 'indoor' ? ', indoors' : ''}`,
-    source: { look, portrait, asset: ulid },
   });
-  process.stdout.write(`\r${i + 1}/${source.picks.length} ${id}      `);
+  process.stdout.write(`\r${i + 1}/${curation.picks.length} ${id}      `);
 }
 process.stdout.write('\n');
 
@@ -127,15 +168,11 @@ const manifest = {
   formats: FORMATS,
   path: 'avatars/{size}/{id}.{format}',
   collections: collections.map((c) => ({ ...c, count: avatars.filter((a) => a.collection === c.id).length })),
-  avatars: avatars.map(({ source: _s, ...a }) => a),
+  avatars,
 };
 await fs.writeFile(path.join(root, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
 
-// Provenance stays in the repo, outside the public manifest.
-await fs.writeFile(
-  path.join(root, 'scripts/source/provenance.json'),
-  JSON.stringify(Object.fromEntries(avatars.map((a) => [a.id, a.source])), null, 2) + '\n',
-);
+await fs.writeFile(path.join(root, 'scripts/source/registry.json'), JSON.stringify(registry, null, 2) + '\n');
 
 // Typed data module for the package entry point.
 const lit = (v) => JSON.stringify(v);
@@ -145,6 +182,9 @@ await fs.writeFile(
 export const SIZES = ${lit(SIZES)} as const;
 export const FORMATS = ${lit(FORMATS)} as const;
 export const COLLECTION_IDS = ${lit(collections.map((c) => c.id))} as const;
+export const TONES = ${lit(enums.tone)} as const;
+export const LIGHTS = ${lit(enums.light)} as const;
+export const SETTINGS = ${lit(enums.setting)} as const;
 export const AVATAR_IDS = [
 ${avatars.map((a) => `  ${lit(a.id)},`).join('\n')}
 ] as const;
@@ -169,4 +209,4 @@ const tiles = await Promise.all(masters.map(async (m, i) => ({
 await fs.mkdir(path.join(root, 'docs'), { recursive: true });
 await sharp({ create: { width: W, height: H, channels: 3, background: '#ffffff' } }).composite(tiles).jpeg({ quality: 84, mozjpeg: true }).toFile(path.join(root, 'docs/preview.jpg'));
 
-console.log('avatars', avatars.length, Object.entries(counters).map(([k, v]) => `${k}:${v}`).join(' '));
+console.log('avatars', avatars.length, collections.map((c) => `${c.id}:${avatars.filter((a) => a.collection === c.id).length}`).join(' '), fresh.size ? `new: ${[...fresh].join(' ')}` : '');

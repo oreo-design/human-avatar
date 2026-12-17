@@ -2,6 +2,9 @@
 export const SIZES = [128, 256, 512, 1024];
 export const FORMATS = ["avif", "webp"];
 export const COLLECTION_IDS = ["everyday", "professional", "bold", "cinematic", "editorial"];
+export const TONES = ["color", "monochrome", "duotone", "illustrated"];
+export const LIGHTS = ["natural", "soft", "hard", "flash", "dappled", "golden-hour", "low-key", "window", "backlit", "rim", "flat"];
+export const SETTINGS = ["studio", "indoor", "outdoor"];
 export const AVATAR_IDS = [
     "everyday-01",
     "everyday-02",

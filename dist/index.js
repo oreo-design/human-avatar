@@ -1,8 +1,11 @@
-import { AVATARS, COLLECTIONS, FORMATS, SIZES } from './data.js';
+import { AVATARS, COLLECTIONS, FORMATS, LIGHTS, SETTINGS, SIZES, TONES } from './data.js';
 export const avatars = AVATARS;
 export const collections = COLLECTIONS;
 export const sizes = SIZES;
 export const formats = FORMATS;
+export const tones = TONES;
+export const lights = LIGHTS;
+export const settings = SETTINGS;
 export const DEFAULT_BASE_URL = 'https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/';
 const byId = new Map(avatars.map((a) => [a.id, a]));
 export function isAvatarId(value) {
@@ -69,7 +72,11 @@ export function avatarUrl(avatar, options = {}) {
     const base = (options.baseUrl ?? DEFAULT_BASE_URL).replace(/\/?$/, '/');
     return `${base}avatars/${snapSize(options.size ?? 256)}/${id}.${options.format ?? 'webp'}`;
 }
-/** `srcset` for a rendered CSS size, covering 1x and 2x screens. */
-export function avatarSrcSet(avatar, cssSize, options = {}) {
-    return [1, 2].map((dpr) => `${avatarUrl(avatar, { ...options, size: cssSize * dpr })} ${dpr}x`).join(', ');
+/**
+ * `srcset` with width descriptors for every published size. Pair it with a
+ * `sizes` attribute (e.g. `sizes="48px"`) and the browser picks the right file
+ * for the screen's pixel density.
+ */
+export function avatarSrcSet(avatar, options = {}) {
+    return sizes.map((size) => `${avatarUrl(avatar, { ...options, size })} ${size}w`).join(', ');
 }

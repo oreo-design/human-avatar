@@ -1,23 +1,12 @@
-import { AVATARS, AVATAR_IDS, COLLECTIONS, COLLECTION_IDS, FORMATS, SIZES } from './data.js';
+import { AVATARS, AVATAR_IDS, COLLECTIONS, COLLECTION_IDS, FORMATS, LIGHTS, SETTINGS, SIZES, TONES } from './data.js';
 
 export type AvatarId = (typeof AVATAR_IDS)[number];
 export type CollectionId = (typeof COLLECTION_IDS)[number];
 export type AvatarSize = (typeof SIZES)[number];
 export type AvatarFormat = (typeof FORMATS)[number];
-export type Tone = 'color' | 'monochrome' | 'duotone' | 'illustrated';
-export type Light =
-  | 'natural'
-  | 'soft'
-  | 'hard'
-  | 'flash'
-  | 'dappled'
-  | 'golden-hour'
-  | 'low-key'
-  | 'window'
-  | 'backlit'
-  | 'rim'
-  | 'flat';
-export type Setting = 'studio' | 'indoor' | 'outdoor';
+export type Tone = (typeof TONES)[number];
+export type Light = (typeof LIGHTS)[number];
+export type Setting = (typeof SETTINGS)[number];
 
 export interface Avatar {
   /** Stable, append-only identifier, e.g. `bold-07`. */
@@ -64,6 +53,9 @@ export const avatars: readonly Avatar[] = AVATARS as readonly Avatar[];
 export const collections: readonly Collection[] = COLLECTIONS as readonly Collection[];
 export const sizes: readonly AvatarSize[] = SIZES;
 export const formats: readonly AvatarFormat[] = FORMATS;
+export const tones: readonly Tone[] = TONES;
+export const lights: readonly Light[] = LIGHTS;
+export const settings: readonly Setting[] = SETTINGS;
 
 export const DEFAULT_BASE_URL = 'https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/';
 
@@ -146,7 +138,11 @@ export function avatarUrl(avatar: Avatar | AvatarId, options: UrlOptions = {}): 
   return `${base}avatars/${snapSize(options.size ?? 256)}/${id}.${options.format ?? 'webp'}`;
 }
 
-/** `srcset` for a rendered CSS size, covering 1x and 2x screens. */
-export function avatarSrcSet(avatar: Avatar | AvatarId, cssSize: number, options: Omit<UrlOptions, 'size'> = {}): string {
-  return [1, 2].map((dpr) => `${avatarUrl(avatar, { ...options, size: cssSize * dpr })} ${dpr}x`).join(', ');
+/**
+ * `srcset` with width descriptors for every published size. Pair it with a
+ * `sizes` attribute (e.g. `sizes="48px"`) and the browser picks the right file
+ * for the screen's pixel density.
+ */
+export function avatarSrcSet(avatar: Avatar | AvatarId, options: Omit<UrlOptions, 'size'> = {}): string {
+  return sizes.map((size) => `${avatarUrl(avatar, { ...options, size })} ${size}w`).join(', ');
 }

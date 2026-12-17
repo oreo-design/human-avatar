@@ -5,3 +5,4 @@ node_modules/
 site/dist/
 site/public/
 site/node_modules/
+.vercel

@@ -57,16 +57,16 @@ import { pickAvatar, avatarUrl, avatarSrcSet, listAvatars, getAvatar } from 'hum
 // Same seed → same face, on every device. No database, no network call.
 const avatar = pickAvatar(user.id, { collection: 'everyday' });
 
-avatarUrl(avatar, { size: 96 });           // https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/avatars/128/everyday-21.webp
+avatarUrl(avatar, { size: 96 });           // …/avatars/128/<id>.webp (snaps up to a published size)
 avatarUrl(avatar, { size: 96, format: 'avif', baseUrl: 'https://human-avatar.bymona.dev' });
-avatarSrcSet(avatar, 48);                  // "…/128/… 1x, …/128/… 2x"
+avatarSrcSet(avatar);                      // "…/128/<id>.webp 128w, …/256/<id>.webp 256w, …"
 
 listAvatars({ collection: ['bold', 'cinematic'], setting: 'outdoor' });
 getAvatar('editorial-07');
 ```
 
 ```tsx
-<img src={avatarUrl(a, { size: 96 })} srcSet={avatarSrcSet(a, 48)} width={48} height={48} alt={a.alt}
+<img src={avatarUrl(a, { size: 96 })} srcSet={avatarSrcSet(a)} sizes="48px" width={48} height={48} alt={a.alt}
      style={{ borderRadius: '50%', background: a.backdrop }} />
 ```
 
@@ -91,7 +91,7 @@ Each entry in [`manifest.json`](manifest.json):
 
 | Field | Values |
 |---|---|
-| `id` | Stable and append-only. An id is never renumbered or reused. |
+| `id` | Stable and append-only (see [`scripts/source/registry.json`](scripts/source/registry.json)). An id is never renumbered or reused. |
 | `collection` | `everyday` `professional` `bold` `cinematic` `editorial` |
 | `order` | Position in the curated order |
 | `tone` | `color` `monochrome` `duotone` `illustrated` |
@@ -107,11 +107,11 @@ The schema is published at [`schema/manifest.schema.json`](schema/manifest.schem
 
 1. Portraits were generated with OpenAI's GPT image model across a few dozen photographic looks.
 2. The best 153 were hand-picked on a [Paper](https://paper.design) canvas.
-3. `scripts/build-assets.mjs` crops each to a square (matching the curation canvas), encodes AVIF/WebP at 4 sizes, embeds IPTC/XMP disclosure, and computes backdrop colors and ThumbHashes.
+3. `scripts/build-assets.mjs` assigns ids from an append-only registry, crops each to a square (matching the curation canvas), encodes AVIF/WebP at 4 sizes, embeds IPTC/XMP disclosure, and computes backdrop colors and ThumbHashes.
 
 ```sh
 pnpm install
-pnpm download        # fetch originals into .cache/ (from the curation export)
+pnpm download        # fetch the curated originals into .cache/
 pnpm build:assets    # avatars/, manifest.json, src/data.ts, docs/preview.jpg
 pnpm build && pnpm test
 pnpm site:dev        # the intro site in site/

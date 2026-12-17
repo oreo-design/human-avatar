@@ -1,55 +1,253 @@
 {
-  "$comment": "Maps each source look from the Paper file to a public collection and English attributes. Source look labels stay here for provenance only; they never appear in the public manifest.",
+  "$comment": "Looks are internal provenance only: each maps to a public collection plus English attributes. crop reproduces the curation canvas (background-size: cover × zoom at x/y).",
   "collections": [
-    { "id": "everyday", "name": "Everyday", "description": "Natural light, real places, easy expressions. For consumer apps, communities and social products." },
-    { "id": "professional", "name": "Professional", "description": "Clean backdrops and composed gazes. For team pages, testimonials and B2B products." },
-    { "id": "bold", "name": "Bold", "description": "Saturated color fields, hard light and graphic crops. For brands that want to be noticed." },
-    { "id": "cinematic", "name": "Cinematic", "description": "Low-key, warm and film-graded. For storytelling, media and premium products." },
-    { "id": "editorial", "name": "Editorial", "description": "Black and white with sculpted light. For magazines, portfolios and quiet luxury." }
+    {
+      "id": "everyday",
+      "name": "Everyday",
+      "description": "Natural light, real places, easy expressions. For consumer apps, communities and social products."
+    },
+    {
+      "id": "professional",
+      "name": "Professional",
+      "description": "Clean backdrops and composed gazes. For team pages, testimonials and B2B products."
+    },
+    {
+      "id": "bold",
+      "name": "Bold",
+      "description": "Saturated color fields, hard light and graphic crops. For brands that want to be noticed."
+    },
+    {
+      "id": "cinematic",
+      "name": "Cinematic",
+      "description": "Low-key, warm and film-graded. For storytelling, media and premium products."
+    },
+    {
+      "id": "editorial",
+      "name": "Editorial",
+      "description": "Black and white with sculpted light. For magazines, portfolios and quiet luxury."
+    }
   ],
   "looks": {
-    "原野胶片": { "collection": "everyday", "tone": "color", "light": "natural", "setting": "outdoor" },
-    "柔焦晨光": { "collection": "everyday", "tone": "color", "light": "soft", "setting": "indoor" },
-    "校园快照": { "collection": "everyday", "tone": "color", "light": "soft", "setting": "studio" },
-    "复古针织": { "collection": "everyday", "tone": "color", "light": "soft", "setting": "studio" },
-    "复古卡其": { "collection": "everyday", "tone": "color", "light": "soft", "setting": "studio" },
-    "室内闪光": { "collection": "everyday", "tone": "color", "light": "flash", "setting": "indoor" },
-    "林间光斑": { "collection": "everyday", "tone": "color", "light": "dappled", "setting": "outdoor" },
-    "奶油日光": { "collection": "everyday", "tone": "color", "light": "natural", "setting": "studio" },
-    "雪山日光": { "collection": "everyday", "tone": "color", "light": "natural", "setting": "outdoor" },
-    "晴空暖阳": { "collection": "everyday", "tone": "color", "light": "golden-hour", "setting": "outdoor" },
-    "旷野夕照": { "collection": "everyday", "tone": "color", "light": "golden-hour", "setting": "outdoor" },
-    "青绿复古": { "collection": "everyday", "tone": "color", "light": "soft", "setting": "studio" },
-
-    "白底特写": { "collection": "professional", "tone": "color", "light": "soft", "setting": "studio" },
-    "雾蓝阴天": { "collection": "professional", "tone": "color", "light": "soft", "setting": "studio" },
-    "极简正装": { "collection": "professional", "tone": "color", "light": "soft", "setting": "studio" },
-    "青绿影棚": { "collection": "professional", "tone": "color", "light": "soft", "setting": "studio" },
-    "暖棕肖像": { "collection": "professional", "tone": "color", "light": "soft", "setting": "studio" },
-
-    "朱红影棚": { "collection": "bold", "tone": "color", "light": "hard", "setting": "studio" },
-    "明黄侧光": { "collection": "bold", "tone": "color", "light": "hard", "setting": "studio" },
-    "运动撞色": { "collection": "bold", "tone": "color", "light": "hard", "setting": "studio" },
-    "深蓝硬光": { "collection": "bold", "tone": "color", "light": "hard", "setting": "studio" },
-    "晴空特写": { "collection": "bold", "tone": "color", "light": "hard", "setting": "outdoor" },
-    "红光荒野 · 男像": { "collection": "bold", "tone": "color", "light": "low-key", "setting": "outdoor" },
-    "红光荒野 · 女像": { "collection": "bold", "tone": "color", "light": "low-key", "setting": "outdoor" },
-    "蓝晒印相": { "collection": "bold", "tone": "duotone", "light": "soft", "setting": "studio" },
-    "波普拼贴": { "collection": "bold", "tone": "illustrated", "light": "flat", "setting": "studio" },
-    "金鱼幻境": { "collection": "bold", "tone": "color", "light": "low-key", "setting": "studio" },
-
-    "暖光 · 男像": { "collection": "cinematic", "tone": "color", "light": "low-key", "setting": "indoor" },
-    "暖光 · 女像": { "collection": "cinematic", "tone": "color", "light": "low-key", "setting": "indoor" },
-    "午夜礼服": { "collection": "cinematic", "tone": "color", "light": "low-key", "setting": "studio" },
-    "橄榄窗光": { "collection": "cinematic", "tone": "color", "light": "window", "setting": "indoor" },
-    "琥珀胶片": { "collection": "cinematic", "tone": "color", "light": "low-key", "setting": "indoor" },
-    "酒红柔光": { "collection": "cinematic", "tone": "color", "light": "soft", "setting": "studio" },
-
-    "黑白逆光": { "collection": "editorial", "tone": "monochrome", "light": "backlit", "setting": "studio" },
-    "黑白影棚 · 男像": { "collection": "editorial", "tone": "monochrome", "light": "low-key", "setting": "studio" },
-    "黑白影棚 · 女像": { "collection": "editorial", "tone": "monochrome", "light": "low-key", "setting": "studio" },
-    "银盐特写": { "collection": "editorial", "tone": "monochrome", "light": "soft", "setting": "studio" },
-    "黑白斑影": { "collection": "editorial", "tone": "monochrome", "light": "dappled", "setting": "outdoor" },
-    "暗夜轮廓": { "collection": "editorial", "tone": "monochrome", "light": "rim", "setting": "studio" }
+    "meadow-film": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor"
+    },
+    "soft-focus-dawn": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor"
+    },
+    "campus-snapshot": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "vintage-knit": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "vintage-khaki": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "indoor-flash": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "flash",
+      "setting": "indoor"
+    },
+    "dappled-forest": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "dappled",
+      "setting": "outdoor"
+    },
+    "cream-daylight": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "natural",
+      "setting": "studio"
+    },
+    "alpine-sun": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor"
+    },
+    "clear-sky-warmth": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "golden-hour",
+      "setting": "outdoor"
+    },
+    "open-field-dusk": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "golden-hour",
+      "setting": "outdoor"
+    },
+    "teal-retro": {
+      "collection": "everyday",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "white-closeup": {
+      "collection": "professional",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "overcast-blue": {
+      "collection": "professional",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "minimal-tailoring": {
+      "collection": "professional",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "teal-studio": {
+      "collection": "professional",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "umber-portrait": {
+      "collection": "professional",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "vermilion-studio": {
+      "collection": "bold",
+      "tone": "color",
+      "light": "hard",
+      "setting": "studio"
+    },
+    "yellow-side-light": {
+      "collection": "bold",
+      "tone": "color",
+      "light": "hard",
+      "setting": "studio"
+    },
+    "sport-color-block": {
+      "collection": "bold",
+      "tone": "color",
+      "light": "hard",
+      "setting": "studio"
+    },
+    "navy-hard-light": {
+      "collection": "bold",
+      "tone": "color",
+      "light": "hard",
+      "setting": "studio"
+    },
+    "sky-closeup": {
+      "collection": "bold",
+      "tone": "color",
+      "light": "hard",
+      "setting": "outdoor"
+    },
+    "red-wilds": {
+      "collection": "bold",
+      "tone": "color",
+      "light": "low-key",
+      "setting": "outdoor"
+    },
+    "cyanotype": {
+      "collection": "bold",
+      "tone": "duotone",
+      "light": "soft",
+      "setting": "studio",
+      "crop": {
+        "zoom": 1.32,
+        "x": 0.5,
+        "y": 0.38
+      }
+    },
+    "pop-collage": {
+      "collection": "bold",
+      "tone": "illustrated",
+      "light": "flat",
+      "setting": "studio"
+    },
+    "goldfish-reverie": {
+      "collection": "bold",
+      "tone": "color",
+      "light": "low-key",
+      "setting": "studio"
+    },
+    "warm-glow": {
+      "collection": "cinematic",
+      "tone": "color",
+      "light": "low-key",
+      "setting": "indoor"
+    },
+    "midnight-formal": {
+      "collection": "cinematic",
+      "tone": "color",
+      "light": "low-key",
+      "setting": "studio"
+    },
+    "olive-window": {
+      "collection": "cinematic",
+      "tone": "color",
+      "light": "window",
+      "setting": "indoor"
+    },
+    "amber-film": {
+      "collection": "cinematic",
+      "tone": "color",
+      "light": "low-key",
+      "setting": "indoor"
+    },
+    "burgundy-soft": {
+      "collection": "cinematic",
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "mono-backlight": {
+      "collection": "editorial",
+      "tone": "monochrome",
+      "light": "backlit",
+      "setting": "studio"
+    },
+    "mono-studio": {
+      "collection": "editorial",
+      "tone": "monochrome",
+      "light": "low-key",
+      "setting": "studio"
+    },
+    "silver-gelatin": {
+      "collection": "editorial",
+      "tone": "monochrome",
+      "light": "soft",
+      "setting": "studio"
+    },
+    "mono-dapple": {
+      "collection": "editorial",
+      "tone": "monochrome",
+      "light": "dappled",
+      "setting": "outdoor"
+    },
+    "night-rim": {
+      "collection": "editorial",
+      "tone": "monochrome",
+      "light": "rim",
+      "setting": "studio"
+    }
   }
 }

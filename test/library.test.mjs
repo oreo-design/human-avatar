@@ -12,15 +12,22 @@ test('manifest matches its schema', () => {
   assert.ok(validate(manifest), JSON.stringify(validate.errors));
 });
 
-test('ids are unique, numbered per collection and every file exists', () => {
+test('ids are unique, prefixed by their collection and every file exists', () => {
   assert.equal(new Set(avatars.map((a) => a.id)).size, avatars.length);
   for (const c of collections) {
     const ids = avatars.filter((a) => a.collection === c.id).map((a) => a.id);
     assert.equal(ids.length, c.count);
-    ids.forEach((id, i) => assert.equal(id, `${c.id}-${String(i + 1).padStart(2, '0')}`));
+    ids.forEach((id) => assert.match(id, new RegExp(`^${c.id}-\\d{2,}$`)));
   }
   for (const a of avatars) for (const s of sizes) for (const f of formats)
     assert.ok(fs.existsSync(new URL(`../avatars/${s}/${a.id}.${f}`, import.meta.url)), `${s}/${a.id}.${f}`);
+});
+
+test('registry is append-only and covers every avatar', () => {
+  const registry = JSON.parse(fs.readFileSync(new URL('../scripts/source/registry.json', import.meta.url)));
+  const live = Object.entries(registry.ids).filter(([, r]) => !r.retired);
+  assert.deepEqual(live.map(([id]) => id).sort(), avatars.map((a) => a.id).sort());
+  assert.equal(new Set(Object.values(registry.ids).map((r) => r.asset)).size, Object.keys(registry.ids).length, 'one id per asset');
 });
 
 test('package data mirrors manifest', () => {
@@ -50,5 +57,5 @@ test('urls snap to published sizes', () => {
   assert.equal(avatarUrl('bold-01'), 'https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/avatars/256/bold-01.webp');
   assert.equal(avatarUrl(getAvatar('bold-01'), { size: 300, format: 'avif', baseUrl: 'https://x.dev' }), 'https://x.dev/avatars/512/bold-01.avif');
   assert.equal(avatarUrl('bold-01', { size: 9999 }).includes('/1024/'), true);
-  assert.equal(avatarSrcSet('bold-01', 64, { baseUrl: '/' }), '/avatars/128/bold-01.webp 1x, /avatars/128/bold-01.webp 2x');
+  assert.equal(avatarSrcSet('bold-01', { baseUrl: '/' }), '/avatars/128/bold-01.webp 128w, /avatars/256/bold-01.webp 256w, /avatars/512/bold-01.webp 512w, /avatars/1024/bold-01.webp 1024w');
 });

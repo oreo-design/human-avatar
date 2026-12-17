@@ -1,11 +1,11 @@
-import { AVATAR_IDS, COLLECTION_IDS, FORMATS, SIZES } from './data.js';
+import { AVATAR_IDS, COLLECTION_IDS, FORMATS, LIGHTS, SETTINGS, SIZES, TONES } from './data.js';
 export type AvatarId = (typeof AVATAR_IDS)[number];
 export type CollectionId = (typeof COLLECTION_IDS)[number];
 export type AvatarSize = (typeof SIZES)[number];
 export type AvatarFormat = (typeof FORMATS)[number];
-export type Tone = 'color' | 'monochrome' | 'duotone' | 'illustrated';
-export type Light = 'natural' | 'soft' | 'hard' | 'flash' | 'dappled' | 'golden-hour' | 'low-key' | 'window' | 'backlit' | 'rim' | 'flat';
-export type Setting = 'studio' | 'indoor' | 'outdoor';
+export type Tone = (typeof TONES)[number];
+export type Light = (typeof LIGHTS)[number];
+export type Setting = (typeof SETTINGS)[number];
 export interface Avatar {
     /** Stable, append-only identifier, e.g. `bold-07`. */
     readonly id: AvatarId;
@@ -47,6 +47,9 @@ export declare const avatars: readonly Avatar[];
 export declare const collections: readonly Collection[];
 export declare const sizes: readonly AvatarSize[];
 export declare const formats: readonly AvatarFormat[];
+export declare const tones: readonly Tone[];
+export declare const lights: readonly Light[];
+export declare const settings: readonly Setting[];
 export declare const DEFAULT_BASE_URL = "https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/";
 export declare function isAvatarId(value: string): value is AvatarId;
 export declare function getAvatar(id: AvatarId): Avatar;
@@ -60,5 +63,9 @@ export declare function listAvatars(filter?: AvatarFilter): Avatar[];
  */
 export declare function pickAvatar(seed: string | number, filter?: AvatarFilter): Avatar;
 export declare function avatarUrl(avatar: Avatar | AvatarId, options?: UrlOptions): string;
-/** `srcset` for a rendered CSS size, covering 1x and 2x screens. */
-export declare function avatarSrcSet(avatar: Avatar | AvatarId, cssSize: number, options?: Omit<UrlOptions, 'size'>): string;
+/**
+ * `srcset` with width descriptors for every published size. Pair it with a
+ * `sizes` attribute (e.g. `sizes="48px"`) and the browser picks the right file
+ * for the screen's pixel density.
+ */
+export declare function avatarSrcSet(avatar: Avatar | AvatarId, options?: Omit<UrlOptions, 'size'>): string;
