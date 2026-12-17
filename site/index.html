@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>human-avatar — %COUNT% AI-generated portrait avatars, free (CC0)</title>
-    <meta name="description" content="%COUNT% synthetic portrait avatars generated with OpenAI's GPT image model and curated into five collections: Everyday, Professional, Bold, Cinematic and Editorial. Free under CC0, with a tiny TypeScript API and CDN URLs." />
+    <meta name="description" content="%COUNT% portrait avatars generated with OpenAI's GPT image model, in five collections: Everyday, Professional, Bold, Cinematic and Editorial. CC0, with a TypeScript API and CDN URLs." />
     <link rel="canonical" href="%SITE_URL%/" />
     <meta name="theme-color" content="#ffffff" />
     <meta name="color-scheme" content="light" />
@@ -17,15 +17,15 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="human-avatar" />
     <meta property="og:url" content="%SITE_URL%/" />
-    <meta property="og:title" content="human-avatar — %COUNT% faces. None of them real." />
-    <meta property="og:description" content="AI-generated portrait avatars (OpenAI GPT image), curated into five collections. Free under CC0." />
+    <meta property="og:title" content="human-avatar" />
+    <meta property="og:description" content="%COUNT% portrait avatars generated with OpenAI's GPT image model. CC0." />
     <meta property="og:image" content="%SITE_URL%/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="A dense grid of circular AI-generated portrait avatars" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="human-avatar — %COUNT% faces. None of them real." />
-    <meta name="twitter:description" content="AI-generated portrait avatars, curated into five collections. Free under CC0." />
+    <meta name="twitter:title" content="human-avatar" />
+    <meta name="twitter:description" content="%COUNT% portrait avatars generated with OpenAI's GPT image model. CC0." />
     <meta name="twitter:image" content="%SITE_URL%/og.jpg" />
     <link rel="alternate" type="application/json" href="/manifest.json" title="human-avatar manifest" />
     <!--jsonld-->
@@ -40,15 +40,11 @@
     </header>
 
     <main>
-      <section class="hero" aria-labelledby="title">
-        <p class="meta">v%VERSION% · CC0 · %COUNT% portraits</p>
-        <h1 id="title"><span>%COUNT% faces.</span> <span class="dim">None of them real.</span></h1>
-        <div class="lede">
-          <p>A free avatar library of synthetic portraits, <strong>generated with OpenAI's GPT image model</strong> and hand-picked into five collections. Every face is fictional. Use them anywhere: CC0.</p>
-          <button class="install" type="button" data-copy="npm i human-avatar" data-track="copy_install">
-            <code>npm i human-avatar</code><span class="copy-hint" aria-hidden="true">copy</span>
-          </button>
-        </div>
+      <section class="intro">
+        <h1>%COUNT% portrait avatars generated with OpenAI's GPT image model. Free to use (CC0).</h1>
+        <button class="install" type="button" data-copy="npm i human-avatar" data-track="copy_install">
+          <code>npm i human-avatar</code><span class="copy-hint" aria-hidden="true">copy</span>
+        </button>
       </section>
 
       <section class="stage" aria-label="All avatars">
@@ -59,9 +55,8 @@
 
       <section class="seed" aria-labelledby="seed-title">
         <div class="seed-copy">
-          <p class="kicker">pickAvatar(seed)</p>
-          <h2 id="seed-title">Same seed,<br />same face.</h2>
-          <p>Pass any user id, email or name. You get the same portrait on every device, with no database and no network call. Adding new avatars in later versions keeps existing seeds where they are.</p>
+          <h2 id="seed-title">Pick by seed</h2>
+          <p>The same string always returns the same avatar.</p>
         </div>
         <div class="seed-play">
           <label class="field">
@@ -78,9 +73,8 @@
 
       <section class="usage" aria-labelledby="usage-title">
         <div class="usage-copy">
-          <p class="kicker">Install</p>
-          <h2 id="usage-title">Use it<br />anywhere.</h2>
-          <p>A typed, dependency-free API over one JSON manifest. Images ship from jsDelivr, so there is nothing to host.</p>
+          <h2 id="usage-title">Install</h2>
+          <p>TypeScript API and a JSON manifest. Images load from jsDelivr.</p>
           <button class="install" type="button" data-copy="npm i human-avatar" data-track="copy_install">
             <code>npm i human-avatar</code><span class="copy-hint" aria-hidden="true">copy</span>
           </button>
@@ -134,8 +128,8 @@ https://human-avatar.bymona.dev/avatars/…</code></pre>
     </main>
 
     <footer class="foot">
-      <p>All portraits are AI-generated with OpenAI's GPT image model and depict no real person. Each file carries IPTC <code>trainedAlgorithmicMedia</code> metadata. Don't use them to impersonate anyone or as real identities.</p>
-      <p>Curated by <a href="https://x.com/mona_biasia" rel="author noopener">Mona</a> · Released under <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0 1.0</a></p>
+      <p>Generated with OpenAI's GPT image model. No real people are depicted.</p>
+      <p>By <a href="https://x.com/mona_biasia" rel="author noopener">Mona</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0</a></p>
     </footer>
 
     <dialog id="detail" aria-labelledby="detail-id" data-lenis-prevent>

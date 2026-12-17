@@ -78,8 +78,8 @@ for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
 const plate = Buffer.from(`<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
   <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.35" stop-color="#fff" stop-opacity="0"/><stop offset="0.72" stop-color="#fff" stop-opacity="1"/></linearGradient></defs>
   <rect width="${W}" height="${H}" fill="url(#g)"/>
-  <text x="56" y="520" font-family="Helvetica Neue, Helvetica, Arial" font-weight="700" font-size="88" letter-spacing="-3" fill="#0a0a0a">${manifest.avatars.length} faces. None real.</text>
-  <text x="60" y="572" font-family="Menlo, monospace" font-size="24" fill="#0a0a0a">human-avatar · GPT-generated portrait avatars · CC0</text>
+  <text x="56" y="530" font-family="Helvetica Neue, Helvetica, Arial" font-weight="700" font-size="64" letter-spacing="-2" fill="#0a0a0a">human-avatar</text>
+  <text x="60" y="576" font-family="Menlo, monospace" font-size="22" fill="#333333">${manifest.avatars.length} portrait avatars · generated with GPT image · CC0</text>
 </svg>`);
 await sharp({ create: { width: W, height: H, channels: 3, background: '#ffffff' } })
   .composite([...tiles, { input: plate, left: 0, top: 0 }]).jpeg({ quality: 84, mozjpeg: true }).toFile(path.join(pub, 'og.jpg'));
