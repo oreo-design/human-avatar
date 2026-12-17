@@ -332,13 +332,55 @@ function syncDownload() {
   sizeButtons.forEach((b) => b.setAttribute('aria-checked', String(Number(b.dataset.size) === dlSize)));
 }
 
+/* Full-resolution portraits: decode off the critical path, swap atomically.
+   The grid already holds a decoded 128/256 copy of every visible face, so a step
+   shows that instantly and upgrades to 1024 px once HTMLImageElement.decode()
+   resolves; neighbours are fetched and decoded while the browser is idle. */
+const tileImg = (a: Avatar) => tiles.find((t) => t.dataset.id === a.id)?.querySelector('img') ?? null;
+const readySrc = (img: HTMLImageElement | null) => (img && img.complete && img.naturalWidth ? img.currentSrc : '');
+// the grid's <picture> already negotiated AVIF vs WebP; follow whatever it picked
+const avifOk = () => faces.some((f) => f.querySelector('img')?.currentSrc.endsWith('.avif'));
+const hiUrl = (a: Avatar) => local(a, 1024, avifOk() ? 'avif' : 'webp');
+const decoded = new Map<string, Promise<HTMLImageElement>>(); // url -> decoded image, kept alive (LRU)
+function preload(a: Avatar, priority: 'high' | 'low'): Promise<HTMLImageElement> {
+  const url = hiUrl(a);
+  let job = decoded.get(url);
+  if (!job) {
+    const im = new Image();
+    im.decoding = 'async';
+    im.fetchPriority = priority;
+    im.src = url;
+    job = im.decode().then(() => im);
+    job.catch(() => decoded.delete(url));
+    decoded.set(url, job);
+    if (decoded.size > 10) decoded.delete(decoded.keys().next().value!);
+  }
+  return job;
+}
+const idle = (fn: () => void) => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 800 }) : setTimeout(fn, 120));
+function prefetchAround(a: Avatar) {
+  const list = visibleAvatars();
+  const i = list.findIndex((x) => x.id === a.id);
+  idle(() => [1, -1, 2, -2].forEach((d) => preload(list[(i + d + list.length) % list.length]!, 'low')));
+}
+let swapToken = 0;
+
 function fillDetail(a: Avatar) {
   current = a;
   const col = collections.find((c) => c.id === a.collection)!;
   dialog.style.setProperty('--tint', a.backdrop);
   dialog.style.setProperty('--bg', a.backdrop);
   dImg.style.backgroundImage = `url(${thumbHashToDataURL(Uint8Array.from(atob(a.thumbhash), (c) => c.charCodeAt(0)))})`;
-  dImg.src = local(a, 1024);
+  const url = hiUrl(a);
+  const low = readySrc(tileImg(a));
+  const token = ++swapToken;
+  // show the grid's decoded copy now (or the thumbhash if it never loaded); a
+  // prefetched full-size image resolves in a microtask, i.e. before this frame paints
+  if (low) dImg.src = low;
+  else dImg.removeAttribute('src');
+  const swap = () => token === swapToken && (dImg.src = url);
+  preload(a, 'high').then(swap, swap);
+  prefetchAround(a);
   dImg.alt = a.alt;
   const kicker = $('#detail-collection');
   kicker.textContent = `${col.name} · ${String(a.order).padStart(3, '0')} / ${avatars.length}`;
@@ -353,8 +395,10 @@ function fillDetail(a: Avatar) {
   ]
     .map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`)
     .join('');
+  // reuse the grid's cached copy: no extra requests, no grey placeholders
+  const thumb = low || local(a, 256, avifOk() ? 'avif' : 'webp');
   $('#detail-sizes').innerHTML = [64, 48, 32, 24]
-    .map((n) => `<figure><img src="${local(a, n * 2 > 128 ? 256 : 128)}" width="${n}" height="${n}" alt=""><figcaption>${n}</figcaption></figure>`)
+    .map((n) => `<figure><img src="${thumb}" width="${n}" height="${n}" alt="" decoding="async"><figcaption>${n}</figcaption></figure>`)
     .join('');
   syncDownload();
 }
