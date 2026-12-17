@@ -46,8 +46,10 @@ Black and white with sculpted light. For magazines, portfolios and quiet luxury.
 ## Install
 
 ```sh
-npm i github:oreo-design/human-avatar
+npm i human-avatar
 ```
+
+[![npm](https://img.shields.io/npm/v/human-avatar)](https://www.npmjs.com/package/human-avatar)
 
 The package ships metadata and a tiny API (no images, ~9 kB gzipped). Images load from jsDelivr by default, or from any host that serves the `avatars/` folder.
 

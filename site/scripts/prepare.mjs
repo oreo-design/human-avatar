@@ -109,7 +109,7 @@ await fs.writeFile(path.join(pub, 'llms.txt'), `# human-avatar
 ${manifest.collections.map((c) => `- ${c.id} (${c.count}): ${c.description}`).join('\n')}
 
 ## Install
-\`npm i github:oreo-design/human-avatar\`
+\`npm i human-avatar\`
 
 \`\`\`js
 import { pickAvatar, avatarUrl } from 'human-avatar';

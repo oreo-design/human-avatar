@@ -116,7 +116,11 @@ h1 .dim { color: #8c8c8c; font-weight: 300; letter-spacing: -0.05em; }
   padding: 14px 16px; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: var(--paper);
   cursor: pointer; transition: transform 0.2s var(--ease);
 }
-.install code { font-size: 13.5px; }
+.install { container-type: inline-size; }
+/* one line, always: the command shrinks with the button instead of wrapping
+   (Geist Mono advances 0.6em, so N characters need 0.6·N em) */
+.install code { min-width: 0; white-space: nowrap; text-align: left; font-size: min(13.5px, calc((100cqi - 96px) / 11)); }
+@media (max-width: 520px) { .install .copy-hint { display: none; } }
 .install .copy-hint { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.6; }
 .install:hover { transform: translateY(-1px); }
 .install:active { transform: scale(0.98); }
