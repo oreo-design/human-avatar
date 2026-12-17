@@ -151,19 +151,6 @@ code, kbd, pre { font-family: var(--mono); }
 .face img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .face:focus-visible { outline-offset: 4px; }
 
-/* spotlight: everything outside the cursor's pool goes grey and recedes */
-.spotlight {
-  /* viewport-sized and clipped to the grid: the backdrop pass never covers more than the screen */
-  position: fixed; inset: 0; pointer-events: none; z-index: 2; display: none;
-  clip-path: inset(var(--clip-top, 0px) 0 var(--clip-bottom, 0px) 0);
-  -webkit-backdrop-filter: grayscale(1) contrast(0.92) brightness(1.06);
-  backdrop-filter: grayscale(1) contrast(0.92) brightness(1.06);
-  background: color-mix(in srgb, var(--paper) 22%, transparent);
-  -webkit-mask-image: radial-gradient(circle at var(--x, 50%) var(--y, 50%), transparent 0, transparent var(--r, 160px), #000 calc(var(--r, 160px) * 2.1));
-  mask-image: radial-gradient(circle at var(--x, 50%) var(--y, 50%), transparent 0, transparent var(--r, 160px), #000 calc(var(--r, 160px) * 2.1));
-  opacity: var(--lens, 0);
-}
-.stage.is-live .spotlight { display: block; }
 /* while the lens runs the grid gets its own layer, so moving faces repaint only the grid,
    not the whole document; faces themselves are promoted individually as they start moving */
 .stage.is-live .grid { will-change: transform; }
@@ -333,11 +320,10 @@ dialog[open] { animation: sheet-in 0.42s var(--ease); }
 .info-nav button:hover { text-decoration: underline; text-underline-offset: 3px; }
 .info-nav .hint { font: 500 11px/1 var(--mono); color: #9a9a9a; }
 
-/* opening: the grid's circle squares up as it lands; closing: the square rounds back */
-html.vt-open::view-transition-new(detail-face) { animation: unround 0.55s var(--ease) both; }
-html.vt-close::view-transition-old(detail-face) { animation: round 0.55s var(--ease) both; }
-@keyframes unround { from { border-radius: 50%; } to { border-radius: 0; } }
-@keyframes round { from { border-radius: 0; } to { border-radius: 50%; } }
+/* opening: the grid's circle takes on the portrait's corners as it lands; closing reverses it */
+/* the group clips the flying face; its radius is animated from JS (circle <-> portrait corners) */
+::view-transition-group(detail-face) { overflow: clip; corner-shape: squircle; }
+::view-transition-old(detail-face), ::view-transition-new(detail-face) { height: 100%; object-fit: cover; }
 
 .toast {
   position: fixed; left: 50%; bottom: 24px; z-index: 50; translate: -50% 16px;

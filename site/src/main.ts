@@ -15,7 +15,7 @@ const local = (a: Avatar, size: number, format: 'webp' | 'avif' = 'webp') => ava
 type Transition = { finished: Promise<void>; ready: Promise<void>; updateCallbackDone: Promise<void> };
 let transitioning = 0;
 /** Runs `update` inside a same-document view transition when supported; resolves when the visuals settle. */
-const withTransition = (update: () => void): Promise<void> => {
+const withTransition = (update: () => void, onReady?: () => void): Promise<void> => {
   const doc = document as Document & { startViewTransition?: (cb: () => void) => Transition };
   if (!doc.startViewTransition || reduceMotion.matches) {
     update();
@@ -25,7 +25,7 @@ const withTransition = (update: () => void): Promise<void> => {
   document.documentElement.classList.add('vt');
   const vt = doc.startViewTransition(update);
   // a skipped transition (e.g. a newer one started) rejects these; that is expected
-  vt.ready.catch(() => {});
+  vt.ready.then(onReady, () => {});
   vt.updateCallbackDone.catch(() => {});
   transitioning++;
   return vt.finished.catch(() => {}).finally(() => {
@@ -75,7 +75,6 @@ const grid = $('#grid');
 const tiles = $$<HTMLLIElement>('.tile', grid);
 const faces = tiles.map((t) => $<HTMLAnchorElement>('.face', t));
 const readout = $('.readout');
-const spotlight = $('.spotlight');
 
 type Box = { x: number; y: number; r: number };
 let boxes: Box[] = [];
@@ -112,7 +111,7 @@ function intro() {
   });
 }
 
-/* ── lens: spring-driven magnetic magnification + spotlight ── */
+/* ── lens: a gentle, spring-driven magnification under the cursor ── */
 // Exact critically damped spring (Holden, "Spring-It-On"). Frame-rate independent:
 // the same half-life feels identical at 60, 120 or 144 Hz.
 function spring(x: number, v: number, goal: number, halflife: number, dt: number): [number, number] {
@@ -159,13 +158,8 @@ function tick(now: number) {
   if (Math.abs(strength.k - strength.goal) < 1e-3 && Math.abs(strength.v) < 1e-2) Object.assign(strength, { k: strength.goal, v: 0 });
   const k = Math.min(1, Math.max(0, strength.k));
   const tile = boxes.find((b) => b.r > 0)?.r ?? 40;
-  const R = tile * 4.2;
-  spotlight.style.setProperty('--x', `${aim.x + origin.left}px`);
-  spotlight.style.setProperty('--y', `${aim.y + origin.top}px`);
-  spotlight.style.setProperty('--clip-top', `${Math.max(0, origin.top)}px`);
-  spotlight.style.setProperty('--clip-bottom', `${Math.max(0, innerHeight - (origin.top + stageDoc.height))}px`);
-  spotlight.style.setProperty('--r', `${R * 0.55}px`);
-  spotlight.style.setProperty('--lens', k.toFixed(3));
+  // kept subtle so browsing stays calm: ~1.2x at the cursor, neighbours ease aside a little
+  const R = tile * 2.4;
 
   let busy = strength.k !== strength.goal || Math.hypot(aim.vx, aim.vy) > 0.5;
   let nearest = -1;
@@ -184,10 +178,10 @@ function tick(now: number) {
     const body = bodies[i]!;
     if (f === 0 && rest(body)) return;
     // neighbours drift outward so the magnified face has room: a soft magnetic field
-    const push = d < 1 ? 0 : (f * tile * 1.15) / Math.max(d, tile);
+    const push = d < 1 ? 0 : (f * tile * 0.32) / Math.max(d, tile);
     const gx = dx * push;
     const gy = dy * push;
-    const gs = 1 + 0.62 * f;
+    const gs = 1 + 0.2 * f;
     const moving =
       Math.abs(body.x - gx) + Math.abs(body.y - gy) > 0.02 || Math.abs(body.s - gs) > 2e-4 ||
       Math.abs(body.vx) + Math.abs(body.vy) > 0.05 || Math.abs(body.vs) > 1e-3;
@@ -204,7 +198,7 @@ function tick(now: number) {
     face.style.transform = `translate3d(${body.x.toFixed(2)}px, ${body.y.toFixed(2)}px, 0) scale(${body.s.toFixed(4)})`;
     // two stacking tiers only: changing paint order re-layerizes the whole grid,
     // so a face is lifted once when it grows and dropped once when it shrinks
-    const z = body.s > 1.04 ? 2 : 1;
+    const z = body.s > 1.015 ? 2 : 1;
     if (z !== layer[i]) {
       // promote only faces that are moving: layerization cost scales with layer count
       if (layer[i] === 0) face.style.willChange = 'transform';
@@ -229,7 +223,7 @@ function tick(now: number) {
   else {
     last = 0;
     if (strength.goal === 0) {
-      stage.classList.remove('is-live'); // demote layers, drop the backdrop pass
+      stage.classList.remove('is-live'); // demote the grid layer
       client = null;
     }
   }
@@ -243,7 +237,6 @@ function resetLens() {
   last = 0;
   Object.assign(strength, { k: 0, v: 0, goal: 0 });
   bodies.forEach((_, i) => settle(i));
-  spotlight.style.setProperty('--lens', '0');
   stage.classList.remove('is-live');
   readout.classList.remove('on');
   client = null;
@@ -440,22 +433,40 @@ function visibleAvatars() {
 
 const faceOf = (a: Avatar) => tiles.find((t) => t.dataset.id === a.id && !t.hidden)?.querySelector<HTMLElement>('.face') ?? null;
 
+/*
+ * Corner morph for the face as it flies between the grid and the dialog.
+ * Border-radius on ::view-transition-new/old doesn't clip the snapshot in Chrome,
+ * so the group clips its contents and animates the radius: from the grid's circle
+ * to the exact corners the portrait has inside the dialog (smooth outer corners on
+ * the dialog's edge, square inner ones), and back again on close.
+ */
+const FACE_GROUP = '::view-transition-group(detail-face)';
+function portraitCorners() {
+  const r = getComputedStyle(dialog).getPropertyValue('--r').trim() || '44px';
+  return matchMedia('(max-width: 860px)').matches ? `${r} ${r} 0 0` : `${r} 0 0 ${r}`;
+}
+function morphCorners(from: string, to: string) {
+  document.documentElement.animate(
+    { borderRadius: [from, to] },
+    { duration: 550, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)', fill: 'both', pseudoElement: FACE_GROUP },
+  );
+}
+
 function openDetail(a: Avatar, from: HTMLElement | null) {
   resetLens();
   if (from) from.style.viewTransitionName = 'detail-face';
-  document.documentElement.classList.add('vt-open');
-  withTransition(() => {
-    if (from) from.style.viewTransitionName = '';
-    dImg.style.viewTransitionName = 'detail-face';
-    fillDetail(a);
-    if (!dialog.open) {
-      lenis?.stop();
-      dialog.showModal();
-    }
-  }).then(() => {
-    dImg.style.viewTransitionName = '';
-    document.documentElement.classList.remove('vt-open');
-  });
+  withTransition(
+    () => {
+      if (from) from.style.viewTransitionName = '';
+      dImg.style.viewTransitionName = 'detail-face';
+      fillDetail(a);
+      if (!dialog.open) {
+        lenis?.stop();
+        dialog.showModal();
+      }
+    },
+    () => from && morphCorners('50%', portraitCorners()),
+  ).then(() => (dImg.style.viewTransitionName = ''));
   track('avatar_open', { avatar_id: a.id, collection: a.collection });
 }
 
@@ -463,15 +474,16 @@ function closeDetail() {
   if (!dialog.open || !current) return;
   const face = inView(faceOf(current) ?? document.body, 0) ? faceOf(current) : null;
   if (face) dImg.style.viewTransitionName = 'detail-face';
-  document.documentElement.classList.add('vt-close');
-  withTransition(() => {
-    dImg.style.viewTransitionName = '';
-    dialog.close();
-    lenis?.start();
-    if (face) face.style.viewTransitionName = 'detail-face';
-  }).then(() => {
+  withTransition(
+    () => {
+      dImg.style.viewTransitionName = '';
+      dialog.close();
+      lenis?.start();
+      if (face) face.style.viewTransitionName = 'detail-face';
+    },
+    () => face && morphCorners(portraitCorners(), '50%'),
+  ).then(() => {
     if (face) face.style.viewTransitionName = '';
-    document.documentElement.classList.remove('vt-close');
     (faceOf(current!) ?? undefined)?.focus({ preventScroll: true });
   });
 }
