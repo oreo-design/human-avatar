@@ -341,27 +341,54 @@ const readySrc = (img: HTMLImageElement | null) => (img && img.complete && img.n
 // the grid's <picture> already negotiated AVIF vs WebP; follow whatever it picked
 const avifOk = () => faces.some((f) => f.querySelector('img')?.currentSrc.endsWith('.avif'));
 const hiUrl = (a: Avatar) => local(a, 1024, avifOk() ? 'avif' : 'webp');
-const decoded = new Map<string, Promise<HTMLImageElement>>(); // url -> decoded image, kept alive (LRU)
+type Job = { im: HTMLImageElement; done: boolean; job: Promise<HTMLImageElement> };
+const decoded = new Map<string, Job>(); // url -> decoded (or in-flight) image, least recently used first
 function preload(a: Avatar, priority: 'high' | 'low'): Promise<HTMLImageElement> {
   const url = hiUrl(a);
-  let job = decoded.get(url);
-  if (!job) {
+  let entry = decoded.get(url);
+  if (entry) {
+    decoded.delete(url); // refresh recency
+    if (priority === 'high') entry.im.fetchPriority = 'high'; // a prefetch we have now landed on
+  } else {
     const im = new Image();
     im.decoding = 'async';
     im.fetchPriority = priority;
     im.src = url;
-    job = im.decode().then(() => im);
-    job.catch(() => decoded.delete(url));
-    decoded.set(url, job);
-    if (decoded.size > 10) decoded.delete(decoded.keys().next().value!);
+    const job = im.decode().then(() => im);
+    entry = { im, done: false, job };
+    const self = entry;
+    job.then(
+      () => (self.done = true),
+      () => decoded.get(url) === self && decoded.delete(url),
+    );
   }
-  return job;
+  decoded.set(url, entry);
+  if (decoded.size > 10) {
+    const [oldUrl, old] = decoded.entries().next().value!;
+    if (!old.done) old.im.src = ''; // cancel the download, don't just forget it
+    decoded.delete(oldUrl);
+  }
+  return entry.job;
+}
+/** Cancel in-flight downloads that are neither the current portrait nor a near neighbour. */
+function cancelStale(keep: Set<string>) {
+  for (const [url, e] of decoded) {
+    if (!e.done && !keep.has(url)) {
+      e.im.src = '';
+      decoded.delete(url);
+    }
+  }
 }
 const idle = (fn: () => void) => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 800 }) : setTimeout(fn, 120));
+let prefetchTimer = 0;
 function prefetchAround(a: Avatar) {
   const list = visibleAvatars();
   const i = list.findIndex((x) => x.id === a.id);
-  idle(() => [1, -1, 2, -2].forEach((d) => preload(list[(i + d + list.length) % list.length]!, 'low')));
+  const near = [1, -1, 2, -2].map((d) => list[(i + d + list.length) % list.length]!);
+  cancelStale(new Set([a, ...near].map(hiUrl)));
+  // wait for stepping to pause before queueing neighbours, so held arrow keys don't flood the network
+  clearTimeout(prefetchTimer);
+  prefetchTimer = window.setTimeout(() => idle(() => a === current && near.forEach((n) => preload(n, 'low'))), 120);
 }
 let swapToken = 0;
 
@@ -376,11 +403,15 @@ function fillDetail(a: Avatar) {
   const token = ++swapToken;
   // show the grid's decoded copy now (or the thumbhash if it never loaded); a
   // prefetched full-size image resolves in a microtask, i.e. before this frame paints
-  if (low) dImg.src = low;
-  else dImg.removeAttribute('src');
-  const swap = () => token === swapToken && (dImg.src = url);
-  preload(a, 'high').then(swap, swap);
+  // with nothing decoded yet, point straight at the full image: a pending src paints nothing
+  // (the thumbhash shows), whereas an empty src would draw a broken-image icon
+  dImg.src = low || url;
   prefetchAround(a);
+  preload(a, 'high').then(
+    () => token === swapToken && (dImg.src = url),
+    // keep a working preview if the full image fails (404, offline)
+    () => token === swapToken && !low && (dImg.src = url),
+  );
   dImg.alt = a.alt;
   const kicker = $('#detail-collection');
   kicker.textContent = `${col.name} · ${String(a.order).padStart(3, '0')} / ${avatars.length}`;
