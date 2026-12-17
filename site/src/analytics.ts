@@ -26,8 +26,13 @@ if (GA_ID && /^G-[A-Z0-9]+$/.test(GA_ID)) {
     // eslint-disable-next-line prefer-rest-params
     window.dataLayer!.push(arguments);
   };
+  // Consent Mode v2: no ad storage anywhere; analytics cookies off by default in the EEA/UK/CH,
+  // where GA then sends cookieless pings only.
+  const optIn = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'];
+  window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+  window.gtag('consent', 'default', { analytics_storage: 'denied', region: optIn });
   window.gtag('js', new Date());
-  window.gtag('config', GA_ID, { anonymize_ip: true });
+  window.gtag('config', GA_ID);
   const s = document.createElement('script');
   s.async = true;
   s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;

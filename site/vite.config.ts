@@ -9,6 +9,8 @@ const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'))
 type ManifestAvatar = { id: string; collection: string; tone: string; light: string; setting: string; backdrop: string; alt: string };
 type ManifestCollection = { id: string; name: string; description: string; count: number };
 
+/** Tiles render at ≤96px on desktop and ~60px on phones. */
+const SIZES_ATTR = '(max-width: 860px) 64px, 96px';
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 /** Server-renders the avatar grid and structured data so the page works and indexes without JavaScript. */
@@ -24,9 +26,10 @@ function prerender(): Plugin {
       const grid = manifest.avatars
         .map(
           (a, i) =>
-            `<li class="tile" data-id="${a.id}" data-collection="${a.collection}" style="--bg:${a.backdrop};view-transition-name:t-${a.id}">` +
-            `<a class="face" href="/avatars/1024/${a.id}.webp" aria-label="${esc(`${a.id}, ${names[a.collection]}. ${a.alt}`)}">` +
-            `<picture><source type="image/avif" srcset="/avatars/256/${a.id}.avif"><img src="/avatars/256/${a.id}.webp" width="256" height="256" alt="${esc(a.alt)}" decoding="async" ${i < 40 ? 'fetchpriority="high"' : 'loading="lazy"'}></picture>` +
+            `<li class="tile" data-id="${a.id}" data-collection="${a.collection}" style="--bg:${a.backdrop}">` +
+            `<a class="face" href="/avatars/1024/${a.id}.webp" aria-haspopup="dialog" aria-label="${esc(`${a.id}, ${names[a.collection]}. ${a.alt}`)}">` +
+            `<picture><source type="image/avif" srcset="/avatars/128/${a.id}.avif 128w, /avatars/256/${a.id}.avif 256w" sizes="${SIZES_ATTR}">` +
+            `<img src="/avatars/256/${a.id}.webp" srcset="/avatars/128/${a.id}.webp 128w, /avatars/256/${a.id}.webp 256w" sizes="${SIZES_ATTR}" width="256" height="256" alt="${esc(a.alt)}" decoding="async"${i < 36 ? '' : ' loading="lazy"'}></picture>` +
             `</a></li>`,
         )
         .join('');
@@ -51,7 +54,7 @@ function prerender(): Plugin {
             keywords: ['avatars', 'AI-generated portraits', 'placeholder avatars', 'CC0', ...manifest.collections.map((c) => c.name)],
             distribution: [
               { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE_URL}/manifest.json` },
-              { '@type': 'DataDownload', encodingFormat: 'image/webp', contentUrl: `${SITE_URL}/avatars/` },
+              { '@type': 'DataDownload', encodingFormat: 'application/zip', contentUrl: `https://github.com/BIAsia/human-avatar/archive/refs/tags/v${pkg.version}.zip` },
             ],
           },
           {

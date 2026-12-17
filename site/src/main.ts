@@ -1,5 +1,5 @@
 import { thumbHashToDataURL } from 'thumbhash';
-import { avatars, collections, getAvatar, pickAvatar, avatarUrl, type Avatar, type CollectionId } from 'human-avatar';
+import { avatars, collections, getAvatar, pickAvatar, avatarUrl, type Avatar } from 'human-avatar';
 import { track } from './analytics';
 
 const $ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector(sel) as T;
@@ -7,17 +7,23 @@ const $$ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = doc
 
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
-const collectionName = Object.fromEntries(collections.map((c) => [c.id, c.name])) as Record<CollectionId, string>;
 const local = (a: Avatar, size: number, format: 'webp' | 'avif' = 'webp') => avatarUrl(a, { size, format, baseUrl: '/' });
 
-type Transition = { finished: Promise<void>; updateCallbackDone: Promise<void> };
-const withTransition = (update: () => void): Transition | undefined => {
+type Transition = { finished: Promise<void>; ready: Promise<void>; updateCallbackDone: Promise<void> };
+let transitioning = 0;
+/** Runs `update` inside a same-document view transition when supported; resolves when the visuals settle. */
+const withTransition = (update: () => void): Promise<void> => {
   const doc = document as Document & { startViewTransition?: (cb: () => void) => Transition };
   if (!doc.startViewTransition || reduceMotion.matches) {
     update();
-    return undefined;
+    return Promise.resolve();
   }
-  return doc.startViewTransition(update);
+  const vt = doc.startViewTransition(update);
+  // a skipped transition (e.g. a newer one started) rejects these; that is expected
+  vt.ready.catch(() => {});
+  vt.updateCallbackDone.catch(() => {});
+  transitioning++;
+  return vt.finished.catch(() => {}).finally(() => transitioning--);
 };
 
 /* ── toast + copy ─────────────────────────── */
@@ -92,7 +98,7 @@ const touched = new Set<number>();
 
 function frame() {
   raf = 0;
-  if (!pointer) return;
+  if (!pointer || transitioning) return;
   const tile = boxes.find((b) => b.r > 0)?.r ?? 40;
   const R = tile * 4.2;
   spotlight.style.setProperty('--x', `${pointer.x}px`);
@@ -164,21 +170,40 @@ function enableLens() {
 
 /* ── collection filter (View Transitions) ───── */
 const chips = $$<HTMLButtonElement>('.chip');
-function applyFilter(filter: string, push = true) {
+const inView = (el: Element, margin = 160) => {
+  const r = el.getBoundingClientRect();
+  return r.bottom > -margin && r.top < innerHeight + margin;
+};
+function setFilter(filter: string) {
+  tiles.forEach((t) => (t.hidden = filter !== 'all' && t.dataset.collection !== filter));
+  chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.filter === filter)));
+}
+function applyFilter(filter: string) {
   resetLens();
-  const run = () => {
-    tiles.forEach((t) => (t.hidden = filter !== 'all' && t.dataset.collection !== filter));
-    chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.filter === filter)));
-  };
-  const vt = withTransition(run);
-  (vt?.finished ?? Promise.resolve()).then(measure);
-  if (push) {
-    const url = new URL(location.href);
-    if (filter === 'all') url.searchParams.delete('collection');
-    else url.searchParams.set('collection', filter);
-    history.replaceState(null, '', url);
-    track('filter_collection', { collection: filter });
-  }
+  const stageTop = stage.getBoundingClientRect().top + scrollY - 120;
+  const willShow = (t: HTMLElement) => filter === 'all' || t.dataset.collection === filter;
+  // Name only what can be seen before or after, so the rest rides the root cross-fade.
+  const before = new Set(tiles.filter((t) => !t.hidden && inView(t)));
+  const named = new Set(before);
+  const after = tiles.filter(willShow);
+  const shown = boxes.filter((b) => b.r > 0);
+  const cols = Math.max(1, shown.filter((b) => Math.abs(b.y - (shown[0]?.y ?? 0)) < 1).length);
+  const pitch = (shown[cols]?.y ?? 0) - (shown[0]?.y ?? 0) || 110;
+  const visibleSlots = cols * (Math.ceil(innerHeight / pitch) + 1);
+  after.slice(0, visibleSlots).forEach((t) => named.add(t));
+  named.forEach((t) => (t.style.viewTransitionName = `t-${t.dataset.id}`));
+  withTransition(() => {
+    setFilter(filter);
+    if (scrollY > stageTop) scrollTo({ top: stageTop, behavior: 'instant' });
+  }).then(() => {
+    named.forEach((t) => (t.style.viewTransitionName = ''));
+    measure();
+  });
+  const url = new URL(location.href);
+  if (filter === 'all') url.searchParams.delete('collection');
+  else url.searchParams.set('collection', filter);
+  history.replaceState(null, '', url);
+  track('filter_collection', { collection: filter });
 }
 chips.forEach((c) => c.addEventListener('click', () => applyFilter(c.dataset.filter!)));
 
@@ -213,28 +238,32 @@ function visibleAvatars() {
   return tiles.filter((t) => !t.hidden).map((t) => getAvatar(t.dataset.id!)!);
 }
 
-function openDetail(a: Avatar, from?: HTMLElement) {
+const faceOf = (a: Avatar) => tiles.find((t) => t.dataset.id === a.id && !t.hidden)?.querySelector<HTMLElement>('.face') ?? null;
+
+function openDetail(a: Avatar, from: HTMLElement | null) {
   resetLens();
-  const img = from?.querySelector('img');
-  if (img) img.style.viewTransitionName = 'detail-face';
-  const vt = withTransition(() => {
-    if (img) img.style.viewTransitionName = '';
+  if (from) from.style.viewTransitionName = 'detail-face';
+  withTransition(() => {
+    if (from) from.style.viewTransitionName = '';
+    dImg.style.viewTransitionName = 'detail-face';
     fillDetail(a);
     if (!dialog.open) dialog.showModal();
-  });
-  if (!vt && img) img.style.viewTransitionName = '';
+  }).then(() => (dImg.style.viewTransitionName = ''));
   track('avatar_open', { avatar_id: a.id, collection: a.collection });
 }
 
 function closeDetail() {
   if (!dialog.open || !current) return;
-  const tile = tiles.find((t) => t.dataset.id === current!.id && !t.hidden);
-  const img = tile?.querySelector('img');
-  const vt = withTransition(() => {
+  const face = inView(faceOf(current) ?? document.body, 0) ? faceOf(current) : null;
+  if (face) dImg.style.viewTransitionName = 'detail-face';
+  withTransition(() => {
+    dImg.style.viewTransitionName = '';
     dialog.close();
-    if (img) img.style.viewTransitionName = 'detail-face';
+    if (face) face.style.viewTransitionName = 'detail-face';
+  }).then(() => {
+    if (face) face.style.viewTransitionName = '';
+    (faceOf(current!) ?? undefined)?.focus({ preventScroll: true });
   });
-  (vt?.finished ?? Promise.resolve()).finally(() => img && (img.style.viewTransitionName = ''));
 }
 
 function step(dir: 1 | -1) {
@@ -250,7 +279,7 @@ grid.addEventListener('click', (e) => {
   const face = (e.target as Element).closest<HTMLAnchorElement>('.face');
   if (!face || e.metaKey || e.ctrlKey || e.shiftKey) return;
   e.preventDefault();
-  openDetail(getAvatar(face.closest<HTMLElement>('.tile')!.dataset.id!)!, face);
+  openDetail(getAvatar(face.closest<HTMLElement>('.tile')!.dataset.id!)!, inView(face, 0) ? face : null);
 });
 dialog.addEventListener('cancel', (e) => {
   e.preventDefault();
@@ -288,7 +317,7 @@ function renderSeed(fromInput: boolean) {
     seedFace.alt = a.alt;
     seedFace.style.background = a.backdrop;
   };
-  if (fromInput) withTransition(swap);
+  if (fromInput) void withTransition(swap);
   else swap();
 }
 seedInput.addEventListener('input', () => {
@@ -314,7 +343,7 @@ $('#people').innerHTML = people
 
 /* ── boot ───────────────────────────────── */
 const initial = new URL(location.href).searchParams.get('collection');
-if (initial && collections.some((c) => c.id === initial)) applyFilter(initial, false);
+if (initial && collections.some((c) => c.id === initial)) setFilter(initial);
 renderSeed(false);
 intro();
 enableLens();

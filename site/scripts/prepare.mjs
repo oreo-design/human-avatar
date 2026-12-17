@@ -53,7 +53,7 @@ const plate = Buffer.from(`<svg width="${W}" height="${H}" xmlns="http://www.w3.
   <text x="60" y="572" font-family="Menlo, monospace" font-size="24" fill="#0a0a0a">human-avatar · GPT-generated portrait avatars · CC0</text>
 </svg>`);
 await sharp({ create: { width: W, height: H, channels: 3, background: '#ffffff' } })
-  .composite([...tiles, { input: plate, left: 0, top: 0 }]).png({ compressionLevel: 9, palette: false }).toFile(path.join(pub, 'og.png'));
+  .composite([...tiles, { input: plate, left: 0, top: 0 }]).jpeg({ quality: 84, mozjpeg: true }).toFile(path.join(pub, 'og.jpg'));
 
 const today = new Date().toISOString().slice(0, 10);
 await fs.writeFile(path.join(pub, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
