@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>human-avatar — %COUNT% AI-generated portrait avatars, free (CC0)</title>
+    <meta name="description" content="%COUNT% synthetic portrait avatars generated with OpenAI's GPT image model and curated into five collections: Everyday, Professional, Bold, Cinematic and Editorial. Free under CC0, with a tiny TypeScript API and CDN URLs." />
+    <link rel="canonical" href="%SITE_URL%/" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="human-avatar" />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:title" content="human-avatar — %COUNT% faces. None of them real." />
+    <meta property="og:description" content="AI-generated portrait avatars (OpenAI GPT image), curated into five collections. Free under CC0." />
+    <meta property="og:image" content="%SITE_URL%/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A dense grid of circular AI-generated portrait avatars" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="human-avatar — %COUNT% faces. None of them real." />
+    <meta name="twitter:description" content="AI-generated portrait avatars, curated into five collections. Free under CC0." />
+    <meta name="twitter:image" content="%SITE_URL%/og.png" />
+    <link rel="alternate" type="application/json" href="/manifest.json" title="human-avatar manifest" />
+    <!--jsonld-->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <a class="mark" href="/" aria-label="human-avatar home"><span class="dot" aria-hidden="true"></span>human-avatar</a>
+      <span class="meta">v%VERSION% · CC0 · %COUNT% portraits</span>
+      <a class="gh" href="https://github.com/BIAsia/human-avatar" rel="noopener">GitHub ↗</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <h1 id="title"><span>%COUNT% faces.</span> <span class="dim">None of them real.</span></h1>
+        <div class="lede">
+          <p>A free avatar library of synthetic portraits, <strong>generated with OpenAI's GPT image model</strong> and hand-picked into five collections. Every face is fictional. Use them anywhere: CC0.</p>
+          <button class="install" type="button" data-copy="npm i github:BIAsia/human-avatar" data-track="copy_install">
+            <code>npm i github:BIAsia/human-avatar</code><span class="copy-hint" aria-hidden="true">copy</span>
+          </button>
+        </div>
+      </section>
+
+      <nav class="filters" aria-label="Collections"><!--filters--></nav>
+
+      <section class="stage" aria-label="All avatars">
+        <ul class="grid" id="grid"><!--grid--></ul>
+        <div class="spotlight" aria-hidden="true"></div>
+      </section>
+      <div class="readout" aria-hidden="true"></div>
+
+      <section class="seed" aria-labelledby="seed-title">
+        <div class="seed-copy">
+          <p class="kicker">pickAvatar(seed)</p>
+          <h2 id="seed-title">Same seed,<br />same face.</h2>
+          <p>Pass any user id, email or name. You get the same portrait on every device, with no database and no network call. Adding new avatars in later versions keeps existing seeds where they are.</p>
+        </div>
+        <div class="seed-play">
+          <label class="field">
+            <span>Seed</span>
+            <input id="seed-input" type="text" value="ada@example.com" autocomplete="off" spellcheck="false" />
+          </label>
+          <div class="seed-result">
+            <img id="seed-face" alt="" width="512" height="512" />
+            <code id="seed-code"></code>
+          </div>
+          <ul class="people" id="people" aria-label="Example user list"></ul>
+        </div>
+      </section>
+
+      <section class="usage" aria-labelledby="usage-title">
+        <h2 id="usage-title">Use it</h2>
+        <div class="cols">
+          <div>
+            <p class="kicker">JavaScript / TypeScript</p>
+<pre><code>import { pickAvatar, avatarUrl } from 'human-avatar';
+
+const avatar = pickAvatar(user.id, { collection: 'everyday' });
+
+&lt;img src={avatarUrl(avatar, { size: 96 })} alt={avatar.alt} /&gt;</code></pre>
+          </div>
+          <div>
+            <p class="kicker">Plain URL</p>
+<pre><code>https://cdn.jsdelivr.net/gh/BIAsia/human-avatar@1/
+  avatars/{128|256|512|1024}/{id}.{avif|webp}</code></pre>
+            <p class="kicker">Everything else</p>
+            <p class="links"><a href="/manifest.json">manifest.json</a> <a href="/schema/manifest.schema.json">JSON Schema</a> <a href="/llms.txt">llms.txt</a> <a href="https://github.com/BIAsia/human-avatar#readme" rel="noopener">README</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>All portraits are AI-generated with OpenAI's GPT image model and depict no real person. Each file carries IPTC <code>trainedAlgorithmicMedia</code> metadata. Don't use them to impersonate anyone or as real identities.</p>
+      <p>Curated by <a href="https://bymona.dev" rel="noopener">Mona</a> · Released under <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0 1.0</a></p>
+    </footer>
+
+    <dialog id="detail" aria-labelledby="detail-id">
+      <div class="sheet">
+        <div class="portrait"><img id="detail-img" alt="" width="1024" height="1024" /></div>
+        <div class="info">
+          <p class="kicker" id="detail-collection"></p>
+          <h2 id="detail-id"></h2>
+          <p id="detail-desc" class="desc"></p>
+          <dl id="detail-attrs"></dl>
+          <div class="actions">
+            <button type="button" id="copy-id" data-track="copy_id">Copy ID</button>
+            <button type="button" id="copy-url" data-track="copy_url">Copy CDN URL</button>
+            <a id="download" download data-track="download">Download 1024px</a>
+          </div>
+          <div class="nav">
+            <button type="button" id="prev" aria-label="Previous avatar">←</button>
+            <button type="button" id="next" aria-label="Next avatar">→</button>
+            <button type="button" id="close" aria-label="Close">Close <kbd>esc</kbd></button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

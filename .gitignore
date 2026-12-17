@@ -3,5 +3,5 @@ node_modules/
 .vercel/
 .DS_Store
 site/dist/
-site/public/avatars/
+site/public/
 site/node_modules/
