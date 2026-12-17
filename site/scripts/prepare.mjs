@@ -18,8 +18,16 @@ await fs.copyFile(path.join(root, 'manifest.json'), path.join(pub, 'manifest.jso
 await fs.mkdir(path.join(pub, 'schema'), { recursive: true });
 await fs.copyFile(path.join(root, 'schema/manifest.schema.json'), path.join(pub, 'schema/manifest.schema.json'));
 await fs.mkdir(path.join(pub, 'fonts'), { recursive: true });
+// Subset the variable fonts to what an English page needs (keeps the weight axis).
+const { default: subsetFont } = await import(path.join(site, 'node_modules/subset-font/index.js'));
+const GLYPHS = [[0x20, 0x7e], [0xa0, 0xff], [0x2013, 0x2014], [0x2018, 0x201d], [0x2026, 0x2026], [0x2190, 0x2193], [0x2197, 0x2197], [0x2713, 0x2713]]
+  .flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => String.fromCodePoint(a + i)))
+  .join('');
 for (const f of ['geist-sans/Geist-Variable.woff2', 'geist-mono/GeistMono-Variable.woff2']) {
-  await fs.copyFile(path.join(site, 'node_modules/geist/dist/fonts', f), path.join(pub, 'fonts', path.basename(f)));
+  const src = await fs.readFile(path.join(site, 'node_modules/geist/dist/fonts', f));
+  const out = await subsetFont(src, GLYPHS, { targetFormat: 'woff2' });
+  await fs.writeFile(path.join(pub, 'fonts', path.basename(f)), out);
+  console.log('font', path.basename(f), `${Math.round(src.length / 1024)}kB -> ${Math.round(out.length / 1024)}kB`);
 }
 
 // Favicon: an avatar glyph, adapts to dark UI chrome.

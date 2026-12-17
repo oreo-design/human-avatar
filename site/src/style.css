@@ -119,11 +119,17 @@ h1 .dim { color: #8c8c8c; font-weight: 300; letter-spacing: -0.05em; }
 /* ── filters ─────────────────────────────── */
 .filters { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
 .chip {
-  padding: 8px 14px 8px 15px; border: 1px solid rgb(0 0 0 / 0.08); border-radius: 999px; background: rgb(255 255 255 / 0.72);
+  /* trim the line box to cap height so equal block padding is optically centred;
+     the left/right split offsets the raised count on the right */
+  text-box: trim-both cap alphabetic;
+  padding: 10px 13px 10px 16px; border: 1px solid rgb(0 0 0 / 0.08); border-radius: 999px; background: rgb(255 255 255 / 0.72);
   font: 500 14px/1 var(--sans); letter-spacing: -0.01em; cursor: pointer;
   transition: background 0.18s, color 0.18s, border-color 0.18s;
 }
-.chip sup { margin-left: 4px; font: 500 10px/1 var(--mono); color: var(--muted); vertical-align: 5px; }
+.chip sup { margin-left: 3px; font: 500 10px/1 var(--mono); color: var(--muted); vertical-align: 4px; }
+@supports not (text-box: trim-both cap alphabetic) {
+  .chip { padding: 8px 13px 9px 16px; }
+}
 .chip:hover { border-color: var(--ink); }
 .chip[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .chip[aria-pressed='true'] sup { color: #9a9a9a; }
@@ -147,7 +153,9 @@ h1 .dim { color: #8c8c8c; font-weight: 300; letter-spacing: -0.05em; }
 
 /* spotlight: everything outside the cursor's pool goes grey and recedes */
 .spotlight {
-  position: absolute; inset: 0; pointer-events: none; z-index: 2;
+  /* viewport-sized and clipped to the grid: the backdrop pass never covers more than the screen */
+  position: fixed; inset: 0; pointer-events: none; z-index: 2; display: none;
+  clip-path: inset(var(--clip-top, 0px) 0 var(--clip-bottom, 0px) 0);
   -webkit-backdrop-filter: grayscale(1) contrast(0.92) brightness(1.06);
   backdrop-filter: grayscale(1) contrast(0.92) brightness(1.06);
   background: color-mix(in srgb, var(--paper) 22%, transparent);
@@ -155,6 +163,11 @@ h1 .dim { color: #8c8c8c; font-weight: 300; letter-spacing: -0.05em; }
   mask-image: radial-gradient(circle at var(--x, 50%) var(--y, 50%), transparent 0, transparent var(--r, 160px), #000 calc(var(--r, 160px) * 2.1));
   opacity: var(--lens, 0);
 }
+.stage.is-live .spotlight { display: block; }
+/* while the lens runs the grid gets its own layer, so moving faces repaint only the grid,
+   not the whole document; faces themselves are promoted individually as they start moving */
+.stage.is-live .grid { will-change: transform; }
+
 
 .readout {
   position: fixed; left: 0; top: 0; z-index: 30; pointer-events: none; will-change: transform;
@@ -180,6 +193,7 @@ h1 .dim { color: #8c8c8c; font-weight: 300; letter-spacing: -0.05em; }
 
 /* ── seed playground ─────────────────────── */
 .seed, .usage { padding: clamp(56px, 10vh, 120px) var(--pad); border-top: 1px solid var(--hair); }
+.seed, .usage, .foot { content-visibility: auto; contain-intrinsic-size: auto 640px; }
 .seed { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 48px 72px; align-items: start; }
 .kicker { margin: 0 0 14px; font: 500 12px/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
 h2 { margin: 0 0 20px; font-size: clamp(36px, 5vw, 72px); font-weight: 650; line-height: 0.95; letter-spacing: -0.045em; }

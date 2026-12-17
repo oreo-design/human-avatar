@@ -4,7 +4,7 @@ export declare const COLLECTION_IDS: readonly ["everyday", "professional", "bold
 export declare const TONES: readonly ["color", "monochrome", "duotone", "illustrated"];
 export declare const LIGHTS: readonly ["natural", "soft", "hard", "flash", "dappled", "golden-hour", "low-key", "window", "backlit", "rim", "flat"];
 export declare const SETTINGS: readonly ["studio", "indoor", "outdoor"];
-export declare const AVATAR_IDS: readonly ["everyday-01", "everyday-02", "professional-01", "cinematic-01", "editorial-01", "professional-02", "everyday-03", "cinematic-02", "editorial-02", "cinematic-03", "everyday-05", "editorial-03", "everyday-06", "bold-01", "professional-03", "bold-02", "everyday-07", "everyday-08", "professional-04", "everyday-09", "professional-05", "everyday-10", "editorial-04", "editorial-05", "bold-03", "professional-06", "editorial-06", "bold-04", "bold-05", "everyday-11", "everyday-12", "bold-06", "cinematic-04", "everyday-13", "editorial-07", "bold-07", "everyday-14", "cinematic-05", "professional-07", "professional-08", "editorial-08", "cinematic-06", "everyday-16", "everyday-17", "editorial-09", "everyday-18", "everyday-19", "bold-08", "everyday-20", "bold-09", "bold-10", "editorial-10", "professional-10", "cinematic-07", "bold-12", "editorial-11", "bold-13", "professional-11", "editorial-12", "everyday-21", "bold-14", "editorial-13", "editorial-14", "bold-15", "professional-12", "everyday-23", "cinematic-08", "bold-16", "bold-17", "professional-13", "everyday-24", "everyday-25", "bold-18", "everyday-26", "everyday-27", "editorial-15", "everyday-28", "editorial-16", "everyday-29", "professional-14", "cinematic-09", "professional-15", "editorial-17", "cinematic-10", "bold-19", "bold-20", "bold-21", "everyday-31", "everyday-32", "everyday-33", "bold-22", "everyday-34", "editorial-18", "bold-23", "professional-16", "everyday-35", "everyday-36", "cinematic-11", "editorial-19", "cinematic-12", "editorial-20", "professional-17", "cinematic-13", "bold-25", "everyday-37", "bold-26", "bold-27", "everyday-38", "cinematic-14", "bold-28", "editorial-21", "everyday-39", "bold-29", "editorial-22", "professional-18", "everyday-40", "cinematic-15", "bold-30", "editorial-23", "everyday-41", "bold-31", "everyday-42", "professional-19", "professional-20", "bold-32", "cinematic-16", "editorial-24", "bold-34", "cinematic-17", "editorial-25", "editorial-26", "cinematic-18", "editorial-27", "bold-35", "bold-36", "everyday-43", "everyday-44", "everyday-45", "everyday-46", "bold-37", "everyday-47", "cinematic-19", "everyday-48", "bold-38", "professional-21", "cinematic-21", "cinematic-22", "cinematic-23", "cinematic-24", "everyday-49", "everyday-50", "everyday-51", "everyday-52", "everyday-53", "cinematic-25", "cinematic-26", "cinematic-27", "cinematic-28", "bold-39", "bold-40", "bold-41", "bold-42", "everyday-54", "everyday-55", "everyday-56", "everyday-57", "everyday-58", "professional-22", "professional-23", "professional-24", "professional-25", "professional-26", "professional-27", "professional-28", "professional-29", "bold-43", "professional-30", "bold-44", "bold-45", "bold-46", "bold-47", "professional-31", "professional-32", "professional-33", "professional-34", "professional-35", "professional-36", "professional-37", "professional-38", "everyday-59", "everyday-60", "everyday-61", "everyday-62", "everyday-63", "everyday-64", "everyday-65", "everyday-66", "professional-39", "everyday-67", "everyday-68"];
+export declare const AVATAR_IDS: readonly ["everyday-01", "everyday-02", "professional-01", "cinematic-01", "editorial-01", "everyday-49", "professional-02", "everyday-03", "cinematic-25", "cinematic-02", "editorial-02", "bold-39", "cinematic-03", "everyday-05", "editorial-03", "everyday-54", "everyday-06", "bold-01", "professional-03", "professional-22", "bold-02", "everyday-07", "professional-25", "everyday-08", "professional-04", "everyday-09", "bold-43", "professional-05", "everyday-10", "editorial-04", "professional-31", "editorial-05", "bold-03", "professional-32", "professional-06", "editorial-06", "bold-04", "everyday-59", "bold-05", "everyday-11", "everyday-12", "everyday-60", "bold-06", "cinematic-04", "everyday-13", "cinematic-21", "editorial-07", "bold-07", "everyday-50", "everyday-14", "cinematic-05", "cinematic-26", "professional-07", "professional-08", "editorial-08", "bold-40", "cinematic-06", "everyday-16", "everyday-17", "everyday-55", "editorial-09", "everyday-18", "professional-23", "everyday-19", "bold-08", "everyday-20", "professional-28", "bold-09", "bold-10", "bold-44", "editorial-10", "professional-10", "cinematic-07", "professional-33", "bold-12", "professional-34", "editorial-11", "bold-13", "professional-11", "everyday-61", "editorial-12", "everyday-21", "everyday-62", "bold-14", "editorial-13", "cinematic-22", "editorial-14", "bold-15", "professional-12", "everyday-51", "everyday-23", "cinematic-08", "bold-16", "cinematic-27", "bold-17", "professional-13", "everyday-24", "bold-41", "everyday-25", "bold-18", "everyday-56", "everyday-26", "everyday-27", "editorial-15", "professional-24", "everyday-28", "editorial-16", "everyday-29", "professional-29", "professional-14", "cinematic-09", "professional-15", "bold-45", "editorial-17", "cinematic-10", "professional-35", "bold-19", "bold-20", "professional-37", "bold-21", "everyday-31", "everyday-32", "everyday-63", "everyday-33", "bold-22", "everyday-64", "everyday-34", "editorial-18", "bold-23", "cinematic-23", "professional-16", "everyday-35", "everyday-36", "everyday-52", "cinematic-11", "editorial-19", "cinematic-12", "cinematic-28", "editorial-20", "professional-17", "bold-42", "cinematic-13", "bold-25", "everyday-57", "everyday-37", "bold-26", "bold-27", "professional-26", "everyday-38", "cinematic-14", "bold-28", "professional-30", "editorial-21", "everyday-39", "bold-46", "bold-29", "editorial-22", "professional-18", "professional-36", "everyday-40", "cinematic-15", "bold-30", "professional-38", "editorial-23", "everyday-41", "bold-31", "everyday-65", "everyday-42", "professional-19", "everyday-66", "professional-20", "bold-32", "cinematic-16", "cinematic-24", "editorial-24", "bold-34", "everyday-53", "cinematic-17", "editorial-25", "everyday-58", "editorial-26", "cinematic-18", "editorial-27", "professional-27", "bold-35", "bold-36", "everyday-43", "bold-47", "everyday-44", "everyday-45", "everyday-46", "professional-39", "bold-37", "everyday-47", "everyday-67", "cinematic-19", "everyday-48", "bold-38", "everyday-68", "professional-21"];
 export declare const COLLECTIONS: readonly [{
     readonly id: "everyday";
     readonly name: "Everyday";
@@ -82,9 +82,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "2wcOBwDlmoaPiIaGZaiId3h32BCWo48G";
     readonly alt: "AI-generated black-and-white portrait with backlight";
 }, {
+    readonly id: "everyday-49";
+    readonly collection: "everyday";
+    readonly order: 6;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#c8bbc1";
+    readonly thumbhash: "ZygOFwL3eHaFeHmNdIeIp2d5eIA3BncA";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "professional-02";
     readonly collection: "professional";
-    readonly order: 6;
+    readonly order: 7;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -94,7 +104,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-03";
     readonly collection: "everyday";
-    readonly order: 7;
+    readonly order: 8;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -102,9 +112,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "VQgGDwLza2ZIeFlWasiE6WV9zWwIGIkA";
     readonly alt: "AI-generated color portrait with natural light, outdoors";
 }, {
+    readonly id: "cinematic-25";
+    readonly collection: "cinematic";
+    readonly order: 9;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "indoor";
+    readonly backdrop: "#885b2d";
+    readonly thumbhash: "UTkGDwKM52iYj3VWhXWnp2h2yv86uq8A";
+    readonly alt: "AI-generated color portrait with soft light, indoors";
+}, {
     readonly id: "cinematic-02";
     readonly collection: "cinematic";
-    readonly order: 8;
+    readonly order: 10;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -114,7 +134,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-02";
     readonly collection: "editorial";
-    readonly order: 9;
+    readonly order: 11;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -122,9 +142,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "CAgGBwAQnnZ7l3aTWGmpZYh494QoCJUB";
     readonly alt: "AI-generated black-and-white portrait with low-key light";
 }, {
+    readonly id: "bold-39";
+    readonly collection: "bold";
+    readonly order: 12;
+    readonly tone: "color";
+    readonly light: "hard";
+    readonly setting: "indoor";
+    readonly backdrop: "#2a443a";
+    readonly thumbhash: "UDkGNwxLkYqAaoh2loiWSaeKhyCXCIEK";
+    readonly alt: "AI-generated color portrait with hard light, indoors";
+}, {
     readonly id: "cinematic-03";
     readonly collection: "cinematic";
-    readonly order: 10;
+    readonly order: 13;
     readonly tone: "color";
     readonly light: "window";
     readonly setting: "indoor";
@@ -134,7 +164,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-05";
     readonly collection: "everyday";
-    readonly order: 11;
+    readonly order: 14;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -144,7 +174,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-03";
     readonly collection: "editorial";
-    readonly order: 12;
+    readonly order: 15;
     readonly tone: "monochrome";
     readonly light: "backlit";
     readonly setting: "studio";
@@ -152,9 +182,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "HQgSBwD4eHd7d4aGd6h3l2d4d3CI6F8I";
     readonly alt: "AI-generated black-and-white portrait with backlight";
 }, {
+    readonly id: "everyday-54";
+    readonly collection: "everyday";
+    readonly order: 16;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "indoor";
+    readonly backdrop: "#ba9970";
+    readonly thumbhash: "HDkKFwLNdXiNi3Zwh9iHd3eJSPs3Um8B";
+    readonly alt: "AI-generated color portrait with soft light, indoors";
+}, {
     readonly id: "everyday-06";
     readonly collection: "everyday";
-    readonly order: 13;
+    readonly order: 17;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -164,7 +204,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-01";
     readonly collection: "bold";
-    readonly order: 14;
+    readonly order: 18;
     readonly tone: "duotone";
     readonly light: "soft";
     readonly setting: "studio";
@@ -174,7 +214,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-03";
     readonly collection: "professional";
-    readonly order: 15;
+    readonly order: 19;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -182,9 +222,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "4AcSDwDnl3iPiHV1drhnqGiHdrEIB4kA";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "professional-22";
+    readonly collection: "professional";
+    readonly order: 20;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#a6a5a6";
+    readonly thumbhash: "HwgODwKniHd/iXWEdZmYiHeHmfIGB3oD";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "bold-02";
     readonly collection: "bold";
-    readonly order: 16;
+    readonly order: 21;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -194,7 +244,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-07";
     readonly collection: "everyday";
-    readonly order: 17;
+    readonly order: 22;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -202,9 +252,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "pDgOJwb2ynZ2iZeIeIeIqGd3eAF3BnIF";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "professional-25";
+    readonly collection: "professional";
+    readonly order: 23;
+    readonly tone: "color";
+    readonly light: "low-key";
+    readonly setting: "studio";
+    readonly backdrop: "#1c1b1b";
+    readonly thumbhash: "CQgGDwIPdaadlpqRjVe5ZnZ5eaAnCIoB";
+    readonly alt: "AI-generated color portrait with low-key light";
+}, {
     readonly id: "everyday-08";
     readonly collection: "everyday";
-    readonly order: 18;
+    readonly order: 24;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -214,7 +274,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-04";
     readonly collection: "professional";
-    readonly order: 19;
+    readonly order: 25;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -224,7 +284,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-09";
     readonly collection: "everyday";
-    readonly order: 20;
+    readonly order: 26;
     readonly tone: "color";
     readonly light: "flash";
     readonly setting: "indoor";
@@ -232,9 +292,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "GUkGJwQiYylQapp+epWHV3h5SfdnVH8F";
     readonly alt: "AI-generated color portrait with direct flash, indoors";
 }, {
+    readonly id: "bold-43";
+    readonly collection: "bold";
+    readonly order: 27;
+    readonly tone: "color";
+    readonly light: "hard";
+    readonly setting: "indoor";
+    readonly backdrop: "#0d4ad9";
+    readonly thumbhash: "ldUFTwi6ZHl/ZZl0mXaIp4aGiBCHCHIH";
+    readonly alt: "AI-generated color portrait with hard light, indoors";
+}, {
     readonly id: "professional-05";
     readonly collection: "professional";
-    readonly order: 21;
+    readonly order: 28;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -244,7 +314,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-10";
     readonly collection: "everyday";
-    readonly order: 22;
+    readonly order: 29;
     readonly tone: "color";
     readonly light: "flash";
     readonly setting: "indoor";
@@ -254,7 +324,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-04";
     readonly collection: "editorial";
-    readonly order: 23;
+    readonly order: 30;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -262,9 +332,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "CAgGBwBbkHqJWJdRvIZ3aXh5BrTCAzoJ";
     readonly alt: "AI-generated black-and-white portrait with low-key light";
 }, {
+    readonly id: "professional-31";
+    readonly collection: "professional";
+    readonly order: 31;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#2f2f2f";
+    readonly thumbhash: "DwgGDwIod0h7h4dwiYh3eIiIeKA4B4gE";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "editorial-05";
     readonly collection: "editorial";
-    readonly order: 24;
+    readonly order: 32;
     readonly tone: "monochrome";
     readonly light: "soft";
     readonly setting: "studio";
@@ -274,7 +354,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-03";
     readonly collection: "bold";
-    readonly order: 25;
+    readonly order: 33;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -282,9 +362,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "UwcGLwi111ZYVoVQeLZ2aXiMZ1B4BYUG";
     readonly alt: "AI-generated color portrait with hard light";
 }, {
+    readonly id: "professional-32";
+    readonly collection: "professional";
+    readonly order: 34;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#a38e94";
+    readonly thumbhash: "WygOFwK3eIePeHaDd6iHiHh4WZAnJn0A";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "professional-06";
     readonly collection: "professional";
-    readonly order: 26;
+    readonly order: 35;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -294,7 +384,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-06";
     readonly collection: "editorial";
-    readonly order: 27;
+    readonly order: 36;
     readonly tone: "monochrome";
     readonly light: "soft";
     readonly setting: "studio";
@@ -304,7 +394,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-04";
     readonly collection: "bold";
-    readonly order: 28;
+    readonly order: 37;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -312,9 +402,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "WUwOZwT2iWh8hXd4d6h4d3eIeL+H1X8F";
     readonly alt: "AI-generated color portrait with hard light";
 }, {
+    readonly id: "everyday-59";
+    readonly collection: "everyday";
+    readonly order: 38;
+    readonly tone: "color";
+    readonly light: "natural";
+    readonly setting: "outdoor";
+    readonly backdrop: "#abc4e2";
+    readonly thumbhash: "YvcNHwTWZ3ePeYaCd6hnmGh4elEGB2MC";
+    readonly alt: "AI-generated color portrait with natural light, outdoors";
+}, {
     readonly id: "bold-05";
     readonly collection: "bold";
-    readonly order: 29;
+    readonly order: 39;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "outdoor";
@@ -324,7 +424,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-11";
     readonly collection: "everyday";
-    readonly order: 30;
+    readonly order: 40;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -334,7 +434,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-12";
     readonly collection: "everyday";
-    readonly order: 31;
+    readonly order: 41;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -342,9 +442,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "nkkKFwL5VniHeYaGdpl3qGeHifkJKJ0A";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "everyday-60";
+    readonly collection: "everyday";
+    readonly order: 42;
+    readonly tone: "color";
+    readonly light: "natural";
+    readonly setting: "outdoor";
+    readonly backdrop: "#476525";
+    readonly thumbhash: "2OgNJwZViIaAiHmMimaId4iJN/omB4YE";
+    readonly alt: "AI-generated color portrait with natural light, outdoors";
+}, {
     readonly id: "bold-06";
     readonly collection: "bold";
-    readonly order: 32;
+    readonly order: 43;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -354,7 +464,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-04";
     readonly collection: "cinematic";
-    readonly order: 33;
+    readonly order: 44;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -364,7 +474,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-13";
     readonly collection: "everyday";
-    readonly order: 34;
+    readonly order: 45;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -372,9 +482,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "VlkGDwIQ7/BYuKu5S0e5haeIxiP0DEgK";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "cinematic-21";
+    readonly collection: "cinematic";
+    readonly order: 46;
+    readonly tone: "color";
+    readonly light: "golden-hour";
+    readonly setting: "indoor";
+    readonly backdrop: "#30392d";
+    readonly thumbhash: "EykOJwaWiXdwh4iXeIeHiHeHRwZXQ3AF";
+    readonly alt: "AI-generated color portrait with golden-hour light, indoors";
+}, {
     readonly id: "editorial-07";
     readonly collection: "editorial";
-    readonly order: 35;
+    readonly order: 47;
     readonly tone: "monochrome";
     readonly light: "soft";
     readonly setting: "studio";
@@ -384,7 +504,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-07";
     readonly collection: "bold";
-    readonly order: 36;
+    readonly order: 48;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -392,9 +512,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "FMoGNxCvlEtHc1tb23RpVZibg/po2H8H";
     readonly alt: "AI-generated color portrait with hard light";
 }, {
+    readonly id: "everyday-50";
+    readonly collection: "everyday";
+    readonly order: 49;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#d1c6ce";
+    readonly thumbhash: "pTgKHwb5p2d9eIaIhuVnWGeKiAKYR4AL";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "everyday-14";
     readonly collection: "everyday";
-    readonly order: 37;
+    readonly order: 50;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -404,7 +534,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-05";
     readonly collection: "cinematic";
-    readonly order: 38;
+    readonly order: 51;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -412,9 +542,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "TxgGDwLfxryNiplTl6eImGiJ6HMHD3UA";
     readonly alt: "AI-generated color portrait with low-key light, indoors";
 }, {
+    readonly id: "cinematic-26";
+    readonly collection: "cinematic";
+    readonly order: 52;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "indoor";
+    readonly backdrop: "#8d561a";
+    readonly thumbhash: "0FkGHwLgu2iOmXmmV3andoeKKd9p0JsG";
+    readonly alt: "AI-generated color portrait with soft light, indoors";
+}, {
     readonly id: "professional-07";
     readonly collection: "professional";
-    readonly order: 39;
+    readonly order: 53;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -424,7 +564,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-08";
     readonly collection: "professional";
-    readonly order: 40;
+    readonly order: 54;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -434,7 +574,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-08";
     readonly collection: "editorial";
-    readonly order: 41;
+    readonly order: 55;
     readonly tone: "monochrome";
     readonly light: "rim";
     readonly setting: "studio";
@@ -442,9 +582,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "BAgGBwALknqaZpdiq0eWapeJGeQN0JgK";
     readonly alt: "AI-generated black-and-white portrait with rim light";
 }, {
+    readonly id: "bold-40";
+    readonly collection: "bold";
+    readonly order: 56;
+    readonly tone: "color";
+    readonly light: "hard";
+    readonly setting: "indoor";
+    readonly backdrop: "#2c443a";
+    readonly thumbhash: "1EkOPwyZhnhwl3h5iXd4h3eIlwKXCIII";
+    readonly alt: "AI-generated color portrait with hard light, indoors";
+}, {
     readonly id: "cinematic-06";
     readonly collection: "cinematic";
-    readonly order: 42;
+    readonly order: 57;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -454,7 +604,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-16";
     readonly collection: "everyday";
-    readonly order: 43;
+    readonly order: 58;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -464,7 +614,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-17";
     readonly collection: "everyday";
-    readonly order: 44;
+    readonly order: 59;
     readonly tone: "color";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -472,9 +622,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "l1kGDwik38iZiKSyh6R4l2p3CSJ4VYAJ";
     readonly alt: "AI-generated color portrait with dappled light, outdoors";
 }, {
+    readonly id: "everyday-55";
+    readonly collection: "everyday";
+    readonly order: 60;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "indoor";
+    readonly backdrop: "#b99668";
+    readonly thumbhash: "WzkKFwSynHWee5aQd9eHh2lqafw4dosA";
+    readonly alt: "AI-generated color portrait with soft light, indoors";
+}, {
     readonly id: "editorial-09";
     readonly collection: "editorial";
-    readonly order: 45;
+    readonly order: 61;
     readonly tone: "monochrome";
     readonly light: "rim";
     readonly setting: "studio";
@@ -484,7 +644,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-18";
     readonly collection: "everyday";
-    readonly order: 46;
+    readonly order: 62;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "studio";
@@ -492,9 +652,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "GikODwL2uniTiHmFeJiIiId5OCMHI3MA";
     readonly alt: "AI-generated color portrait with natural light";
 }, {
+    readonly id: "professional-23";
+    readonly collection: "professional";
+    readonly order: 63;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#a9a8a8";
+    readonly thumbhash: "IRgKFwSqpll/boRxpLmolleIeZA4B4cE";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "everyday-19";
     readonly collection: "everyday";
-    readonly order: 47;
+    readonly order: 64;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -504,7 +674,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-08";
     readonly collection: "bold";
-    readonly order: 48;
+    readonly order: 65;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -514,7 +684,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-20";
     readonly collection: "everyday";
-    readonly order: 49;
+    readonly order: 66;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -522,9 +692,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "UBgGJwhwnneJl4aHhniYh3eHZ3BnBncG";
     readonly alt: "AI-generated color portrait with golden-hour light, outdoors";
 }, {
+    readonly id: "professional-28";
+    readonly collection: "professional";
+    readonly order: 67;
+    readonly tone: "color";
+    readonly light: "low-key";
+    readonly setting: "studio";
+    readonly backdrop: "#0c0d0f";
+    readonly thumbhash: "BggGDwIFm4V8k2p1iFeoVpiGd9BnBm0G";
+    readonly alt: "AI-generated color portrait with low-key light";
+}, {
     readonly id: "bold-09";
     readonly collection: "bold";
-    readonly order: 50;
+    readonly order: 68;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -534,7 +714,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-10";
     readonly collection: "bold";
-    readonly order: 51;
+    readonly order: 69;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -542,9 +722,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "ChgCHwrJiQOFdaaCdoh3aKh2hQWXaHAK";
     readonly alt: "AI-generated color portrait with low-key light, outdoors";
 }, {
+    readonly id: "bold-44";
+    readonly collection: "bold";
+    readonly order: 70;
+    readonly tone: "color";
+    readonly light: "hard";
+    readonly setting: "indoor";
+    readonly backdrop: "#0439ea";
+    readonly thumbhash: "FeUFbwph23SOm4SAZ4iXuGp4lyCHCYQI";
+    readonly alt: "AI-generated color portrait with hard light, indoors";
+}, {
     readonly id: "editorial-10";
     readonly collection: "editorial";
-    readonly order: 52;
+    readonly order: 71;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -554,7 +744,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-10";
     readonly collection: "professional";
-    readonly order: 53;
+    readonly order: 72;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -564,7 +754,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-07";
     readonly collection: "cinematic";
-    readonly order: 54;
+    readonly order: 73;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -572,9 +762,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "y/cFFwLOt3qfendjmjZ3qXiKV1BnB4YF";
     readonly alt: "AI-generated color portrait with low-key light";
 }, {
+    readonly id: "professional-33";
+    readonly collection: "professional";
+    readonly order: 74;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#2d2d2e";
+    readonly thumbhash: "DQgGFwJclxZ2eYaAiNVXeGd4d3A4CIYD";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "bold-12";
     readonly collection: "bold";
-    readonly order: 55;
+    readonly order: 75;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -582,9 +782,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "mkwOVwL2iGiZZ3h3iaZ4d3d4aZ95tpsA";
     readonly alt: "AI-generated color portrait with hard light";
 }, {
+    readonly id: "professional-34";
+    readonly collection: "professional";
+    readonly order: 76;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#9f8b96";
+    readonly thumbhash: "GCgODwLXaXePiHeFdaiIl2d3eIA3Rn4A";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "editorial-11";
     readonly collection: "editorial";
-    readonly order: 56;
+    readonly order: 77;
     readonly tone: "monochrome";
     readonly light: "soft";
     readonly setting: "studio";
@@ -594,7 +804,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-13";
     readonly collection: "bold";
-    readonly order: 57;
+    readonly order: 78;
     readonly tone: "duotone";
     readonly light: "soft";
     readonly setting: "studio";
@@ -604,7 +814,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-11";
     readonly collection: "professional";
-    readonly order: 58;
+    readonly order: 79;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -612,9 +822,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "ligSDwL4iHZmiJh4eIeIh3eHaF819FMA";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "everyday-61";
+    readonly collection: "everyday";
+    readonly order: 80;
+    readonly tone: "color";
+    readonly light: "natural";
+    readonly setting: "outdoor";
+    readonly backdrop: "#95b1d2";
+    readonly thumbhash: "qfcNHwa5dXmGiHd/h3hodmaYdlA3B3UF";
+    readonly alt: "AI-generated color portrait with natural light, outdoors";
+}, {
     readonly id: "editorial-12";
     readonly collection: "editorial";
-    readonly order: 59;
+    readonly order: 81;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -624,7 +844,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-21";
     readonly collection: "everyday";
-    readonly order: 60;
+    readonly order: 82;
     readonly tone: "color";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -632,9 +852,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "GikODwKviHd0iHdph3iIt3eIaEAMAYEC";
     readonly alt: "AI-generated color portrait with dappled light, outdoors";
 }, {
+    readonly id: "everyday-62";
+    readonly collection: "everyday";
+    readonly order: 83;
+    readonly tone: "color";
+    readonly light: "natural";
+    readonly setting: "outdoor";
+    readonly backdrop: "#576b1e";
+    readonly thumbhash: "VPkFHwYR+3OEfIWUebiHZ3eKWPwnB3cE";
+    readonly alt: "AI-generated color portrait with natural light, outdoors";
+}, {
     readonly id: "bold-14";
     readonly collection: "bold";
-    readonly order: 61;
+    readonly order: 84;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -644,7 +874,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-13";
     readonly collection: "editorial";
-    readonly order: 62;
+    readonly order: 85;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -652,9 +882,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "CQgGBwAIpHt4iYd1mGeYeIeJhmBICnYF";
     readonly alt: "AI-generated black-and-white portrait with low-key light";
 }, {
+    readonly id: "cinematic-22";
+    readonly collection: "cinematic";
+    readonly order: 86;
+    readonly tone: "color";
+    readonly light: "golden-hour";
+    readonly setting: "indoor";
+    readonly backdrop: "#19322c";
+    readonly thumbhash: "1igOJwhniGmAd3iJimeIh3eJdwJmB2AF";
+    readonly alt: "AI-generated color portrait with golden-hour light, indoors";
+}, {
     readonly id: "editorial-14";
     readonly collection: "editorial";
-    readonly order: 63;
+    readonly order: 87;
     readonly tone: "monochrome";
     readonly light: "soft";
     readonly setting: "studio";
@@ -664,7 +904,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-15";
     readonly collection: "bold";
-    readonly order: 64;
+    readonly order: 88;
     readonly tone: "duotone";
     readonly light: "soft";
     readonly setting: "studio";
@@ -674,7 +914,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-12";
     readonly collection: "professional";
-    readonly order: 65;
+    readonly order: 89;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -682,9 +922,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "HQgSDwDnmGePeYWEdqd3mHh4ebAHB3sA";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "everyday-51";
+    readonly collection: "everyday";
+    readonly order: 90;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#d0c0c7";
+    readonly thumbhash: "ZygOFwL5dWeGiHh8hZeHmWiIaGBXB4YE";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "everyday-23";
     readonly collection: "everyday";
-    readonly order: 66;
+    readonly order: 91;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -694,7 +944,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-08";
     readonly collection: "cinematic";
-    readonly order: 67;
+    readonly order: 92;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -704,7 +954,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-16";
     readonly collection: "bold";
-    readonly order: 68;
+    readonly order: 93;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -712,9 +962,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "ShgCFwZH2XeFZ4Zwi6eHWJd8dwJ4J4AH";
     readonly alt: "AI-generated color portrait with low-key light, outdoors";
 }, {
+    readonly id: "cinematic-27";
+    readonly collection: "cinematic";
+    readonly order: 94;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "indoor";
+    readonly backdrop: "#875019";
+    readonly thumbhash: "0VkGHwSNsIh4q0hyd5Wnd4d52M0Jm5sA";
+    readonly alt: "AI-generated color portrait with soft light, indoors";
+}, {
     readonly id: "bold-17";
     readonly collection: "bold";
-    readonly order: 69;
+    readonly order: 95;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -724,7 +984,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-13";
     readonly collection: "professional";
-    readonly order: 70;
+    readonly order: 96;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -734,7 +994,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-24";
     readonly collection: "everyday";
-    readonly order: 71;
+    readonly order: 97;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -742,9 +1002,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "lwcGJwb4e3dlh3iUdcmYRXeJeDBoBoUH";
     readonly alt: "AI-generated color portrait with golden-hour light, outdoors";
 }, {
+    readonly id: "bold-41";
+    readonly collection: "bold";
+    readonly order: 98;
+    readonly tone: "color";
+    readonly light: "hard";
+    readonly setting: "indoor";
+    readonly backdrop: "#2a4039";
+    readonly thumbhash: "EDkGNxBzn4ZweIiiS6d4l3d4WEBYBoMH";
+    readonly alt: "AI-generated color portrait with hard light, indoors";
+}, {
     readonly id: "everyday-25";
     readonly collection: "everyday";
-    readonly order: 72;
+    readonly order: 99;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "studio";
@@ -754,7 +1024,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-18";
     readonly collection: "bold";
-    readonly order: 73;
+    readonly order: 100;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -762,9 +1032,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "U4kKLxS2mXdwiYidaHZ3mGeJR/055J8E";
     readonly alt: "AI-generated color portrait with hard light";
 }, {
+    readonly id: "everyday-56";
+    readonly collection: "everyday";
+    readonly order: 101;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "indoor";
+    readonly backdrop: "#bb9a73";
+    readonly thumbhash: "HTkKFwLAmoWcW4eSd7aWeHhpuPo5Sp4A";
+    readonly alt: "AI-generated color portrait with soft light, indoors";
+}, {
     readonly id: "everyday-26";
     readonly collection: "everyday";
-    readonly order: 74;
+    readonly order: 102;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "studio";
@@ -774,7 +1054,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-27";
     readonly collection: "everyday";
-    readonly order: 75;
+    readonly order: 103;
     readonly tone: "color";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -784,7 +1064,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-15";
     readonly collection: "editorial";
-    readonly order: 76;
+    readonly order: 104;
     readonly tone: "monochrome";
     readonly light: "rim";
     readonly setting: "studio";
@@ -792,9 +1072,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "BAgGBwBrelNmd4dQaMmKqHhkd1cHimAB";
     readonly alt: "AI-generated black-and-white portrait with rim light";
 }, {
+    readonly id: "professional-24";
+    readonly collection: "professional";
+    readonly order: 105;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#cdcbce";
+    readonly thumbhash: "aBgKFwT81EVHq5SddYV4h3eKiEBHB4UE";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "everyday-28";
     readonly collection: "everyday";
-    readonly order: 77;
+    readonly order: 106;
     readonly tone: "color";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -804,7 +1094,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-16";
     readonly collection: "editorial";
-    readonly order: 78;
+    readonly order: 107;
     readonly tone: "monochrome";
     readonly light: "backlit";
     readonly setting: "studio";
@@ -814,7 +1104,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-29";
     readonly collection: "everyday";
-    readonly order: 79;
+    readonly order: 108;
     readonly tone: "color";
     readonly light: "flash";
     readonly setting: "indoor";
@@ -822,9 +1112,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "FUkGDwIil5Ujb3mXV1iJloZ3d0YFaVMA";
     readonly alt: "AI-generated color portrait with direct flash, indoors";
 }, {
+    readonly id: "professional-29";
+    readonly collection: "professional";
+    readonly order: 109;
+    readonly tone: "color";
+    readonly light: "low-key";
+    readonly setting: "studio";
+    readonly backdrop: "#141211";
+    readonly thumbhash: "SRgGDwQHmoR4h3iCa2aId4eHiJAXCHkC";
+    readonly alt: "AI-generated color portrait with low-key light";
+}, {
     readonly id: "professional-14";
     readonly collection: "professional";
-    readonly order: 80;
+    readonly order: 110;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -834,7 +1134,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-09";
     readonly collection: "cinematic";
-    readonly order: 81;
+    readonly order: 111;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -844,7 +1144,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-15";
     readonly collection: "professional";
-    readonly order: 82;
+    readonly order: 112;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -852,9 +1152,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "5QcGHwT4eYeLfWWEhdiYZmd5eHB4B4cH";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "bold-45";
+    readonly collection: "bold";
+    readonly order: 113;
+    readonly tone: "color";
+    readonly light: "hard";
+    readonly setting: "indoor";
+    readonly backdrop: "#3f64f2";
+    readonly thumbhash: "2/UFVwjFnGWNfGeAdeh3mIl4eSCYB4QI";
+    readonly alt: "AI-generated color portrait with hard light, indoors";
+}, {
     readonly id: "editorial-17";
     readonly collection: "editorial";
-    readonly order: 83;
+    readonly order: 114;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -864,7 +1174,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-10";
     readonly collection: "cinematic";
-    readonly order: 84;
+    readonly order: 115;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -872,9 +1182,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "j/cFHwT43XmWeHekTcVYdnaJenBXB3cE";
     readonly alt: "AI-generated color portrait with low-key light";
 }, {
+    readonly id: "professional-35";
+    readonly collection: "professional";
+    readonly order: 116;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#282727";
+    readonly thumbhash: "TRgGFwQWukSKd4aAaoV3eHeJZ3AXBncB";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "bold-19";
     readonly collection: "bold";
-    readonly order: 85;
+    readonly order: 117;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -884,7 +1204,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-20";
     readonly collection: "bold";
-    readonly order: 86;
+    readonly order: 118;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -892,9 +1212,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "SygGJw5neHeAeYh7d1aImHeGeAW4V4AL";
     readonly alt: "AI-generated color portrait with low-key light, outdoors";
 }, {
+    readonly id: "professional-37";
+    readonly collection: "professional";
+    readonly order: 119;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#9a858f";
+    readonly thumbhash: "nzgKHwR4mYZ/eIaCdsmHR4h5dlBYCHcD";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "bold-21";
     readonly collection: "bold";
-    readonly order: 87;
+    readonly order: 120;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "outdoor";
@@ -904,7 +1234,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-31";
     readonly collection: "everyday";
-    readonly order: 88;
+    readonly order: 121;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -914,7 +1244,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-32";
     readonly collection: "everyday";
-    readonly order: 89;
+    readonly order: 122;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -922,9 +1252,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "HhgOHwj4qXaLWoZ2hpeHqGeKdwF3N3AH";
     readonly alt: "AI-generated color portrait with natural light, outdoors";
 }, {
+    readonly id: "everyday-63";
+    readonly collection: "everyday";
+    readonly order: 123;
+    readonly tone: "color";
+    readonly light: "natural";
+    readonly setting: "outdoor";
+    readonly backdrop: "#9ebbde";
+    readonly thumbhash: "JhgKJwjneHpbeXh/eJdXmFiYZjBYB4QF";
+    readonly alt: "AI-generated color portrait with natural light, outdoors";
+}, {
     readonly id: "everyday-33";
     readonly collection: "everyday";
-    readonly order: 90;
+    readonly order: 124;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -934,7 +1274,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-22";
     readonly collection: "bold";
-    readonly order: 91;
+    readonly order: 125;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -942,9 +1282,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "kAcGLwiMvEWXiXaAaLiXd3eHZ0CHBnUH";
     readonly alt: "AI-generated color portrait with hard light";
 }, {
+    readonly id: "everyday-64";
+    readonly collection: "everyday";
+    readonly order: 126;
+    readonly tone: "color";
+    readonly light: "natural";
+    readonly setting: "outdoor";
+    readonly backdrop: "#496a1d";
+    readonly thumbhash: "VRkKFwgGx2dleZd5iHeYeYd4RvhGKXAI";
+    readonly alt: "AI-generated color portrait with natural light, outdoors";
+}, {
     readonly id: "everyday-34";
     readonly collection: "everyday";
-    readonly order: 92;
+    readonly order: 127;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -954,7 +1304,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-18";
     readonly collection: "editorial";
-    readonly order: 93;
+    readonly order: 128;
     readonly tone: "monochrome";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -964,7 +1314,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-23";
     readonly collection: "bold";
-    readonly order: 94;
+    readonly order: 129;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -972,9 +1322,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "WEwSbwL2eXd3l4h3iJd4d4h4Z3939FgC";
     readonly alt: "AI-generated color portrait with hard light";
 }, {
+    readonly id: "cinematic-23";
+    readonly collection: "cinematic";
+    readonly order: 130;
+    readonly tone: "color";
+    readonly light: "golden-hour";
+    readonly setting: "indoor";
+    readonly backdrop: "#3c402d";
+    readonly thumbhash: "UykKHwgZXHaQfXiaVlaHhnh4dzB4BnYF";
+    readonly alt: "AI-generated color portrait with golden-hour light, indoors";
+}, {
     readonly id: "professional-16";
     readonly collection: "professional";
-    readonly order: 95;
+    readonly order: 131;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -984,7 +1344,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-35";
     readonly collection: "everyday";
-    readonly order: 96;
+    readonly order: 132;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -994,7 +1354,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-36";
     readonly collection: "everyday";
-    readonly order: 97;
+    readonly order: 133;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -1002,9 +1362,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "FxgGJwbCy5iwZXeLZseHeGZ4h0BWCFYF";
     readonly alt: "AI-generated color portrait with golden-hour light, outdoors";
 }, {
+    readonly id: "everyday-52";
+    readonly collection: "everyday";
+    readonly order: 134;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#ccc1c7";
+    readonly thumbhash: "IhgOFwL5h3d9eIh1lseHiGiJeHA5F5gA";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "cinematic-11";
     readonly collection: "cinematic";
-    readonly order: 98;
+    readonly order: 135;
     readonly tone: "color";
     readonly light: "window";
     readonly setting: "indoor";
@@ -1014,7 +1384,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-19";
     readonly collection: "editorial";
-    readonly order: 99;
+    readonly order: 136;
     readonly tone: "monochrome";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -1024,7 +1394,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-12";
     readonly collection: "cinematic";
-    readonly order: 100;
+    readonly order: 137;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -1032,9 +1402,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "iSgGFwJSn4N8mHahOXiIdoiHKJAnAHwA";
     readonly alt: "AI-generated color portrait with low-key light, indoors";
 }, {
+    readonly id: "cinematic-28";
+    readonly collection: "cinematic";
+    readonly order: 138;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "indoor";
+    readonly backdrop: "#87551c";
+    readonly thumbhash: "0FkGFwLaoGirWoZVdoeleXdqqb9bv6UG";
+    readonly alt: "AI-generated color portrait with soft light, indoors";
+}, {
     readonly id: "editorial-20";
     readonly collection: "editorial";
-    readonly order: 101;
+    readonly order: 139;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1044,7 +1424,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-17";
     readonly collection: "professional";
-    readonly order: 102;
+    readonly order: 140;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1052,9 +1432,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "pAcOFwT4d2eGeXh4d5eHmHeJaIA4B4gD";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "bold-42";
+    readonly collection: "bold";
+    readonly order: 141;
+    readonly tone: "color";
+    readonly light: "hard";
+    readonly setting: "indoor";
+    readonly backdrop: "#31463b";
+    readonly thumbhash: "0WkGLwwn3HKAWKmJaUSXeId4hRBnCmAI";
+    readonly alt: "AI-generated color portrait with hard light, indoors";
+}, {
     readonly id: "cinematic-13";
     readonly collection: "cinematic";
-    readonly order: 103;
+    readonly order: 142;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1064,7 +1454,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-25";
     readonly collection: "bold";
-    readonly order: 104;
+    readonly order: 143;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -1072,9 +1462,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "SigCHwwH3TGAbpOZUoiHWZeHdwSnR3AK";
     readonly alt: "AI-generated color portrait with low-key light, outdoors";
 }, {
+    readonly id: "everyday-57";
+    readonly collection: "everyday";
+    readonly order: 144;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "indoor";
+    readonly backdrop: "#c5a37e";
+    readonly thumbhash: "GjkOFwLHimd/iYeFd5eIl3h4ePpHZn8A";
+    readonly alt: "AI-generated color portrait with soft light, indoors";
+}, {
     readonly id: "everyday-37";
     readonly collection: "everyday";
-    readonly order: 105;
+    readonly order: 145;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
@@ -1084,7 +1484,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-26";
     readonly collection: "bold";
-    readonly order: 106;
+    readonly order: 146;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -1094,7 +1494,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-27";
     readonly collection: "bold";
-    readonly order: 107;
+    readonly order: 147;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -1102,9 +1502,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "TokKJwyYp1h/iHhxiWaoqHh4h/0n+H8C";
     readonly alt: "AI-generated color portrait with hard light";
 }, {
+    readonly id: "professional-26";
+    readonly collection: "professional";
+    readonly order: 148;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#aeafaf";
+    readonly thumbhash: "IAgOFwTHeYaPaJZ2hal4h3eHePAoCIsE";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "everyday-38";
     readonly collection: "everyday";
-    readonly order: 108;
+    readonly order: 149;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -1114,7 +1524,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-14";
     readonly collection: "cinematic";
-    readonly order: 109;
+    readonly order: 150;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -1124,7 +1534,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-28";
     readonly collection: "bold";
-    readonly order: 110;
+    readonly order: 151;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "outdoor";
@@ -1132,9 +1542,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "DxgKNwpZeXiQaIiTebd2eYaXCFN5MKQH";
     readonly alt: "AI-generated color portrait with hard light, outdoors";
 }, {
+    readonly id: "professional-30";
+    readonly collection: "professional";
+    readonly order: 152;
+    readonly tone: "color";
+    readonly light: "low-key";
+    readonly setting: "studio";
+    readonly backdrop: "#1f1d1d";
+    readonly thumbhash: "ChgGDwIWmYmJZYmAfXaGemh4eKAoB4kB";
+    readonly alt: "AI-generated color portrait with low-key light";
+}, {
     readonly id: "editorial-21";
     readonly collection: "editorial";
-    readonly order: 111;
+    readonly order: 153;
     readonly tone: "monochrome";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -1144,7 +1564,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-39";
     readonly collection: "everyday";
-    readonly order: 112;
+    readonly order: 154;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1152,9 +1572,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "WCgGHwaguKlBqIl1eJeKZqh4d2BXCHMI";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "bold-46";
+    readonly collection: "bold";
+    readonly order: 155;
+    readonly tone: "color";
+    readonly light: "hard";
+    readonly setting: "indoor";
+    readonly backdrop: "#0e3afa";
+    readonly thumbhash: "V/UFXwgt0KeMXadRqORXOahcZxB3B3IG";
+    readonly alt: "AI-generated color portrait with hard light, indoors";
+}, {
     readonly id: "bold-29";
     readonly collection: "bold";
-    readonly order: 113;
+    readonly order: 156;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -1164,7 +1594,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-22";
     readonly collection: "editorial";
-    readonly order: 114;
+    readonly order: 157;
     readonly tone: "monochrome";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -1174,7 +1604,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-18";
     readonly collection: "professional";
-    readonly order: 115;
+    readonly order: 158;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1182,9 +1612,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "JggSBwD3WHeLdnd3h6loiHh4Z4AHBngA";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "professional-36";
+    readonly collection: "professional";
+    readonly order: 159;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#151514";
+    readonly thumbhash: "CggGDwIGq3OHh4eAW4eHaHh4eIAYB4cC";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "everyday-40";
     readonly collection: "everyday";
-    readonly order: 116;
+    readonly order: 160;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -1194,7 +1634,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-15";
     readonly collection: "cinematic";
-    readonly order: 117;
+    readonly order: 161;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -1204,7 +1644,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-30";
     readonly collection: "bold";
-    readonly order: 118;
+    readonly order: 162;
     readonly tone: "duotone";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1212,9 +1652,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "6NUJFwL2qleIeYeJdqSXeFeLZ4+Y9ogJ";
     readonly alt: "AI-generated blue duotone portrait with soft light";
 }, {
+    readonly id: "professional-38";
+    readonly collection: "professional";
+    readonly order: 163;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#99848e";
+    readonly thumbhash: "WSgKFwK4yVaPaJV1h6Z3eXh6aHA4BpoA";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "editorial-23";
     readonly collection: "editorial";
-    readonly order: 119;
+    readonly order: 164;
     readonly tone: "monochrome";
     readonly light: "backlit";
     readonly setting: "studio";
@@ -1224,7 +1674,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-41";
     readonly collection: "everyday";
-    readonly order: 120;
+    readonly order: 165;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "studio";
@@ -1234,7 +1684,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-31";
     readonly collection: "bold";
-    readonly order: 121;
+    readonly order: 166;
     readonly tone: "illustrated";
     readonly light: "flat";
     readonly setting: "studio";
@@ -1242,9 +1692,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "a9cJNwT6RnaPhWd8cnl4ZXd3lgXYC5AK";
     readonly alt: "AI-generated illustrated portrait with flat color";
 }, {
+    readonly id: "everyday-65";
+    readonly collection: "everyday";
+    readonly order: 167;
+    readonly tone: "color";
+    readonly light: "natural";
+    readonly setting: "outdoor";
+    readonly backdrop: "#bdd9f3";
+    readonly thumbhash: "6AcKJwj7iFeNeneMhqZXd3iIyDCHCnMI";
+    readonly alt: "AI-generated color portrait with natural light, outdoors";
+}, {
     readonly id: "everyday-42";
     readonly collection: "everyday";
-    readonly order: 122;
+    readonly order: 168;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1254,7 +1714,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "professional-19";
     readonly collection: "professional";
-    readonly order: 123;
+    readonly order: 169;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1262,9 +1722,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "3ecFHwjb7BZwfIeYW7F4mFaOejB3B3UG";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "everyday-66";
+    readonly collection: "everyday";
+    readonly order: 170;
+    readonly tone: "color";
+    readonly light: "natural";
+    readonly setting: "outdoor";
+    readonly backdrop: "#6e8e2f";
+    readonly thumbhash: "mPkJHwifyjd0mWateUeId2Z6dvlHCXIF";
+    readonly alt: "AI-generated color portrait with natural light, outdoors";
+}, {
     readonly id: "professional-20";
     readonly collection: "professional";
-    readonly order: 124;
+    readonly order: 171;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1274,7 +1744,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-32";
     readonly collection: "bold";
-    readonly order: 125;
+    readonly order: 172;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "outdoor";
@@ -1284,7 +1754,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-16";
     readonly collection: "cinematic";
-    readonly order: 126;
+    readonly order: 173;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1292,9 +1762,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "0gcKHwSPh5d/hod0iKhpZ4aIiECWCWUI";
     readonly alt: "AI-generated color portrait with low-key light";
 }, {
+    readonly id: "cinematic-24";
+    readonly collection: "cinematic";
+    readonly order: 174;
+    readonly tone: "color";
+    readonly light: "golden-hour";
+    readonly setting: "indoor";
+    readonly backdrop: "#2e3329";
+    readonly thumbhash: "jRgGJwgLtol3h4d0moiHmFaJeIBnB2gH";
+    readonly alt: "AI-generated color portrait with golden-hour light, indoors";
+}, {
     readonly id: "editorial-24";
     readonly collection: "editorial";
-    readonly order: 127;
+    readonly order: 175;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1304,7 +1784,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-34";
     readonly collection: "bold";
-    readonly order: 128;
+    readonly order: 176;
     readonly tone: "illustrated";
     readonly light: "flat";
     readonly setting: "studio";
@@ -1312,9 +1792,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "pEgKNwq3Z3iPdneHhoh3iHiGaP4493oH";
     readonly alt: "AI-generated illustrated portrait with flat color";
 }, {
+    readonly id: "everyday-53";
+    readonly collection: "everyday";
+    readonly order: 177;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#c6bbc2";
+    readonly thumbhash: "YigSHwT5h2Z6h4aId5dnmGeIiAZXN3AD";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "cinematic-17";
     readonly collection: "cinematic";
-    readonly order: 129;
+    readonly order: 178;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1324,7 +1814,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-25";
     readonly collection: "editorial";
-    readonly order: 130;
+    readonly order: 179;
     readonly tone: "monochrome";
     readonly light: "low-key";
     readonly setting: "studio";
@@ -1332,9 +1822,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "B/gFBwBQboVaqHWWZmmaZIiJ97V4CGYA";
     readonly alt: "AI-generated black-and-white portrait with low-key light";
 }, {
+    readonly id: "everyday-58";
+    readonly collection: "everyday";
+    readonly order: 180;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "indoor";
+    readonly backdrop: "#ab947b";
+    readonly thumbhash: "3SgKFwK7u1V/aoaTiKaIaIeJKPkFQ14A";
+    readonly alt: "AI-generated color portrait with soft light, indoors";
+}, {
     readonly id: "editorial-26";
     readonly collection: "editorial";
-    readonly order: 131;
+    readonly order: 181;
     readonly tone: "monochrome";
     readonly light: "dappled";
     readonly setting: "outdoor";
@@ -1344,7 +1844,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "cinematic-18";
     readonly collection: "cinematic";
-    readonly order: 132;
+    readonly order: 182;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1354,7 +1854,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "editorial-27";
     readonly collection: "editorial";
-    readonly order: 133;
+    readonly order: 183;
     readonly tone: "monochrome";
     readonly light: "backlit";
     readonly setting: "studio";
@@ -1362,9 +1862,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "GAgSBwD5eYd/eXZ2hod4qHd4dzCYx28F";
     readonly alt: "AI-generated black-and-white portrait with backlight";
 }, {
+    readonly id: "professional-27";
+    readonly collection: "professional";
+    readonly order: 184;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#b1b0af";
+    readonly thumbhash: "YxgKHwbknGSfa4RwhdqIhlh4apBoB4kG";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "bold-35";
     readonly collection: "bold";
-    readonly order: 134;
+    readonly order: 185;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -1374,7 +1884,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-36";
     readonly collection: "bold";
-    readonly order: 135;
+    readonly order: 186;
     readonly tone: "duotone";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1384,7 +1894,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-43";
     readonly collection: "everyday";
-    readonly order: 136;
+    readonly order: 187;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1392,9 +1902,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "oPgFLwzlqVhwnHh2iXaYiHd3iHB3CHgH";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "bold-47";
+    readonly collection: "bold";
+    readonly order: 188;
+    readonly tone: "color";
+    readonly light: "hard";
+    readonly setting: "indoor";
+    readonly backdrop: "#003efa";
+    readonly thumbhash: "1tQFZwqC+kWtmYNySZdnmYh3iRCYCIIJ";
+    readonly alt: "AI-generated color portrait with hard light, indoors";
+}, {
     readonly id: "everyday-44";
     readonly collection: "everyday";
-    readonly order: 137;
+    readonly order: 189;
     readonly tone: "color";
     readonly light: "golden-hour";
     readonly setting: "outdoor";
@@ -1404,7 +1924,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-45";
     readonly collection: "everyday";
-    readonly order: 138;
+    readonly order: 190;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1414,7 +1934,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-46";
     readonly collection: "everyday";
-    readonly order: 139;
+    readonly order: 191;
     readonly tone: "color";
     readonly light: "flash";
     readonly setting: "indoor";
@@ -1422,9 +1942,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "WFkOFwSqiGefeod3eHZ2h3iJWHYGOFAD";
     readonly alt: "AI-generated color portrait with direct flash, indoors";
 }, {
+    readonly id: "professional-39";
+    readonly collection: "professional";
+    readonly order: 192;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#8e7a81";
+    readonly thumbhash: "mjgKHwSmmnV/eIWCd7h3aHeIWYAnFnoA";
+    readonly alt: "AI-generated color portrait with soft light";
+}, {
     readonly id: "bold-37";
     readonly collection: "bold";
-    readonly order: 140;
+    readonly order: 193;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "outdoor";
@@ -1434,7 +1964,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-47";
     readonly collection: "everyday";
-    readonly order: 141;
+    readonly order: 194;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "studio";
@@ -1442,9 +1972,19 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "nBgKJwr6hGlimomXZ3iXeId5d0CIB4UI";
     readonly alt: "AI-generated color portrait with soft light";
 }, {
+    readonly id: "everyday-67";
+    readonly collection: "everyday";
+    readonly order: 195;
+    readonly tone: "color";
+    readonly light: "natural";
+    readonly setting: "outdoor";
+    readonly backdrop: "#adbfdc";
+    readonly thumbhash: "ovcRFwTKiIh/d4Z1iJhnh2iHiRBKCIUF";
+    readonly alt: "AI-generated color portrait with natural light, outdoors";
+}, {
     readonly id: "cinematic-19";
     readonly collection: "cinematic";
-    readonly order: 142;
+    readonly order: 196;
     readonly tone: "color";
     readonly light: "low-key";
     readonly setting: "indoor";
@@ -1454,7 +1994,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "everyday-48";
     readonly collection: "everyday";
-    readonly order: 143;
+    readonly order: 197;
     readonly tone: "color";
     readonly light: "soft";
     readonly setting: "indoor";
@@ -1464,7 +2004,7 @@ export declare const AVATARS: readonly [{
 }, {
     readonly id: "bold-38";
     readonly collection: "bold";
-    readonly order: 144;
+    readonly order: 198;
     readonly tone: "color";
     readonly light: "hard";
     readonly setting: "studio";
@@ -1472,563 +2012,23 @@ export declare const AVATARS: readonly [{
     readonly thumbhash: "lrkKNxAEzpWKWKeXiFand3h3dvtn538H";
     readonly alt: "AI-generated color portrait with hard light";
 }, {
-    readonly id: "professional-21";
-    readonly collection: "professional";
-    readonly order: 145;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#cbcacb";
-    readonly thumbhash: "IggSDwLIpYiPeHV1dqhnmHd3Z5AnBnkC";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "cinematic-21";
-    readonly collection: "cinematic";
-    readonly order: 146;
-    readonly tone: "color";
-    readonly light: "golden-hour";
-    readonly setting: "indoor";
-    readonly backdrop: "#30392d";
-    readonly thumbhash: "EykOJwaWiXdwh4iXeIeHiHeHRwZXQ3AF";
-    readonly alt: "AI-generated color portrait with golden-hour light, indoors";
-}, {
-    readonly id: "cinematic-22";
-    readonly collection: "cinematic";
-    readonly order: 147;
-    readonly tone: "color";
-    readonly light: "golden-hour";
-    readonly setting: "indoor";
-    readonly backdrop: "#19322c";
-    readonly thumbhash: "1igOJwhniGmAd3iJimeIh3eJdwJmB2AF";
-    readonly alt: "AI-generated color portrait with golden-hour light, indoors";
-}, {
-    readonly id: "cinematic-23";
-    readonly collection: "cinematic";
-    readonly order: 148;
-    readonly tone: "color";
-    readonly light: "golden-hour";
-    readonly setting: "indoor";
-    readonly backdrop: "#3c402d";
-    readonly thumbhash: "UykKHwgZXHaQfXiaVlaHhnh4dzB4BnYF";
-    readonly alt: "AI-generated color portrait with golden-hour light, indoors";
-}, {
-    readonly id: "cinematic-24";
-    readonly collection: "cinematic";
-    readonly order: 149;
-    readonly tone: "color";
-    readonly light: "golden-hour";
-    readonly setting: "indoor";
-    readonly backdrop: "#2e3329";
-    readonly thumbhash: "jRgGJwgLtol3h4d0moiHmFaJeIBnB2gH";
-    readonly alt: "AI-generated color portrait with golden-hour light, indoors";
-}, {
-    readonly id: "everyday-49";
-    readonly collection: "everyday";
-    readonly order: 150;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#c8bbc1";
-    readonly thumbhash: "ZygOFwL3eHaFeHmNdIeIp2d5eIA3BncA";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "everyday-50";
-    readonly collection: "everyday";
-    readonly order: 151;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#d1c6ce";
-    readonly thumbhash: "pTgKHwb5p2d9eIaIhuVnWGeKiAKYR4AL";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "everyday-51";
-    readonly collection: "everyday";
-    readonly order: 152;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#d0c0c7";
-    readonly thumbhash: "ZygOFwL5dWeGiHh8hZeHmWiIaGBXB4YE";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "everyday-52";
-    readonly collection: "everyday";
-    readonly order: 153;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#ccc1c7";
-    readonly thumbhash: "IhgOFwL5h3d9eIh1lseHiGiJeHA5F5gA";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "everyday-53";
-    readonly collection: "everyday";
-    readonly order: 154;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#c6bbc2";
-    readonly thumbhash: "YigSHwT5h2Z6h4aId5dnmGeIiAZXN3AD";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "cinematic-25";
-    readonly collection: "cinematic";
-    readonly order: 155;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "indoor";
-    readonly backdrop: "#885b2d";
-    readonly thumbhash: "UTkGDwKM52iYj3VWhXWnp2h2yv86uq8A";
-    readonly alt: "AI-generated color portrait with soft light, indoors";
-}, {
-    readonly id: "cinematic-26";
-    readonly collection: "cinematic";
-    readonly order: 156;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "indoor";
-    readonly backdrop: "#8d561a";
-    readonly thumbhash: "0FkGHwLgu2iOmXmmV3andoeKKd9p0JsG";
-    readonly alt: "AI-generated color portrait with soft light, indoors";
-}, {
-    readonly id: "cinematic-27";
-    readonly collection: "cinematic";
-    readonly order: 157;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "indoor";
-    readonly backdrop: "#875019";
-    readonly thumbhash: "0VkGHwSNsIh4q0hyd5Wnd4d52M0Jm5sA";
-    readonly alt: "AI-generated color portrait with soft light, indoors";
-}, {
-    readonly id: "cinematic-28";
-    readonly collection: "cinematic";
-    readonly order: 158;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "indoor";
-    readonly backdrop: "#87551c";
-    readonly thumbhash: "0FkGFwLaoGirWoZVdoeleXdqqb9bv6UG";
-    readonly alt: "AI-generated color portrait with soft light, indoors";
-}, {
-    readonly id: "bold-39";
-    readonly collection: "bold";
-    readonly order: 159;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "indoor";
-    readonly backdrop: "#2a443a";
-    readonly thumbhash: "UDkGNwxLkYqAaoh2loiWSaeKhyCXCIEK";
-    readonly alt: "AI-generated color portrait with hard light, indoors";
-}, {
-    readonly id: "bold-40";
-    readonly collection: "bold";
-    readonly order: 160;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "indoor";
-    readonly backdrop: "#2c443a";
-    readonly thumbhash: "1EkOPwyZhnhwl3h5iXd4h3eIlwKXCIII";
-    readonly alt: "AI-generated color portrait with hard light, indoors";
-}, {
-    readonly id: "bold-41";
-    readonly collection: "bold";
-    readonly order: 161;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "indoor";
-    readonly backdrop: "#2a4039";
-    readonly thumbhash: "EDkGNxBzn4ZweIiiS6d4l3d4WEBYBoMH";
-    readonly alt: "AI-generated color portrait with hard light, indoors";
-}, {
-    readonly id: "bold-42";
-    readonly collection: "bold";
-    readonly order: 162;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "indoor";
-    readonly backdrop: "#31463b";
-    readonly thumbhash: "0WkGLwwn3HKAWKmJaUSXeId4hRBnCmAI";
-    readonly alt: "AI-generated color portrait with hard light, indoors";
-}, {
-    readonly id: "everyday-54";
-    readonly collection: "everyday";
-    readonly order: 163;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "indoor";
-    readonly backdrop: "#ba9970";
-    readonly thumbhash: "HDkKFwLNdXiNi3Zwh9iHd3eJSPs3Um8B";
-    readonly alt: "AI-generated color portrait with soft light, indoors";
-}, {
-    readonly id: "everyday-55";
-    readonly collection: "everyday";
-    readonly order: 164;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "indoor";
-    readonly backdrop: "#b99668";
-    readonly thumbhash: "WzkKFwSynHWee5aQd9eHh2lqafw4dosA";
-    readonly alt: "AI-generated color portrait with soft light, indoors";
-}, {
-    readonly id: "everyday-56";
-    readonly collection: "everyday";
-    readonly order: 165;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "indoor";
-    readonly backdrop: "#bb9a73";
-    readonly thumbhash: "HTkKFwLAmoWcW4eSd7aWeHhpuPo5Sp4A";
-    readonly alt: "AI-generated color portrait with soft light, indoors";
-}, {
-    readonly id: "everyday-57";
-    readonly collection: "everyday";
-    readonly order: 166;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "indoor";
-    readonly backdrop: "#c5a37e";
-    readonly thumbhash: "GjkOFwLHimd/iYeFd5eIl3h4ePpHZn8A";
-    readonly alt: "AI-generated color portrait with soft light, indoors";
-}, {
-    readonly id: "everyday-58";
-    readonly collection: "everyday";
-    readonly order: 167;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "indoor";
-    readonly backdrop: "#ab947b";
-    readonly thumbhash: "3SgKFwK7u1V/aoaTiKaIaIeJKPkFQ14A";
-    readonly alt: "AI-generated color portrait with soft light, indoors";
-}, {
-    readonly id: "professional-22";
-    readonly collection: "professional";
-    readonly order: 168;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#a6a5a6";
-    readonly thumbhash: "HwgODwKniHd/iXWEdZmYiHeHmfIGB3oD";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-23";
-    readonly collection: "professional";
-    readonly order: 169;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#a9a8a8";
-    readonly thumbhash: "IRgKFwSqpll/boRxpLmolleIeZA4B4cE";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-24";
-    readonly collection: "professional";
-    readonly order: 170;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#cdcbce";
-    readonly thumbhash: "aBgKFwT81EVHq5SddYV4h3eKiEBHB4UE";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-25";
-    readonly collection: "professional";
-    readonly order: 171;
-    readonly tone: "color";
-    readonly light: "low-key";
-    readonly setting: "studio";
-    readonly backdrop: "#1c1b1b";
-    readonly thumbhash: "CQgGDwIPdaadlpqRjVe5ZnZ5eaAnCIoB";
-    readonly alt: "AI-generated color portrait with low-key light";
-}, {
-    readonly id: "professional-26";
-    readonly collection: "professional";
-    readonly order: 172;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#aeafaf";
-    readonly thumbhash: "IAgOFwTHeYaPaJZ2hal4h3eHePAoCIsE";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-27";
-    readonly collection: "professional";
-    readonly order: 173;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#b1b0af";
-    readonly thumbhash: "YxgKHwbknGSfa4RwhdqIhlh4apBoB4kG";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-28";
-    readonly collection: "professional";
-    readonly order: 174;
-    readonly tone: "color";
-    readonly light: "low-key";
-    readonly setting: "studio";
-    readonly backdrop: "#0c0d0f";
-    readonly thumbhash: "BggGDwIFm4V8k2p1iFeoVpiGd9BnBm0G";
-    readonly alt: "AI-generated color portrait with low-key light";
-}, {
-    readonly id: "professional-29";
-    readonly collection: "professional";
-    readonly order: 175;
-    readonly tone: "color";
-    readonly light: "low-key";
-    readonly setting: "studio";
-    readonly backdrop: "#141211";
-    readonly thumbhash: "SRgGDwQHmoR4h3iCa2aId4eHiJAXCHkC";
-    readonly alt: "AI-generated color portrait with low-key light";
-}, {
-    readonly id: "bold-43";
-    readonly collection: "bold";
-    readonly order: 176;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "indoor";
-    readonly backdrop: "#0d4ad9";
-    readonly thumbhash: "ldUFTwi6ZHl/ZZl0mXaIp4aGiBCHCHIH";
-    readonly alt: "AI-generated color portrait with hard light, indoors";
-}, {
-    readonly id: "professional-30";
-    readonly collection: "professional";
-    readonly order: 177;
-    readonly tone: "color";
-    readonly light: "low-key";
-    readonly setting: "studio";
-    readonly backdrop: "#1f1d1d";
-    readonly thumbhash: "ChgGDwIWmYmJZYmAfXaGemh4eKAoB4kB";
-    readonly alt: "AI-generated color portrait with low-key light";
-}, {
-    readonly id: "bold-44";
-    readonly collection: "bold";
-    readonly order: 178;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "indoor";
-    readonly backdrop: "#0439ea";
-    readonly thumbhash: "FeUFbwph23SOm4SAZ4iXuGp4lyCHCYQI";
-    readonly alt: "AI-generated color portrait with hard light, indoors";
-}, {
-    readonly id: "bold-45";
-    readonly collection: "bold";
-    readonly order: 179;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "indoor";
-    readonly backdrop: "#3f64f2";
-    readonly thumbhash: "2/UFVwjFnGWNfGeAdeh3mIl4eSCYB4QI";
-    readonly alt: "AI-generated color portrait with hard light, indoors";
-}, {
-    readonly id: "bold-46";
-    readonly collection: "bold";
-    readonly order: 180;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "indoor";
-    readonly backdrop: "#0e3afa";
-    readonly thumbhash: "V/UFXwgt0KeMXadRqORXOahcZxB3B3IG";
-    readonly alt: "AI-generated color portrait with hard light, indoors";
-}, {
-    readonly id: "bold-47";
-    readonly collection: "bold";
-    readonly order: 181;
-    readonly tone: "color";
-    readonly light: "hard";
-    readonly setting: "indoor";
-    readonly backdrop: "#003efa";
-    readonly thumbhash: "1tQFZwqC+kWtmYNySZdnmYh3iRCYCIIJ";
-    readonly alt: "AI-generated color portrait with hard light, indoors";
-}, {
-    readonly id: "professional-31";
-    readonly collection: "professional";
-    readonly order: 182;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#2f2f2f";
-    readonly thumbhash: "DwgGDwIod0h7h4dwiYh3eIiIeKA4B4gE";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-32";
-    readonly collection: "professional";
-    readonly order: 183;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#a38e94";
-    readonly thumbhash: "WygOFwK3eIePeHaDd6iHiHh4WZAnJn0A";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-33";
-    readonly collection: "professional";
-    readonly order: 184;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#2d2d2e";
-    readonly thumbhash: "DQgGFwJclxZ2eYaAiNVXeGd4d3A4CIYD";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-34";
-    readonly collection: "professional";
-    readonly order: 185;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#9f8b96";
-    readonly thumbhash: "GCgODwLXaXePiHeFdaiIl2d3eIA3Rn4A";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-35";
-    readonly collection: "professional";
-    readonly order: 186;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#282727";
-    readonly thumbhash: "TRgGFwQWukSKd4aAaoV3eHeJZ3AXBncB";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-36";
-    readonly collection: "professional";
-    readonly order: 187;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#151514";
-    readonly thumbhash: "CggGDwIGq3OHh4eAW4eHaHh4eIAYB4cC";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-37";
-    readonly collection: "professional";
-    readonly order: 188;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#9a858f";
-    readonly thumbhash: "nzgKHwR4mYZ/eIaCdsmHR4h5dlBYCHcD";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "professional-38";
-    readonly collection: "professional";
-    readonly order: 189;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#99848e";
-    readonly thumbhash: "WSgKFwK4yVaPaJV1h6Z3eXh6aHA4BpoA";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "everyday-59";
-    readonly collection: "everyday";
-    readonly order: 190;
-    readonly tone: "color";
-    readonly light: "natural";
-    readonly setting: "outdoor";
-    readonly backdrop: "#abc4e2";
-    readonly thumbhash: "YvcNHwTWZ3ePeYaCd6hnmGh4elEGB2MC";
-    readonly alt: "AI-generated color portrait with natural light, outdoors";
-}, {
-    readonly id: "everyday-60";
-    readonly collection: "everyday";
-    readonly order: 191;
-    readonly tone: "color";
-    readonly light: "natural";
-    readonly setting: "outdoor";
-    readonly backdrop: "#476525";
-    readonly thumbhash: "2OgNJwZViIaAiHmMimaId4iJN/omB4YE";
-    readonly alt: "AI-generated color portrait with natural light, outdoors";
-}, {
-    readonly id: "everyday-61";
-    readonly collection: "everyday";
-    readonly order: 192;
-    readonly tone: "color";
-    readonly light: "natural";
-    readonly setting: "outdoor";
-    readonly backdrop: "#95b1d2";
-    readonly thumbhash: "qfcNHwa5dXmGiHd/h3hodmaYdlA3B3UF";
-    readonly alt: "AI-generated color portrait with natural light, outdoors";
-}, {
-    readonly id: "everyday-62";
-    readonly collection: "everyday";
-    readonly order: 193;
-    readonly tone: "color";
-    readonly light: "natural";
-    readonly setting: "outdoor";
-    readonly backdrop: "#576b1e";
-    readonly thumbhash: "VPkFHwYR+3OEfIWUebiHZ3eKWPwnB3cE";
-    readonly alt: "AI-generated color portrait with natural light, outdoors";
-}, {
-    readonly id: "everyday-63";
-    readonly collection: "everyday";
-    readonly order: 194;
-    readonly tone: "color";
-    readonly light: "natural";
-    readonly setting: "outdoor";
-    readonly backdrop: "#9ebbde";
-    readonly thumbhash: "JhgKJwjneHpbeXh/eJdXmFiYZjBYB4QF";
-    readonly alt: "AI-generated color portrait with natural light, outdoors";
-}, {
-    readonly id: "everyday-64";
-    readonly collection: "everyday";
-    readonly order: 195;
-    readonly tone: "color";
-    readonly light: "natural";
-    readonly setting: "outdoor";
-    readonly backdrop: "#496a1d";
-    readonly thumbhash: "VRkKFwgGx2dleZd5iHeYeYd4RvhGKXAI";
-    readonly alt: "AI-generated color portrait with natural light, outdoors";
-}, {
-    readonly id: "everyday-65";
-    readonly collection: "everyday";
-    readonly order: 196;
-    readonly tone: "color";
-    readonly light: "natural";
-    readonly setting: "outdoor";
-    readonly backdrop: "#bdd9f3";
-    readonly thumbhash: "6AcKJwj7iFeNeneMhqZXd3iIyDCHCnMI";
-    readonly alt: "AI-generated color portrait with natural light, outdoors";
-}, {
-    readonly id: "everyday-66";
-    readonly collection: "everyday";
-    readonly order: 197;
-    readonly tone: "color";
-    readonly light: "natural";
-    readonly setting: "outdoor";
-    readonly backdrop: "#6e8e2f";
-    readonly thumbhash: "mPkJHwifyjd0mWateUeId2Z6dvlHCXIF";
-    readonly alt: "AI-generated color portrait with natural light, outdoors";
-}, {
-    readonly id: "professional-39";
-    readonly collection: "professional";
-    readonly order: 198;
-    readonly tone: "color";
-    readonly light: "soft";
-    readonly setting: "studio";
-    readonly backdrop: "#8e7a81";
-    readonly thumbhash: "mjgKHwSmmnV/eIWCd7h3aHeIWYAnFnoA";
-    readonly alt: "AI-generated color portrait with soft light";
-}, {
-    readonly id: "everyday-67";
-    readonly collection: "everyday";
-    readonly order: 199;
-    readonly tone: "color";
-    readonly light: "natural";
-    readonly setting: "outdoor";
-    readonly backdrop: "#adbfdc";
-    readonly thumbhash: "ovcRFwTKiIh/d4Z1iJhnh2iHiRBKCIUF";
-    readonly alt: "AI-generated color portrait with natural light, outdoors";
-}, {
     readonly id: "everyday-68";
     readonly collection: "everyday";
-    readonly order: 200;
+    readonly order: 199;
     readonly tone: "color";
     readonly light: "natural";
     readonly setting: "outdoor";
     readonly backdrop: "#4b6a23";
     readonly thumbhash: "0ugJJwZPlpiImnhmepeId3eLp/kqCIUD";
     readonly alt: "AI-generated color portrait with natural light, outdoors";
+}, {
+    readonly id: "professional-21";
+    readonly collection: "professional";
+    readonly order: 200;
+    readonly tone: "color";
+    readonly light: "soft";
+    readonly setting: "studio";
+    readonly backdrop: "#cbcacb";
+    readonly thumbhash: "IggSDwLIpYiPeHV1dqhnmHd3Z5AnBnkC";
+    readonly alt: "AI-generated color portrait with soft light";
 }];

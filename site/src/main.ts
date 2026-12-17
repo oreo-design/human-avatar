@@ -73,8 +73,10 @@ const spotlight = $('.spotlight');
 
 type Box = { x: number; y: number; r: number };
 let boxes: Box[] = [];
+const stageDoc = { left: 0, top: 0, height: 0 }; // cached so the lens never reads layout per frame
 function measure() {
   const origin = stage.getBoundingClientRect();
+  Object.assign(stageDoc, { left: origin.left + scrollX, top: origin.top + scrollY, height: origin.height });
   boxes = tiles.map((t) => {
     if (t.hidden) return { x: -1e6, y: -1e6, r: 0 };
     const b = t.getBoundingClientRect();
@@ -95,8 +97,9 @@ function intro() {
     const d = Math.hypot(b.x - cx, b.y - cy) / maxD;
     f.animate(
       [
-        { opacity: 0, transform: 'scale(0.35)', filter: 'blur(8px) grayscale(1)' },
-        { opacity: 1, transform: 'scale(1)', filter: 'blur(0) grayscale(0)' },
+        // transform + opacity only: runs on the compositor, no per-frame paint
+        { opacity: 0, transform: 'scale(0.35)' },
+        { opacity: 1, transform: 'scale(1)' },
       ],
       { duration: 900, delay: 80 + d * 900 + Math.random() * 120, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' },
     );
@@ -126,10 +129,13 @@ let readoutId = '';
 let lensOn = false;
 
 const rest = (b: Body) => b.x === 0 && b.y === 0 && b.s === 1 && b.vx === 0 && b.vy === 0 && b.vs === 0;
+const layer: number[] = tiles.map(() => 0);
 function settle(i: number) {
   Object.assign(bodies[i]!, { x: 0, y: 0, s: 1, vx: 0, vy: 0, vs: 0 });
   faces[i]!.style.transform = '';
   faces[i]!.style.zIndex = '';
+  faces[i]!.style.willChange = '';
+  layer[i] = 0;
 }
 
 function tick(now: number) {
@@ -137,7 +143,7 @@ function tick(now: number) {
   last = now;
   loop = 0;
   if (transitioning) return;
-  const origin = stage.getBoundingClientRect();
+  const origin = { left: stageDoc.left - scrollX, top: stageDoc.top - scrollY };
   if (client) {
     [aim.x, aim.vx] = spring(aim.x, aim.vx, client.x - origin.left, HALF_LIFE.pointer, dt);
     [aim.y, aim.vy] = spring(aim.y, aim.vy, client.y - origin.top, HALF_LIFE.pointer, dt);
@@ -148,8 +154,10 @@ function tick(now: number) {
   const k = Math.min(1, Math.max(0, strength.k));
   const tile = boxes.find((b) => b.r > 0)?.r ?? 40;
   const R = tile * 4.2;
-  spotlight.style.setProperty('--x', `${aim.x}px`);
-  spotlight.style.setProperty('--y', `${aim.y}px`);
+  spotlight.style.setProperty('--x', `${aim.x + origin.left}px`);
+  spotlight.style.setProperty('--y', `${aim.y + origin.top}px`);
+  spotlight.style.setProperty('--clip-top', `${Math.max(0, origin.top)}px`);
+  spotlight.style.setProperty('--clip-bottom', `${Math.max(0, innerHeight - (origin.top + stageDoc.height))}px`);
   spotlight.style.setProperty('--r', `${R * 0.55}px`);
   spotlight.style.setProperty('--lens', k.toFixed(3));
 
@@ -184,7 +192,15 @@ function tick(now: number) {
     busy = true;
     const face = faces[i]!;
     face.style.transform = `translate3d(${body.x.toFixed(2)}px, ${body.y.toFixed(2)}px, 0) scale(${body.s.toFixed(4)})`;
-    face.style.zIndex = String(1 + Math.round((body.s - 1) * 160));
+    // two stacking tiers only: changing paint order re-layerizes the whole grid,
+    // so a face is lifted once when it grows and dropped once when it shrinks
+    const z = body.s > 1.04 ? 2 : 1;
+    if (z !== layer[i]) {
+      // promote only faces that are moving: layerization cost scales with layer count
+      if (layer[i] === 0) face.style.willChange = 'transform';
+      layer[i] = z;
+      face.style.zIndex = String(z);
+    }
   });
 
   const hit = strength.goal === 1 && nearest >= 0 && nearestD < (boxes[nearest]!.r || 40) * 1.4;
@@ -200,7 +216,10 @@ function tick(now: number) {
   readout.style.transform = `translate3d(${(aim.x + origin.left + 16).toFixed(1)}px, ${(aim.y + origin.top + 18).toFixed(1)}px, 0)`;
 
   if (busy) loop = requestAnimationFrame(tick);
-  else last = 0;
+  else {
+    last = 0;
+    if (strength.goal === 0) stage.classList.remove('is-live'); // demote layers, drop the backdrop pass
+  }
 }
 const wake = () => (loop ||= requestAnimationFrame(tick));
 
@@ -212,6 +231,7 @@ function resetLens() {
   Object.assign(strength, { k: 0, v: 0, goal: 0 });
   bodies.forEach((_, i) => settle(i));
   spotlight.style.setProperty('--lens', '0');
+  stage.classList.remove('is-live');
   readout.classList.remove('on');
   client = null;
 }
@@ -226,10 +246,10 @@ function enableLens() {
     client = { x: e.clientX, y: e.clientY };
     if (entering) {
       // start the trail at the cursor instead of flying in from the last spot
-      const origin = stage.getBoundingClientRect();
-      Object.assign(aim, { x: e.clientX - origin.left, y: e.clientY - origin.top, vx: 0, vy: 0 });
+      Object.assign(aim, { x: e.clientX - (stageDoc.left - scrollX), y: e.clientY - (stageDoc.top - scrollY), vx: 0, vy: 0 });
     }
     strength.goal = 1;
+    stage.classList.add('is-live');
     wake();
   });
   stage.addEventListener('pointerleave', () => {

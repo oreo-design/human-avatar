@@ -50,7 +50,7 @@ function prerender(): Plugin {
             url: `${SITE_URL}/`,
             license: 'https://creativecommons.org/publicdomain/zero/1.0/',
             isAccessibleForFree: true,
-            creator: { '@type': 'Person', name: 'Mona', url: 'https://bymona.dev' },
+            creator: { '@type': 'Person', name: 'Mona', url: 'https://x.com/mona_biasia', sameAs: ['https://github.com/BIAsia'] },
             keywords: ['avatars', 'AI-generated portraits', 'placeholder avatars', 'CC0', ...manifest.collections.map((c) => c.name)],
             distribution: [
               { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE_URL}/manifest.json` },

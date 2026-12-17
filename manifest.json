@@ -109,9 +109,20 @@
       "alt": "AI-generated black-and-white portrait with backlight"
     },
     {
+      "id": "everyday-49",
+      "collection": "everyday",
+      "order": 6,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#c8bbc1",
+      "thumbhash": "ZygOFwL3eHaFeHmNdIeIp2d5eIA3BncA",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "professional-02",
       "collection": "professional",
-      "order": 6,
+      "order": 7,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -122,7 +133,7 @@
     {
       "id": "everyday-03",
       "collection": "everyday",
-      "order": 7,
+      "order": 8,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -131,9 +142,20 @@
       "alt": "AI-generated color portrait with natural light, outdoors"
     },
     {
+      "id": "cinematic-25",
+      "collection": "cinematic",
+      "order": 9,
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor",
+      "backdrop": "#885b2d",
+      "thumbhash": "UTkGDwKM52iYj3VWhXWnp2h2yv86uq8A",
+      "alt": "AI-generated color portrait with soft light, indoors"
+    },
+    {
       "id": "cinematic-02",
       "collection": "cinematic",
-      "order": 8,
+      "order": 10,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -144,7 +166,7 @@
     {
       "id": "editorial-02",
       "collection": "editorial",
-      "order": 9,
+      "order": 11,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -153,9 +175,20 @@
       "alt": "AI-generated black-and-white portrait with low-key light"
     },
     {
+      "id": "bold-39",
+      "collection": "bold",
+      "order": 12,
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor",
+      "backdrop": "#2a443a",
+      "thumbhash": "UDkGNwxLkYqAaoh2loiWSaeKhyCXCIEK",
+      "alt": "AI-generated color portrait with hard light, indoors"
+    },
+    {
       "id": "cinematic-03",
       "collection": "cinematic",
-      "order": 10,
+      "order": 13,
       "tone": "color",
       "light": "window",
       "setting": "indoor",
@@ -166,7 +199,7 @@
     {
       "id": "everyday-05",
       "collection": "everyday",
-      "order": 11,
+      "order": 14,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -177,7 +210,7 @@
     {
       "id": "editorial-03",
       "collection": "editorial",
-      "order": 12,
+      "order": 15,
       "tone": "monochrome",
       "light": "backlit",
       "setting": "studio",
@@ -186,9 +219,20 @@
       "alt": "AI-generated black-and-white portrait with backlight"
     },
     {
+      "id": "everyday-54",
+      "collection": "everyday",
+      "order": 16,
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor",
+      "backdrop": "#ba9970",
+      "thumbhash": "HDkKFwLNdXiNi3Zwh9iHd3eJSPs3Um8B",
+      "alt": "AI-generated color portrait with soft light, indoors"
+    },
+    {
       "id": "everyday-06",
       "collection": "everyday",
-      "order": 13,
+      "order": 17,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -199,7 +243,7 @@
     {
       "id": "bold-01",
       "collection": "bold",
-      "order": 14,
+      "order": 18,
       "tone": "duotone",
       "light": "soft",
       "setting": "studio",
@@ -210,7 +254,7 @@
     {
       "id": "professional-03",
       "collection": "professional",
-      "order": 15,
+      "order": 19,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -219,9 +263,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "professional-22",
+      "collection": "professional",
+      "order": 20,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#a6a5a6",
+      "thumbhash": "HwgODwKniHd/iXWEdZmYiHeHmfIGB3oD",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "bold-02",
       "collection": "bold",
-      "order": 16,
+      "order": 21,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -232,7 +287,7 @@
     {
       "id": "everyday-07",
       "collection": "everyday",
-      "order": 17,
+      "order": 22,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -241,9 +296,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "professional-25",
+      "collection": "professional",
+      "order": 23,
+      "tone": "color",
+      "light": "low-key",
+      "setting": "studio",
+      "backdrop": "#1c1b1b",
+      "thumbhash": "CQgGDwIPdaadlpqRjVe5ZnZ5eaAnCIoB",
+      "alt": "AI-generated color portrait with low-key light"
+    },
+    {
       "id": "everyday-08",
       "collection": "everyday",
-      "order": 18,
+      "order": 24,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -254,7 +320,7 @@
     {
       "id": "professional-04",
       "collection": "professional",
-      "order": 19,
+      "order": 25,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -265,7 +331,7 @@
     {
       "id": "everyday-09",
       "collection": "everyday",
-      "order": 20,
+      "order": 26,
       "tone": "color",
       "light": "flash",
       "setting": "indoor",
@@ -274,9 +340,20 @@
       "alt": "AI-generated color portrait with direct flash, indoors"
     },
     {
+      "id": "bold-43",
+      "collection": "bold",
+      "order": 27,
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor",
+      "backdrop": "#0d4ad9",
+      "thumbhash": "ldUFTwi6ZHl/ZZl0mXaIp4aGiBCHCHIH",
+      "alt": "AI-generated color portrait with hard light, indoors"
+    },
+    {
       "id": "professional-05",
       "collection": "professional",
-      "order": 21,
+      "order": 28,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -287,7 +364,7 @@
     {
       "id": "everyday-10",
       "collection": "everyday",
-      "order": 22,
+      "order": 29,
       "tone": "color",
       "light": "flash",
       "setting": "indoor",
@@ -298,7 +375,7 @@
     {
       "id": "editorial-04",
       "collection": "editorial",
-      "order": 23,
+      "order": 30,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -307,9 +384,20 @@
       "alt": "AI-generated black-and-white portrait with low-key light"
     },
     {
+      "id": "professional-31",
+      "collection": "professional",
+      "order": 31,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#2f2f2f",
+      "thumbhash": "DwgGDwIod0h7h4dwiYh3eIiIeKA4B4gE",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "editorial-05",
       "collection": "editorial",
-      "order": 24,
+      "order": 32,
       "tone": "monochrome",
       "light": "soft",
       "setting": "studio",
@@ -320,7 +408,7 @@
     {
       "id": "bold-03",
       "collection": "bold",
-      "order": 25,
+      "order": 33,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -329,9 +417,20 @@
       "alt": "AI-generated color portrait with hard light"
     },
     {
+      "id": "professional-32",
+      "collection": "professional",
+      "order": 34,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#a38e94",
+      "thumbhash": "WygOFwK3eIePeHaDd6iHiHh4WZAnJn0A",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "professional-06",
       "collection": "professional",
-      "order": 26,
+      "order": 35,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -342,7 +441,7 @@
     {
       "id": "editorial-06",
       "collection": "editorial",
-      "order": 27,
+      "order": 36,
       "tone": "monochrome",
       "light": "soft",
       "setting": "studio",
@@ -353,7 +452,7 @@
     {
       "id": "bold-04",
       "collection": "bold",
-      "order": 28,
+      "order": 37,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -362,9 +461,20 @@
       "alt": "AI-generated color portrait with hard light"
     },
     {
+      "id": "everyday-59",
+      "collection": "everyday",
+      "order": 38,
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor",
+      "backdrop": "#abc4e2",
+      "thumbhash": "YvcNHwTWZ3ePeYaCd6hnmGh4elEGB2MC",
+      "alt": "AI-generated color portrait with natural light, outdoors"
+    },
+    {
       "id": "bold-05",
       "collection": "bold",
-      "order": 29,
+      "order": 39,
       "tone": "color",
       "light": "hard",
       "setting": "outdoor",
@@ -375,7 +485,7 @@
     {
       "id": "everyday-11",
       "collection": "everyday",
-      "order": 30,
+      "order": 40,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -386,7 +496,7 @@
     {
       "id": "everyday-12",
       "collection": "everyday",
-      "order": 31,
+      "order": 41,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -395,9 +505,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "everyday-60",
+      "collection": "everyday",
+      "order": 42,
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor",
+      "backdrop": "#476525",
+      "thumbhash": "2OgNJwZViIaAiHmMimaId4iJN/omB4YE",
+      "alt": "AI-generated color portrait with natural light, outdoors"
+    },
+    {
       "id": "bold-06",
       "collection": "bold",
-      "order": 32,
+      "order": 43,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -408,7 +529,7 @@
     {
       "id": "cinematic-04",
       "collection": "cinematic",
-      "order": 33,
+      "order": 44,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -419,7 +540,7 @@
     {
       "id": "everyday-13",
       "collection": "everyday",
-      "order": 34,
+      "order": 45,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -428,9 +549,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "cinematic-21",
+      "collection": "cinematic",
+      "order": 46,
+      "tone": "color",
+      "light": "golden-hour",
+      "setting": "indoor",
+      "backdrop": "#30392d",
+      "thumbhash": "EykOJwaWiXdwh4iXeIeHiHeHRwZXQ3AF",
+      "alt": "AI-generated color portrait with golden-hour light, indoors"
+    },
+    {
       "id": "editorial-07",
       "collection": "editorial",
-      "order": 35,
+      "order": 47,
       "tone": "monochrome",
       "light": "soft",
       "setting": "studio",
@@ -441,7 +573,7 @@
     {
       "id": "bold-07",
       "collection": "bold",
-      "order": 36,
+      "order": 48,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -450,9 +582,20 @@
       "alt": "AI-generated color portrait with hard light"
     },
     {
+      "id": "everyday-50",
+      "collection": "everyday",
+      "order": 49,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#d1c6ce",
+      "thumbhash": "pTgKHwb5p2d9eIaIhuVnWGeKiAKYR4AL",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "everyday-14",
       "collection": "everyday",
-      "order": 37,
+      "order": 50,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -463,7 +606,7 @@
     {
       "id": "cinematic-05",
       "collection": "cinematic",
-      "order": 38,
+      "order": 51,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -472,9 +615,20 @@
       "alt": "AI-generated color portrait with low-key light, indoors"
     },
     {
+      "id": "cinematic-26",
+      "collection": "cinematic",
+      "order": 52,
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor",
+      "backdrop": "#8d561a",
+      "thumbhash": "0FkGHwLgu2iOmXmmV3andoeKKd9p0JsG",
+      "alt": "AI-generated color portrait with soft light, indoors"
+    },
+    {
       "id": "professional-07",
       "collection": "professional",
-      "order": 39,
+      "order": 53,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -485,7 +639,7 @@
     {
       "id": "professional-08",
       "collection": "professional",
-      "order": 40,
+      "order": 54,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -496,7 +650,7 @@
     {
       "id": "editorial-08",
       "collection": "editorial",
-      "order": 41,
+      "order": 55,
       "tone": "monochrome",
       "light": "rim",
       "setting": "studio",
@@ -505,9 +659,20 @@
       "alt": "AI-generated black-and-white portrait with rim light"
     },
     {
+      "id": "bold-40",
+      "collection": "bold",
+      "order": 56,
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor",
+      "backdrop": "#2c443a",
+      "thumbhash": "1EkOPwyZhnhwl3h5iXd4h3eIlwKXCIII",
+      "alt": "AI-generated color portrait with hard light, indoors"
+    },
+    {
       "id": "cinematic-06",
       "collection": "cinematic",
-      "order": 42,
+      "order": 57,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -518,7 +683,7 @@
     {
       "id": "everyday-16",
       "collection": "everyday",
-      "order": 43,
+      "order": 58,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -529,7 +694,7 @@
     {
       "id": "everyday-17",
       "collection": "everyday",
-      "order": 44,
+      "order": 59,
       "tone": "color",
       "light": "dappled",
       "setting": "outdoor",
@@ -538,9 +703,20 @@
       "alt": "AI-generated color portrait with dappled light, outdoors"
     },
     {
+      "id": "everyday-55",
+      "collection": "everyday",
+      "order": 60,
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor",
+      "backdrop": "#b99668",
+      "thumbhash": "WzkKFwSynHWee5aQd9eHh2lqafw4dosA",
+      "alt": "AI-generated color portrait with soft light, indoors"
+    },
+    {
       "id": "editorial-09",
       "collection": "editorial",
-      "order": 45,
+      "order": 61,
       "tone": "monochrome",
       "light": "rim",
       "setting": "studio",
@@ -551,7 +727,7 @@
     {
       "id": "everyday-18",
       "collection": "everyday",
-      "order": 46,
+      "order": 62,
       "tone": "color",
       "light": "natural",
       "setting": "studio",
@@ -560,9 +736,20 @@
       "alt": "AI-generated color portrait with natural light"
     },
     {
+      "id": "professional-23",
+      "collection": "professional",
+      "order": 63,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#a9a8a8",
+      "thumbhash": "IRgKFwSqpll/boRxpLmolleIeZA4B4cE",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "everyday-19",
       "collection": "everyday",
-      "order": 47,
+      "order": 64,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -573,7 +760,7 @@
     {
       "id": "bold-08",
       "collection": "bold",
-      "order": 48,
+      "order": 65,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -584,7 +771,7 @@
     {
       "id": "everyday-20",
       "collection": "everyday",
-      "order": 49,
+      "order": 66,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -593,9 +780,20 @@
       "alt": "AI-generated color portrait with golden-hour light, outdoors"
     },
     {
+      "id": "professional-28",
+      "collection": "professional",
+      "order": 67,
+      "tone": "color",
+      "light": "low-key",
+      "setting": "studio",
+      "backdrop": "#0c0d0f",
+      "thumbhash": "BggGDwIFm4V8k2p1iFeoVpiGd9BnBm0G",
+      "alt": "AI-generated color portrait with low-key light"
+    },
+    {
       "id": "bold-09",
       "collection": "bold",
-      "order": 50,
+      "order": 68,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -606,7 +804,7 @@
     {
       "id": "bold-10",
       "collection": "bold",
-      "order": 51,
+      "order": 69,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -615,9 +813,20 @@
       "alt": "AI-generated color portrait with low-key light, outdoors"
     },
     {
+      "id": "bold-44",
+      "collection": "bold",
+      "order": 70,
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor",
+      "backdrop": "#0439ea",
+      "thumbhash": "FeUFbwph23SOm4SAZ4iXuGp4lyCHCYQI",
+      "alt": "AI-generated color portrait with hard light, indoors"
+    },
+    {
       "id": "editorial-10",
       "collection": "editorial",
-      "order": 52,
+      "order": 71,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -628,7 +837,7 @@
     {
       "id": "professional-10",
       "collection": "professional",
-      "order": 53,
+      "order": 72,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -639,7 +848,7 @@
     {
       "id": "cinematic-07",
       "collection": "cinematic",
-      "order": 54,
+      "order": 73,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -648,9 +857,20 @@
       "alt": "AI-generated color portrait with low-key light"
     },
     {
+      "id": "professional-33",
+      "collection": "professional",
+      "order": 74,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#2d2d2e",
+      "thumbhash": "DQgGFwJclxZ2eYaAiNVXeGd4d3A4CIYD",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "bold-12",
       "collection": "bold",
-      "order": 55,
+      "order": 75,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -659,9 +879,20 @@
       "alt": "AI-generated color portrait with hard light"
     },
     {
+      "id": "professional-34",
+      "collection": "professional",
+      "order": 76,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#9f8b96",
+      "thumbhash": "GCgODwLXaXePiHeFdaiIl2d3eIA3Rn4A",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "editorial-11",
       "collection": "editorial",
-      "order": 56,
+      "order": 77,
       "tone": "monochrome",
       "light": "soft",
       "setting": "studio",
@@ -672,7 +903,7 @@
     {
       "id": "bold-13",
       "collection": "bold",
-      "order": 57,
+      "order": 78,
       "tone": "duotone",
       "light": "soft",
       "setting": "studio",
@@ -683,7 +914,7 @@
     {
       "id": "professional-11",
       "collection": "professional",
-      "order": 58,
+      "order": 79,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -692,9 +923,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "everyday-61",
+      "collection": "everyday",
+      "order": 80,
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor",
+      "backdrop": "#95b1d2",
+      "thumbhash": "qfcNHwa5dXmGiHd/h3hodmaYdlA3B3UF",
+      "alt": "AI-generated color portrait with natural light, outdoors"
+    },
+    {
       "id": "editorial-12",
       "collection": "editorial",
-      "order": 59,
+      "order": 81,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -705,7 +947,7 @@
     {
       "id": "everyday-21",
       "collection": "everyday",
-      "order": 60,
+      "order": 82,
       "tone": "color",
       "light": "dappled",
       "setting": "outdoor",
@@ -714,9 +956,20 @@
       "alt": "AI-generated color portrait with dappled light, outdoors"
     },
     {
+      "id": "everyday-62",
+      "collection": "everyday",
+      "order": 83,
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor",
+      "backdrop": "#576b1e",
+      "thumbhash": "VPkFHwYR+3OEfIWUebiHZ3eKWPwnB3cE",
+      "alt": "AI-generated color portrait with natural light, outdoors"
+    },
+    {
       "id": "bold-14",
       "collection": "bold",
-      "order": 61,
+      "order": 84,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -727,7 +980,7 @@
     {
       "id": "editorial-13",
       "collection": "editorial",
-      "order": 62,
+      "order": 85,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -736,9 +989,20 @@
       "alt": "AI-generated black-and-white portrait with low-key light"
     },
     {
+      "id": "cinematic-22",
+      "collection": "cinematic",
+      "order": 86,
+      "tone": "color",
+      "light": "golden-hour",
+      "setting": "indoor",
+      "backdrop": "#19322c",
+      "thumbhash": "1igOJwhniGmAd3iJimeIh3eJdwJmB2AF",
+      "alt": "AI-generated color portrait with golden-hour light, indoors"
+    },
+    {
       "id": "editorial-14",
       "collection": "editorial",
-      "order": 63,
+      "order": 87,
       "tone": "monochrome",
       "light": "soft",
       "setting": "studio",
@@ -749,7 +1013,7 @@
     {
       "id": "bold-15",
       "collection": "bold",
-      "order": 64,
+      "order": 88,
       "tone": "duotone",
       "light": "soft",
       "setting": "studio",
@@ -760,7 +1024,7 @@
     {
       "id": "professional-12",
       "collection": "professional",
-      "order": 65,
+      "order": 89,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -769,9 +1033,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "everyday-51",
+      "collection": "everyday",
+      "order": 90,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#d0c0c7",
+      "thumbhash": "ZygOFwL5dWeGiHh8hZeHmWiIaGBXB4YE",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "everyday-23",
       "collection": "everyday",
-      "order": 66,
+      "order": 91,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -782,7 +1057,7 @@
     {
       "id": "cinematic-08",
       "collection": "cinematic",
-      "order": 67,
+      "order": 92,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -793,7 +1068,7 @@
     {
       "id": "bold-16",
       "collection": "bold",
-      "order": 68,
+      "order": 93,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -802,9 +1077,20 @@
       "alt": "AI-generated color portrait with low-key light, outdoors"
     },
     {
+      "id": "cinematic-27",
+      "collection": "cinematic",
+      "order": 94,
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor",
+      "backdrop": "#875019",
+      "thumbhash": "0VkGHwSNsIh4q0hyd5Wnd4d52M0Jm5sA",
+      "alt": "AI-generated color portrait with soft light, indoors"
+    },
+    {
       "id": "bold-17",
       "collection": "bold",
-      "order": 69,
+      "order": 95,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -815,7 +1101,7 @@
     {
       "id": "professional-13",
       "collection": "professional",
-      "order": 70,
+      "order": 96,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -826,7 +1112,7 @@
     {
       "id": "everyday-24",
       "collection": "everyday",
-      "order": 71,
+      "order": 97,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -835,9 +1121,20 @@
       "alt": "AI-generated color portrait with golden-hour light, outdoors"
     },
     {
+      "id": "bold-41",
+      "collection": "bold",
+      "order": 98,
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor",
+      "backdrop": "#2a4039",
+      "thumbhash": "EDkGNxBzn4ZweIiiS6d4l3d4WEBYBoMH",
+      "alt": "AI-generated color portrait with hard light, indoors"
+    },
+    {
       "id": "everyday-25",
       "collection": "everyday",
-      "order": 72,
+      "order": 99,
       "tone": "color",
       "light": "natural",
       "setting": "studio",
@@ -848,7 +1145,7 @@
     {
       "id": "bold-18",
       "collection": "bold",
-      "order": 73,
+      "order": 100,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -857,9 +1154,20 @@
       "alt": "AI-generated color portrait with hard light"
     },
     {
+      "id": "everyday-56",
+      "collection": "everyday",
+      "order": 101,
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor",
+      "backdrop": "#bb9a73",
+      "thumbhash": "HTkKFwLAmoWcW4eSd7aWeHhpuPo5Sp4A",
+      "alt": "AI-generated color portrait with soft light, indoors"
+    },
+    {
       "id": "everyday-26",
       "collection": "everyday",
-      "order": 74,
+      "order": 102,
       "tone": "color",
       "light": "natural",
       "setting": "studio",
@@ -870,7 +1178,7 @@
     {
       "id": "everyday-27",
       "collection": "everyday",
-      "order": 75,
+      "order": 103,
       "tone": "color",
       "light": "dappled",
       "setting": "outdoor",
@@ -881,7 +1189,7 @@
     {
       "id": "editorial-15",
       "collection": "editorial",
-      "order": 76,
+      "order": 104,
       "tone": "monochrome",
       "light": "rim",
       "setting": "studio",
@@ -890,9 +1198,20 @@
       "alt": "AI-generated black-and-white portrait with rim light"
     },
     {
+      "id": "professional-24",
+      "collection": "professional",
+      "order": 105,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#cdcbce",
+      "thumbhash": "aBgKFwT81EVHq5SddYV4h3eKiEBHB4UE",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "everyday-28",
       "collection": "everyday",
-      "order": 77,
+      "order": 106,
       "tone": "color",
       "light": "dappled",
       "setting": "outdoor",
@@ -903,7 +1222,7 @@
     {
       "id": "editorial-16",
       "collection": "editorial",
-      "order": 78,
+      "order": 107,
       "tone": "monochrome",
       "light": "backlit",
       "setting": "studio",
@@ -914,7 +1233,7 @@
     {
       "id": "everyday-29",
       "collection": "everyday",
-      "order": 79,
+      "order": 108,
       "tone": "color",
       "light": "flash",
       "setting": "indoor",
@@ -923,9 +1242,20 @@
       "alt": "AI-generated color portrait with direct flash, indoors"
     },
     {
+      "id": "professional-29",
+      "collection": "professional",
+      "order": 109,
+      "tone": "color",
+      "light": "low-key",
+      "setting": "studio",
+      "backdrop": "#141211",
+      "thumbhash": "SRgGDwQHmoR4h3iCa2aId4eHiJAXCHkC",
+      "alt": "AI-generated color portrait with low-key light"
+    },
+    {
       "id": "professional-14",
       "collection": "professional",
-      "order": 80,
+      "order": 110,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -936,7 +1266,7 @@
     {
       "id": "cinematic-09",
       "collection": "cinematic",
-      "order": 81,
+      "order": 111,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -947,7 +1277,7 @@
     {
       "id": "professional-15",
       "collection": "professional",
-      "order": 82,
+      "order": 112,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -956,9 +1286,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "bold-45",
+      "collection": "bold",
+      "order": 113,
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor",
+      "backdrop": "#3f64f2",
+      "thumbhash": "2/UFVwjFnGWNfGeAdeh3mIl4eSCYB4QI",
+      "alt": "AI-generated color portrait with hard light, indoors"
+    },
+    {
       "id": "editorial-17",
       "collection": "editorial",
-      "order": 83,
+      "order": 114,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -969,7 +1310,7 @@
     {
       "id": "cinematic-10",
       "collection": "cinematic",
-      "order": 84,
+      "order": 115,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -978,9 +1319,20 @@
       "alt": "AI-generated color portrait with low-key light"
     },
     {
+      "id": "professional-35",
+      "collection": "professional",
+      "order": 116,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#282727",
+      "thumbhash": "TRgGFwQWukSKd4aAaoV3eHeJZ3AXBncB",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "bold-19",
       "collection": "bold",
-      "order": 85,
+      "order": 117,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -991,7 +1343,7 @@
     {
       "id": "bold-20",
       "collection": "bold",
-      "order": 86,
+      "order": 118,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -1000,9 +1352,20 @@
       "alt": "AI-generated color portrait with low-key light, outdoors"
     },
     {
+      "id": "professional-37",
+      "collection": "professional",
+      "order": 119,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#9a858f",
+      "thumbhash": "nzgKHwR4mYZ/eIaCdsmHR4h5dlBYCHcD",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "bold-21",
       "collection": "bold",
-      "order": 87,
+      "order": 120,
       "tone": "color",
       "light": "hard",
       "setting": "outdoor",
@@ -1013,7 +1376,7 @@
     {
       "id": "everyday-31",
       "collection": "everyday",
-      "order": 88,
+      "order": 121,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1024,7 +1387,7 @@
     {
       "id": "everyday-32",
       "collection": "everyday",
-      "order": 89,
+      "order": 122,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -1033,9 +1396,20 @@
       "alt": "AI-generated color portrait with natural light, outdoors"
     },
     {
+      "id": "everyday-63",
+      "collection": "everyday",
+      "order": 123,
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor",
+      "backdrop": "#9ebbde",
+      "thumbhash": "JhgKJwjneHpbeXh/eJdXmFiYZjBYB4QF",
+      "alt": "AI-generated color portrait with natural light, outdoors"
+    },
+    {
       "id": "everyday-33",
       "collection": "everyday",
-      "order": 90,
+      "order": 124,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1046,7 +1420,7 @@
     {
       "id": "bold-22",
       "collection": "bold",
-      "order": 91,
+      "order": 125,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1055,9 +1429,20 @@
       "alt": "AI-generated color portrait with hard light"
     },
     {
+      "id": "everyday-64",
+      "collection": "everyday",
+      "order": 126,
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor",
+      "backdrop": "#496a1d",
+      "thumbhash": "VRkKFwgGx2dleZd5iHeYeYd4RvhGKXAI",
+      "alt": "AI-generated color portrait with natural light, outdoors"
+    },
+    {
       "id": "everyday-34",
       "collection": "everyday",
-      "order": 92,
+      "order": 127,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1068,7 +1453,7 @@
     {
       "id": "editorial-18",
       "collection": "editorial",
-      "order": 93,
+      "order": 128,
       "tone": "monochrome",
       "light": "dappled",
       "setting": "outdoor",
@@ -1079,7 +1464,7 @@
     {
       "id": "bold-23",
       "collection": "bold",
-      "order": 94,
+      "order": 129,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1088,9 +1473,20 @@
       "alt": "AI-generated color portrait with hard light"
     },
     {
+      "id": "cinematic-23",
+      "collection": "cinematic",
+      "order": 130,
+      "tone": "color",
+      "light": "golden-hour",
+      "setting": "indoor",
+      "backdrop": "#3c402d",
+      "thumbhash": "UykKHwgZXHaQfXiaVlaHhnh4dzB4BnYF",
+      "alt": "AI-generated color portrait with golden-hour light, indoors"
+    },
+    {
       "id": "professional-16",
       "collection": "professional",
-      "order": 95,
+      "order": 131,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1101,7 +1497,7 @@
     {
       "id": "everyday-35",
       "collection": "everyday",
-      "order": 96,
+      "order": 132,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -1112,7 +1508,7 @@
     {
       "id": "everyday-36",
       "collection": "everyday",
-      "order": 97,
+      "order": 133,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -1121,9 +1517,20 @@
       "alt": "AI-generated color portrait with golden-hour light, outdoors"
     },
     {
+      "id": "everyday-52",
+      "collection": "everyday",
+      "order": 134,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#ccc1c7",
+      "thumbhash": "IhgOFwL5h3d9eIh1lseHiGiJeHA5F5gA",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "cinematic-11",
       "collection": "cinematic",
-      "order": 98,
+      "order": 135,
       "tone": "color",
       "light": "window",
       "setting": "indoor",
@@ -1134,7 +1541,7 @@
     {
       "id": "editorial-19",
       "collection": "editorial",
-      "order": 99,
+      "order": 136,
       "tone": "monochrome",
       "light": "dappled",
       "setting": "outdoor",
@@ -1145,7 +1552,7 @@
     {
       "id": "cinematic-12",
       "collection": "cinematic",
-      "order": 100,
+      "order": 137,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -1154,9 +1561,20 @@
       "alt": "AI-generated color portrait with low-key light, indoors"
     },
     {
+      "id": "cinematic-28",
+      "collection": "cinematic",
+      "order": 138,
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor",
+      "backdrop": "#87551c",
+      "thumbhash": "0FkGFwLaoGirWoZVdoeleXdqqb9bv6UG",
+      "alt": "AI-generated color portrait with soft light, indoors"
+    },
+    {
       "id": "editorial-20",
       "collection": "editorial",
-      "order": 101,
+      "order": 139,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -1167,7 +1585,7 @@
     {
       "id": "professional-17",
       "collection": "professional",
-      "order": 102,
+      "order": 140,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1176,9 +1594,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "bold-42",
+      "collection": "bold",
+      "order": 141,
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor",
+      "backdrop": "#31463b",
+      "thumbhash": "0WkGLwwn3HKAWKmJaUSXeId4hRBnCmAI",
+      "alt": "AI-generated color portrait with hard light, indoors"
+    },
+    {
       "id": "cinematic-13",
       "collection": "cinematic",
-      "order": 103,
+      "order": 142,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1189,7 +1618,7 @@
     {
       "id": "bold-25",
       "collection": "bold",
-      "order": 104,
+      "order": 143,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -1198,9 +1627,20 @@
       "alt": "AI-generated color portrait with low-key light, outdoors"
     },
     {
+      "id": "everyday-57",
+      "collection": "everyday",
+      "order": 144,
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor",
+      "backdrop": "#c5a37e",
+      "thumbhash": "GjkOFwLHimd/iYeFd5eIl3h4ePpHZn8A",
+      "alt": "AI-generated color portrait with soft light, indoors"
+    },
+    {
       "id": "everyday-37",
       "collection": "everyday",
-      "order": 105,
+      "order": 145,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
@@ -1211,7 +1651,7 @@
     {
       "id": "bold-26",
       "collection": "bold",
-      "order": 106,
+      "order": 146,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -1222,7 +1662,7 @@
     {
       "id": "bold-27",
       "collection": "bold",
-      "order": 107,
+      "order": 147,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1231,9 +1671,20 @@
       "alt": "AI-generated color portrait with hard light"
     },
     {
+      "id": "professional-26",
+      "collection": "professional",
+      "order": 148,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#aeafaf",
+      "thumbhash": "IAgOFwTHeYaPaJZ2hal4h3eHePAoCIsE",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "everyday-38",
       "collection": "everyday",
-      "order": 108,
+      "order": 149,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -1244,7 +1695,7 @@
     {
       "id": "cinematic-14",
       "collection": "cinematic",
-      "order": 109,
+      "order": 150,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -1255,7 +1706,7 @@
     {
       "id": "bold-28",
       "collection": "bold",
-      "order": 110,
+      "order": 151,
       "tone": "color",
       "light": "hard",
       "setting": "outdoor",
@@ -1264,9 +1715,20 @@
       "alt": "AI-generated color portrait with hard light, outdoors"
     },
     {
+      "id": "professional-30",
+      "collection": "professional",
+      "order": 152,
+      "tone": "color",
+      "light": "low-key",
+      "setting": "studio",
+      "backdrop": "#1f1d1d",
+      "thumbhash": "ChgGDwIWmYmJZYmAfXaGemh4eKAoB4kB",
+      "alt": "AI-generated color portrait with low-key light"
+    },
+    {
       "id": "editorial-21",
       "collection": "editorial",
-      "order": 111,
+      "order": 153,
       "tone": "monochrome",
       "light": "dappled",
       "setting": "outdoor",
@@ -1277,7 +1739,7 @@
     {
       "id": "everyday-39",
       "collection": "everyday",
-      "order": 112,
+      "order": 154,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1286,9 +1748,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "bold-46",
+      "collection": "bold",
+      "order": 155,
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor",
+      "backdrop": "#0e3afa",
+      "thumbhash": "V/UFXwgt0KeMXadRqORXOahcZxB3B3IG",
+      "alt": "AI-generated color portrait with hard light, indoors"
+    },
+    {
       "id": "bold-29",
       "collection": "bold",
-      "order": 113,
+      "order": 156,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1299,7 +1772,7 @@
     {
       "id": "editorial-22",
       "collection": "editorial",
-      "order": 114,
+      "order": 157,
       "tone": "monochrome",
       "light": "dappled",
       "setting": "outdoor",
@@ -1310,7 +1783,7 @@
     {
       "id": "professional-18",
       "collection": "professional",
-      "order": 115,
+      "order": 158,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1319,9 +1792,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "professional-36",
+      "collection": "professional",
+      "order": 159,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#151514",
+      "thumbhash": "CggGDwIGq3OHh4eAW4eHaHh4eIAYB4cC",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "everyday-40",
       "collection": "everyday",
-      "order": 116,
+      "order": 160,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -1332,7 +1816,7 @@
     {
       "id": "cinematic-15",
       "collection": "cinematic",
-      "order": 117,
+      "order": 161,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -1343,7 +1827,7 @@
     {
       "id": "bold-30",
       "collection": "bold",
-      "order": 118,
+      "order": 162,
       "tone": "duotone",
       "light": "soft",
       "setting": "studio",
@@ -1352,9 +1836,20 @@
       "alt": "AI-generated blue duotone portrait with soft light"
     },
     {
+      "id": "professional-38",
+      "collection": "professional",
+      "order": 163,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#99848e",
+      "thumbhash": "WSgKFwK4yVaPaJV1h6Z3eXh6aHA4BpoA",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "editorial-23",
       "collection": "editorial",
-      "order": 119,
+      "order": 164,
       "tone": "monochrome",
       "light": "backlit",
       "setting": "studio",
@@ -1365,7 +1860,7 @@
     {
       "id": "everyday-41",
       "collection": "everyday",
-      "order": 120,
+      "order": 165,
       "tone": "color",
       "light": "natural",
       "setting": "studio",
@@ -1376,7 +1871,7 @@
     {
       "id": "bold-31",
       "collection": "bold",
-      "order": 121,
+      "order": 166,
       "tone": "illustrated",
       "light": "flat",
       "setting": "studio",
@@ -1385,9 +1880,20 @@
       "alt": "AI-generated illustrated portrait with flat color"
     },
     {
+      "id": "everyday-65",
+      "collection": "everyday",
+      "order": 167,
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor",
+      "backdrop": "#bdd9f3",
+      "thumbhash": "6AcKJwj7iFeNeneMhqZXd3iIyDCHCnMI",
+      "alt": "AI-generated color portrait with natural light, outdoors"
+    },
+    {
       "id": "everyday-42",
       "collection": "everyday",
-      "order": 122,
+      "order": 168,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1398,7 +1904,7 @@
     {
       "id": "professional-19",
       "collection": "professional",
-      "order": 123,
+      "order": 169,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1407,9 +1913,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "everyday-66",
+      "collection": "everyday",
+      "order": 170,
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor",
+      "backdrop": "#6e8e2f",
+      "thumbhash": "mPkJHwifyjd0mWateUeId2Z6dvlHCXIF",
+      "alt": "AI-generated color portrait with natural light, outdoors"
+    },
+    {
       "id": "professional-20",
       "collection": "professional",
-      "order": 124,
+      "order": 171,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1420,7 +1937,7 @@
     {
       "id": "bold-32",
       "collection": "bold",
-      "order": 125,
+      "order": 172,
       "tone": "color",
       "light": "low-key",
       "setting": "outdoor",
@@ -1431,7 +1948,7 @@
     {
       "id": "cinematic-16",
       "collection": "cinematic",
-      "order": 126,
+      "order": 173,
       "tone": "color",
       "light": "low-key",
       "setting": "studio",
@@ -1440,9 +1957,20 @@
       "alt": "AI-generated color portrait with low-key light"
     },
     {
+      "id": "cinematic-24",
+      "collection": "cinematic",
+      "order": 174,
+      "tone": "color",
+      "light": "golden-hour",
+      "setting": "indoor",
+      "backdrop": "#2e3329",
+      "thumbhash": "jRgGJwgLtol3h4d0moiHmFaJeIBnB2gH",
+      "alt": "AI-generated color portrait with golden-hour light, indoors"
+    },
+    {
       "id": "editorial-24",
       "collection": "editorial",
-      "order": 127,
+      "order": 175,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -1453,7 +1981,7 @@
     {
       "id": "bold-34",
       "collection": "bold",
-      "order": 128,
+      "order": 176,
       "tone": "illustrated",
       "light": "flat",
       "setting": "studio",
@@ -1462,9 +1990,20 @@
       "alt": "AI-generated illustrated portrait with flat color"
     },
     {
+      "id": "everyday-53",
+      "collection": "everyday",
+      "order": 177,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#c6bbc2",
+      "thumbhash": "YigSHwT5h2Z6h4aId5dnmGeIiAZXN3AD",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "cinematic-17",
       "collection": "cinematic",
-      "order": 129,
+      "order": 178,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1475,7 +2014,7 @@
     {
       "id": "editorial-25",
       "collection": "editorial",
-      "order": 130,
+      "order": 179,
       "tone": "monochrome",
       "light": "low-key",
       "setting": "studio",
@@ -1484,9 +2023,20 @@
       "alt": "AI-generated black-and-white portrait with low-key light"
     },
     {
+      "id": "everyday-58",
+      "collection": "everyday",
+      "order": 180,
+      "tone": "color",
+      "light": "soft",
+      "setting": "indoor",
+      "backdrop": "#ab947b",
+      "thumbhash": "3SgKFwK7u1V/aoaTiKaIaIeJKPkFQ14A",
+      "alt": "AI-generated color portrait with soft light, indoors"
+    },
+    {
       "id": "editorial-26",
       "collection": "editorial",
-      "order": 131,
+      "order": 181,
       "tone": "monochrome",
       "light": "dappled",
       "setting": "outdoor",
@@ -1497,7 +2047,7 @@
     {
       "id": "cinematic-18",
       "collection": "cinematic",
-      "order": 132,
+      "order": 182,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1508,7 +2058,7 @@
     {
       "id": "editorial-27",
       "collection": "editorial",
-      "order": 133,
+      "order": 183,
       "tone": "monochrome",
       "light": "backlit",
       "setting": "studio",
@@ -1517,9 +2067,20 @@
       "alt": "AI-generated black-and-white portrait with backlight"
     },
     {
+      "id": "professional-27",
+      "collection": "professional",
+      "order": 184,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#b1b0af",
+      "thumbhash": "YxgKHwbknGSfa4RwhdqIhlh4apBoB4kG",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "bold-35",
       "collection": "bold",
-      "order": 134,
+      "order": 185,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1530,7 +2091,7 @@
     {
       "id": "bold-36",
       "collection": "bold",
-      "order": 135,
+      "order": 186,
       "tone": "duotone",
       "light": "soft",
       "setting": "studio",
@@ -1541,7 +2102,7 @@
     {
       "id": "everyday-43",
       "collection": "everyday",
-      "order": 136,
+      "order": 187,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1550,9 +2111,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "bold-47",
+      "collection": "bold",
+      "order": 188,
+      "tone": "color",
+      "light": "hard",
+      "setting": "indoor",
+      "backdrop": "#003efa",
+      "thumbhash": "1tQFZwqC+kWtmYNySZdnmYh3iRCYCIIJ",
+      "alt": "AI-generated color portrait with hard light, indoors"
+    },
+    {
       "id": "everyday-44",
       "collection": "everyday",
-      "order": 137,
+      "order": 189,
       "tone": "color",
       "light": "golden-hour",
       "setting": "outdoor",
@@ -1563,7 +2135,7 @@
     {
       "id": "everyday-45",
       "collection": "everyday",
-      "order": 138,
+      "order": 190,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1574,7 +2146,7 @@
     {
       "id": "everyday-46",
       "collection": "everyday",
-      "order": 139,
+      "order": 191,
       "tone": "color",
       "light": "flash",
       "setting": "indoor",
@@ -1583,9 +2155,20 @@
       "alt": "AI-generated color portrait with direct flash, indoors"
     },
     {
+      "id": "professional-39",
+      "collection": "professional",
+      "order": 192,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#8e7a81",
+      "thumbhash": "mjgKHwSmmnV/eIWCd7h3aHeIWYAnFnoA",
+      "alt": "AI-generated color portrait with soft light"
+    },
+    {
       "id": "bold-37",
       "collection": "bold",
-      "order": 140,
+      "order": 193,
       "tone": "color",
       "light": "hard",
       "setting": "outdoor",
@@ -1596,7 +2179,7 @@
     {
       "id": "everyday-47",
       "collection": "everyday",
-      "order": 141,
+      "order": 194,
       "tone": "color",
       "light": "soft",
       "setting": "studio",
@@ -1605,9 +2188,20 @@
       "alt": "AI-generated color portrait with soft light"
     },
     {
+      "id": "everyday-67",
+      "collection": "everyday",
+      "order": 195,
+      "tone": "color",
+      "light": "natural",
+      "setting": "outdoor",
+      "backdrop": "#adbfdc",
+      "thumbhash": "ovcRFwTKiIh/d4Z1iJhnh2iHiRBKCIUF",
+      "alt": "AI-generated color portrait with natural light, outdoors"
+    },
+    {
       "id": "cinematic-19",
       "collection": "cinematic",
-      "order": 142,
+      "order": 196,
       "tone": "color",
       "light": "low-key",
       "setting": "indoor",
@@ -1618,7 +2212,7 @@
     {
       "id": "everyday-48",
       "collection": "everyday",
-      "order": 143,
+      "order": 197,
       "tone": "color",
       "light": "soft",
       "setting": "indoor",
@@ -1629,7 +2223,7 @@
     {
       "id": "bold-38",
       "collection": "bold",
-      "order": 144,
+      "order": 198,
       "tone": "color",
       "light": "hard",
       "setting": "studio",
@@ -1638,620 +2232,26 @@
       "alt": "AI-generated color portrait with hard light"
     },
     {
-      "id": "professional-21",
-      "collection": "professional",
-      "order": 145,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#cbcacb",
-      "thumbhash": "IggSDwLIpYiPeHV1dqhnmHd3Z5AnBnkC",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "cinematic-21",
-      "collection": "cinematic",
-      "order": 146,
-      "tone": "color",
-      "light": "golden-hour",
-      "setting": "indoor",
-      "backdrop": "#30392d",
-      "thumbhash": "EykOJwaWiXdwh4iXeIeHiHeHRwZXQ3AF",
-      "alt": "AI-generated color portrait with golden-hour light, indoors"
-    },
-    {
-      "id": "cinematic-22",
-      "collection": "cinematic",
-      "order": 147,
-      "tone": "color",
-      "light": "golden-hour",
-      "setting": "indoor",
-      "backdrop": "#19322c",
-      "thumbhash": "1igOJwhniGmAd3iJimeIh3eJdwJmB2AF",
-      "alt": "AI-generated color portrait with golden-hour light, indoors"
-    },
-    {
-      "id": "cinematic-23",
-      "collection": "cinematic",
-      "order": 148,
-      "tone": "color",
-      "light": "golden-hour",
-      "setting": "indoor",
-      "backdrop": "#3c402d",
-      "thumbhash": "UykKHwgZXHaQfXiaVlaHhnh4dzB4BnYF",
-      "alt": "AI-generated color portrait with golden-hour light, indoors"
-    },
-    {
-      "id": "cinematic-24",
-      "collection": "cinematic",
-      "order": 149,
-      "tone": "color",
-      "light": "golden-hour",
-      "setting": "indoor",
-      "backdrop": "#2e3329",
-      "thumbhash": "jRgGJwgLtol3h4d0moiHmFaJeIBnB2gH",
-      "alt": "AI-generated color portrait with golden-hour light, indoors"
-    },
-    {
-      "id": "everyday-49",
-      "collection": "everyday",
-      "order": 150,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#c8bbc1",
-      "thumbhash": "ZygOFwL3eHaFeHmNdIeIp2d5eIA3BncA",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "everyday-50",
-      "collection": "everyday",
-      "order": 151,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#d1c6ce",
-      "thumbhash": "pTgKHwb5p2d9eIaIhuVnWGeKiAKYR4AL",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "everyday-51",
-      "collection": "everyday",
-      "order": 152,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#d0c0c7",
-      "thumbhash": "ZygOFwL5dWeGiHh8hZeHmWiIaGBXB4YE",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "everyday-52",
-      "collection": "everyday",
-      "order": 153,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#ccc1c7",
-      "thumbhash": "IhgOFwL5h3d9eIh1lseHiGiJeHA5F5gA",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "everyday-53",
-      "collection": "everyday",
-      "order": 154,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#c6bbc2",
-      "thumbhash": "YigSHwT5h2Z6h4aId5dnmGeIiAZXN3AD",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "cinematic-25",
-      "collection": "cinematic",
-      "order": 155,
-      "tone": "color",
-      "light": "soft",
-      "setting": "indoor",
-      "backdrop": "#885b2d",
-      "thumbhash": "UTkGDwKM52iYj3VWhXWnp2h2yv86uq8A",
-      "alt": "AI-generated color portrait with soft light, indoors"
-    },
-    {
-      "id": "cinematic-26",
-      "collection": "cinematic",
-      "order": 156,
-      "tone": "color",
-      "light": "soft",
-      "setting": "indoor",
-      "backdrop": "#8d561a",
-      "thumbhash": "0FkGHwLgu2iOmXmmV3andoeKKd9p0JsG",
-      "alt": "AI-generated color portrait with soft light, indoors"
-    },
-    {
-      "id": "cinematic-27",
-      "collection": "cinematic",
-      "order": 157,
-      "tone": "color",
-      "light": "soft",
-      "setting": "indoor",
-      "backdrop": "#875019",
-      "thumbhash": "0VkGHwSNsIh4q0hyd5Wnd4d52M0Jm5sA",
-      "alt": "AI-generated color portrait with soft light, indoors"
-    },
-    {
-      "id": "cinematic-28",
-      "collection": "cinematic",
-      "order": 158,
-      "tone": "color",
-      "light": "soft",
-      "setting": "indoor",
-      "backdrop": "#87551c",
-      "thumbhash": "0FkGFwLaoGirWoZVdoeleXdqqb9bv6UG",
-      "alt": "AI-generated color portrait with soft light, indoors"
-    },
-    {
-      "id": "bold-39",
-      "collection": "bold",
-      "order": 159,
-      "tone": "color",
-      "light": "hard",
-      "setting": "indoor",
-      "backdrop": "#2a443a",
-      "thumbhash": "UDkGNwxLkYqAaoh2loiWSaeKhyCXCIEK",
-      "alt": "AI-generated color portrait with hard light, indoors"
-    },
-    {
-      "id": "bold-40",
-      "collection": "bold",
-      "order": 160,
-      "tone": "color",
-      "light": "hard",
-      "setting": "indoor",
-      "backdrop": "#2c443a",
-      "thumbhash": "1EkOPwyZhnhwl3h5iXd4h3eIlwKXCIII",
-      "alt": "AI-generated color portrait with hard light, indoors"
-    },
-    {
-      "id": "bold-41",
-      "collection": "bold",
-      "order": 161,
-      "tone": "color",
-      "light": "hard",
-      "setting": "indoor",
-      "backdrop": "#2a4039",
-      "thumbhash": "EDkGNxBzn4ZweIiiS6d4l3d4WEBYBoMH",
-      "alt": "AI-generated color portrait with hard light, indoors"
-    },
-    {
-      "id": "bold-42",
-      "collection": "bold",
-      "order": 162,
-      "tone": "color",
-      "light": "hard",
-      "setting": "indoor",
-      "backdrop": "#31463b",
-      "thumbhash": "0WkGLwwn3HKAWKmJaUSXeId4hRBnCmAI",
-      "alt": "AI-generated color portrait with hard light, indoors"
-    },
-    {
-      "id": "everyday-54",
-      "collection": "everyday",
-      "order": 163,
-      "tone": "color",
-      "light": "soft",
-      "setting": "indoor",
-      "backdrop": "#ba9970",
-      "thumbhash": "HDkKFwLNdXiNi3Zwh9iHd3eJSPs3Um8B",
-      "alt": "AI-generated color portrait with soft light, indoors"
-    },
-    {
-      "id": "everyday-55",
-      "collection": "everyday",
-      "order": 164,
-      "tone": "color",
-      "light": "soft",
-      "setting": "indoor",
-      "backdrop": "#b99668",
-      "thumbhash": "WzkKFwSynHWee5aQd9eHh2lqafw4dosA",
-      "alt": "AI-generated color portrait with soft light, indoors"
-    },
-    {
-      "id": "everyday-56",
-      "collection": "everyday",
-      "order": 165,
-      "tone": "color",
-      "light": "soft",
-      "setting": "indoor",
-      "backdrop": "#bb9a73",
-      "thumbhash": "HTkKFwLAmoWcW4eSd7aWeHhpuPo5Sp4A",
-      "alt": "AI-generated color portrait with soft light, indoors"
-    },
-    {
-      "id": "everyday-57",
-      "collection": "everyday",
-      "order": 166,
-      "tone": "color",
-      "light": "soft",
-      "setting": "indoor",
-      "backdrop": "#c5a37e",
-      "thumbhash": "GjkOFwLHimd/iYeFd5eIl3h4ePpHZn8A",
-      "alt": "AI-generated color portrait with soft light, indoors"
-    },
-    {
-      "id": "everyday-58",
-      "collection": "everyday",
-      "order": 167,
-      "tone": "color",
-      "light": "soft",
-      "setting": "indoor",
-      "backdrop": "#ab947b",
-      "thumbhash": "3SgKFwK7u1V/aoaTiKaIaIeJKPkFQ14A",
-      "alt": "AI-generated color portrait with soft light, indoors"
-    },
-    {
-      "id": "professional-22",
-      "collection": "professional",
-      "order": 168,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#a6a5a6",
-      "thumbhash": "HwgODwKniHd/iXWEdZmYiHeHmfIGB3oD",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-23",
-      "collection": "professional",
-      "order": 169,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#a9a8a8",
-      "thumbhash": "IRgKFwSqpll/boRxpLmolleIeZA4B4cE",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-24",
-      "collection": "professional",
-      "order": 170,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#cdcbce",
-      "thumbhash": "aBgKFwT81EVHq5SddYV4h3eKiEBHB4UE",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-25",
-      "collection": "professional",
-      "order": 171,
-      "tone": "color",
-      "light": "low-key",
-      "setting": "studio",
-      "backdrop": "#1c1b1b",
-      "thumbhash": "CQgGDwIPdaadlpqRjVe5ZnZ5eaAnCIoB",
-      "alt": "AI-generated color portrait with low-key light"
-    },
-    {
-      "id": "professional-26",
-      "collection": "professional",
-      "order": 172,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#aeafaf",
-      "thumbhash": "IAgOFwTHeYaPaJZ2hal4h3eHePAoCIsE",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-27",
-      "collection": "professional",
-      "order": 173,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#b1b0af",
-      "thumbhash": "YxgKHwbknGSfa4RwhdqIhlh4apBoB4kG",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-28",
-      "collection": "professional",
-      "order": 174,
-      "tone": "color",
-      "light": "low-key",
-      "setting": "studio",
-      "backdrop": "#0c0d0f",
-      "thumbhash": "BggGDwIFm4V8k2p1iFeoVpiGd9BnBm0G",
-      "alt": "AI-generated color portrait with low-key light"
-    },
-    {
-      "id": "professional-29",
-      "collection": "professional",
-      "order": 175,
-      "tone": "color",
-      "light": "low-key",
-      "setting": "studio",
-      "backdrop": "#141211",
-      "thumbhash": "SRgGDwQHmoR4h3iCa2aId4eHiJAXCHkC",
-      "alt": "AI-generated color portrait with low-key light"
-    },
-    {
-      "id": "bold-43",
-      "collection": "bold",
-      "order": 176,
-      "tone": "color",
-      "light": "hard",
-      "setting": "indoor",
-      "backdrop": "#0d4ad9",
-      "thumbhash": "ldUFTwi6ZHl/ZZl0mXaIp4aGiBCHCHIH",
-      "alt": "AI-generated color portrait with hard light, indoors"
-    },
-    {
-      "id": "professional-30",
-      "collection": "professional",
-      "order": 177,
-      "tone": "color",
-      "light": "low-key",
-      "setting": "studio",
-      "backdrop": "#1f1d1d",
-      "thumbhash": "ChgGDwIWmYmJZYmAfXaGemh4eKAoB4kB",
-      "alt": "AI-generated color portrait with low-key light"
-    },
-    {
-      "id": "bold-44",
-      "collection": "bold",
-      "order": 178,
-      "tone": "color",
-      "light": "hard",
-      "setting": "indoor",
-      "backdrop": "#0439ea",
-      "thumbhash": "FeUFbwph23SOm4SAZ4iXuGp4lyCHCYQI",
-      "alt": "AI-generated color portrait with hard light, indoors"
-    },
-    {
-      "id": "bold-45",
-      "collection": "bold",
-      "order": 179,
-      "tone": "color",
-      "light": "hard",
-      "setting": "indoor",
-      "backdrop": "#3f64f2",
-      "thumbhash": "2/UFVwjFnGWNfGeAdeh3mIl4eSCYB4QI",
-      "alt": "AI-generated color portrait with hard light, indoors"
-    },
-    {
-      "id": "bold-46",
-      "collection": "bold",
-      "order": 180,
-      "tone": "color",
-      "light": "hard",
-      "setting": "indoor",
-      "backdrop": "#0e3afa",
-      "thumbhash": "V/UFXwgt0KeMXadRqORXOahcZxB3B3IG",
-      "alt": "AI-generated color portrait with hard light, indoors"
-    },
-    {
-      "id": "bold-47",
-      "collection": "bold",
-      "order": 181,
-      "tone": "color",
-      "light": "hard",
-      "setting": "indoor",
-      "backdrop": "#003efa",
-      "thumbhash": "1tQFZwqC+kWtmYNySZdnmYh3iRCYCIIJ",
-      "alt": "AI-generated color portrait with hard light, indoors"
-    },
-    {
-      "id": "professional-31",
-      "collection": "professional",
-      "order": 182,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#2f2f2f",
-      "thumbhash": "DwgGDwIod0h7h4dwiYh3eIiIeKA4B4gE",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-32",
-      "collection": "professional",
-      "order": 183,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#a38e94",
-      "thumbhash": "WygOFwK3eIePeHaDd6iHiHh4WZAnJn0A",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-33",
-      "collection": "professional",
-      "order": 184,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#2d2d2e",
-      "thumbhash": "DQgGFwJclxZ2eYaAiNVXeGd4d3A4CIYD",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-34",
-      "collection": "professional",
-      "order": 185,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#9f8b96",
-      "thumbhash": "GCgODwLXaXePiHeFdaiIl2d3eIA3Rn4A",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-35",
-      "collection": "professional",
-      "order": 186,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#282727",
-      "thumbhash": "TRgGFwQWukSKd4aAaoV3eHeJZ3AXBncB",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-36",
-      "collection": "professional",
-      "order": 187,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#151514",
-      "thumbhash": "CggGDwIGq3OHh4eAW4eHaHh4eIAYB4cC",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-37",
-      "collection": "professional",
-      "order": 188,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#9a858f",
-      "thumbhash": "nzgKHwR4mYZ/eIaCdsmHR4h5dlBYCHcD",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "professional-38",
-      "collection": "professional",
-      "order": 189,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#99848e",
-      "thumbhash": "WSgKFwK4yVaPaJV1h6Z3eXh6aHA4BpoA",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "everyday-59",
-      "collection": "everyday",
-      "order": 190,
-      "tone": "color",
-      "light": "natural",
-      "setting": "outdoor",
-      "backdrop": "#abc4e2",
-      "thumbhash": "YvcNHwTWZ3ePeYaCd6hnmGh4elEGB2MC",
-      "alt": "AI-generated color portrait with natural light, outdoors"
-    },
-    {
-      "id": "everyday-60",
-      "collection": "everyday",
-      "order": 191,
-      "tone": "color",
-      "light": "natural",
-      "setting": "outdoor",
-      "backdrop": "#476525",
-      "thumbhash": "2OgNJwZViIaAiHmMimaId4iJN/omB4YE",
-      "alt": "AI-generated color portrait with natural light, outdoors"
-    },
-    {
-      "id": "everyday-61",
-      "collection": "everyday",
-      "order": 192,
-      "tone": "color",
-      "light": "natural",
-      "setting": "outdoor",
-      "backdrop": "#95b1d2",
-      "thumbhash": "qfcNHwa5dXmGiHd/h3hodmaYdlA3B3UF",
-      "alt": "AI-generated color portrait with natural light, outdoors"
-    },
-    {
-      "id": "everyday-62",
-      "collection": "everyday",
-      "order": 193,
-      "tone": "color",
-      "light": "natural",
-      "setting": "outdoor",
-      "backdrop": "#576b1e",
-      "thumbhash": "VPkFHwYR+3OEfIWUebiHZ3eKWPwnB3cE",
-      "alt": "AI-generated color portrait with natural light, outdoors"
-    },
-    {
-      "id": "everyday-63",
-      "collection": "everyday",
-      "order": 194,
-      "tone": "color",
-      "light": "natural",
-      "setting": "outdoor",
-      "backdrop": "#9ebbde",
-      "thumbhash": "JhgKJwjneHpbeXh/eJdXmFiYZjBYB4QF",
-      "alt": "AI-generated color portrait with natural light, outdoors"
-    },
-    {
-      "id": "everyday-64",
-      "collection": "everyday",
-      "order": 195,
-      "tone": "color",
-      "light": "natural",
-      "setting": "outdoor",
-      "backdrop": "#496a1d",
-      "thumbhash": "VRkKFwgGx2dleZd5iHeYeYd4RvhGKXAI",
-      "alt": "AI-generated color portrait with natural light, outdoors"
-    },
-    {
-      "id": "everyday-65",
-      "collection": "everyday",
-      "order": 196,
-      "tone": "color",
-      "light": "natural",
-      "setting": "outdoor",
-      "backdrop": "#bdd9f3",
-      "thumbhash": "6AcKJwj7iFeNeneMhqZXd3iIyDCHCnMI",
-      "alt": "AI-generated color portrait with natural light, outdoors"
-    },
-    {
-      "id": "everyday-66",
-      "collection": "everyday",
-      "order": 197,
-      "tone": "color",
-      "light": "natural",
-      "setting": "outdoor",
-      "backdrop": "#6e8e2f",
-      "thumbhash": "mPkJHwifyjd0mWateUeId2Z6dvlHCXIF",
-      "alt": "AI-generated color portrait with natural light, outdoors"
-    },
-    {
-      "id": "professional-39",
-      "collection": "professional",
-      "order": 198,
-      "tone": "color",
-      "light": "soft",
-      "setting": "studio",
-      "backdrop": "#8e7a81",
-      "thumbhash": "mjgKHwSmmnV/eIWCd7h3aHeIWYAnFnoA",
-      "alt": "AI-generated color portrait with soft light"
-    },
-    {
-      "id": "everyday-67",
-      "collection": "everyday",
-      "order": 199,
-      "tone": "color",
-      "light": "natural",
-      "setting": "outdoor",
-      "backdrop": "#adbfdc",
-      "thumbhash": "ovcRFwTKiIh/d4Z1iJhnh2iHiRBKCIUF",
-      "alt": "AI-generated color portrait with natural light, outdoors"
-    },
-    {
       "id": "everyday-68",
       "collection": "everyday",
-      "order": 200,
+      "order": 199,
       "tone": "color",
       "light": "natural",
       "setting": "outdoor",
       "backdrop": "#4b6a23",
       "thumbhash": "0ugJJwZPlpiImnhmepeId3eLp/kqCIUD",
       "alt": "AI-generated color portrait with natural light, outdoors"
+    },
+    {
+      "id": "professional-21",
+      "collection": "professional",
+      "order": 200,
+      "tone": "color",
+      "light": "soft",
+      "setting": "studio",
+      "backdrop": "#cbcacb",
+      "thumbhash": "IggSDwLIpYiPeHV1dqhnmHd3Z5AnBnkC",
+      "alt": "AI-generated color portrait with soft light"
     }
   ]
 }
