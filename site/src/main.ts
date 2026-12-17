@@ -1,5 +1,7 @@
 import { thumbHashToDataURL } from 'thumbhash';
 import { avatars, collections, getAvatar, pickAvatar, avatarUrl, type Avatar } from 'human-avatar';
+import Lenis from 'lenis';
+import 'lenis/dist/lenis.css';
 import { track } from './analytics';
 
 const $ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector(sel) as T;
@@ -25,6 +27,17 @@ const withTransition = (update: () => void): Promise<void> => {
   transitioning++;
   return vt.finished.catch(() => {}).finally(() => transitioning--);
 };
+
+/* ── smooth scroll ────────────────────────── */
+// Lenis smooths wheel/trackpad input only; touch keeps native momentum.
+const lenis = reduceMotion.matches ? null : new Lenis({ autoRaf: true, lerp: 0.1, anchors: true });
+const scrollInstant = (top: number) => (lenis ? lenis.scrollTo(top, { immediate: true, force: true }) : scrollTo({ top, behavior: 'instant' }));
+
+// the progressive blur sits outside the header; keep its height in step with it
+const chrome = $('.chrome');
+new ResizeObserver(([entry]) => {
+  document.documentElement.style.setProperty('--chrome-h', `${Math.round(entry!.borderBoxSize[0]!.blockSize)}px`);
+}).observe(chrome);
 
 /* ── toast + copy ─────────────────────────── */
 const toast = $('.toast');
@@ -90,66 +103,117 @@ function intro() {
   });
 }
 
-/* ── lens: magnetic magnification + spotlight ── */
-let pointer: { x: number; y: number } | null = null;
-let raf = 0;
-let lensOn = false;
-const touched = new Set<number>();
+/* ── lens: spring-driven magnetic magnification + spotlight ── */
+// Exact critically damped spring (Holden, "Spring-It-On"). Frame-rate independent:
+// the same half-life feels identical at 60, 120 or 144 Hz.
+function spring(x: number, v: number, goal: number, halflife: number, dt: number): [number, number] {
+  const y = (2 * Math.LN2) / (halflife + 1e-5);
+  const j0 = x - goal;
+  const j1 = v + j0 * y;
+  const e = Math.exp(-y * dt);
+  return [e * (j0 + j1 * dt) + goal, e * (v - j1 * y * dt)];
+}
+const HALF_LIFE = { pointer: 0.05, tile: 0.09, lens: 0.16 };
 
-function frame() {
-  raf = 0;
-  if (!pointer || transitioning) return;
+type Body = { x: number; y: number; s: number; vx: number; vy: number; vs: number };
+const bodies: Body[] = tiles.map(() => ({ x: 0, y: 0, s: 1, vx: 0, vy: 0, vs: 0 }));
+const aim = { x: 0, y: 0, vx: 0, vy: 0 }; // smoothed pointer, stage coordinates
+const strength = { k: 0, v: 0, goal: 0 };
+let client: { x: number; y: number } | null = null;
+let loop = 0;
+let last = 0;
+let readoutId = '';
+let lensOn = false;
+
+const rest = (b: Body) => b.x === 0 && b.y === 0 && b.s === 1 && b.vx === 0 && b.vy === 0 && b.vs === 0;
+function settle(i: number) {
+  Object.assign(bodies[i]!, { x: 0, y: 0, s: 1, vx: 0, vy: 0, vs: 0 });
+  faces[i]!.style.transform = '';
+  faces[i]!.style.zIndex = '';
+}
+
+function tick(now: number) {
+  const dt = last ? Math.min(0.05, (now - last) / 1000) : 1 / 60;
+  last = now;
+  loop = 0;
+  if (transitioning) return;
+  const origin = stage.getBoundingClientRect();
+  if (client) {
+    [aim.x, aim.vx] = spring(aim.x, aim.vx, client.x - origin.left, HALF_LIFE.pointer, dt);
+    [aim.y, aim.vy] = spring(aim.y, aim.vy, client.y - origin.top, HALF_LIFE.pointer, dt);
+  }
+  [strength.k, strength.v] = spring(strength.k, strength.v, strength.goal, HALF_LIFE.lens, dt);
+  // a critically damped spring only approaches its goal; land it so the loop can stop
+  if (Math.abs(strength.k - strength.goal) < 1e-3 && Math.abs(strength.v) < 1e-2) Object.assign(strength, { k: strength.goal, v: 0 });
+  const k = Math.min(1, Math.max(0, strength.k));
   const tile = boxes.find((b) => b.r > 0)?.r ?? 40;
   const R = tile * 4.2;
-  spotlight.style.setProperty('--x', `${pointer.x}px`);
-  spotlight.style.setProperty('--y', `${pointer.y}px`);
+  spotlight.style.setProperty('--x', `${aim.x}px`);
+  spotlight.style.setProperty('--y', `${aim.y}px`);
   spotlight.style.setProperty('--r', `${R * 0.55}px`);
+  spotlight.style.setProperty('--lens', k.toFixed(3));
+
+  let busy = strength.k !== strength.goal || Math.hypot(aim.vx, aim.vy) > 0.5;
   let nearest = -1;
   let nearestD = Infinity;
-  boxes.forEach((b, i) => {
-    if (b.r === 0) return;
-    const dx = b.x - pointer!.x;
-    const dy = b.y - pointer!.y;
+  boxes.forEach((box, i) => {
+    if (box.r === 0) return;
+    const dx = box.x - aim.x;
+    const dy = box.y - aim.y;
     const d = Math.hypot(dx, dy);
     if (d < nearestD) {
       nearestD = d;
       nearest = i;
     }
-    const face = faces[i]!;
-    if (d > R * 1.6) {
-      if (touched.has(i)) {
-        face.style.transform = '';
-        face.style.zIndex = '';
-        touched.delete(i);
-      }
+    const raw = d > R * 1.8 ? 0 : Math.exp(-((d / R) ** 2) * 2.2) * k;
+    const f = raw < 1e-3 ? 0 : raw;
+    const body = bodies[i]!;
+    if (f === 0 && rest(body)) return;
+    // neighbours drift outward so the magnified face has room: a soft magnetic field
+    const push = d < 1 ? 0 : (f * tile * 1.15) / Math.max(d, tile);
+    const gx = dx * push;
+    const gy = dy * push;
+    const gs = 1 + 0.62 * f;
+    [body.x, body.vx] = spring(body.x, body.vx, gx, HALF_LIFE.tile, dt);
+    [body.y, body.vy] = spring(body.y, body.vy, gy, HALF_LIFE.tile, dt);
+    [body.s, body.vs] = spring(body.s, body.vs, gs, HALF_LIFE.tile, dt);
+    if (f === 0 && Math.abs(body.x) + Math.abs(body.y) < 0.05 && Math.abs(body.s - 1) < 5e-4 && Math.abs(body.vs) < 1e-3) {
+      settle(i);
       return;
     }
-    const f = Math.exp(-((d / R) ** 2) * 2.2);
-    const scale = 1 + 0.62 * f;
-    // push neighbours outward so the magnified face has room — a soft magnetic field
-    const push = d < 1 ? 0 : (f * tile * 1.15) / Math.max(d, tile);
-    face.style.transform = `translate3d(${dx * push}px, ${dy * push}px, 0) scale(${scale.toFixed(3)})`;
-    face.style.zIndex = String(3 + Math.round(f * 100));
-    touched.add(i);
+    busy = true;
+    const face = faces[i]!;
+    face.style.transform = `translate3d(${body.x.toFixed(2)}px, ${body.y.toFixed(2)}px, 0) scale(${body.s.toFixed(4)})`;
+    face.style.zIndex = String(1 + Math.round((body.s - 1) * 160));
   });
-  if (nearest >= 0 && nearestD < (boxes[nearest]!.r || 40) * 1.4) {
-    const a = getAvatar(tiles[nearest]!.dataset.id!)!;
-    readout.innerHTML = `<b>${a.id}</b> <span>${a.light} · ${a.setting}</span>`;
-    readout.classList.add('on');
-  } else {
-    readout.classList.remove('on');
-  }
-}
 
+  const hit = strength.goal === 1 && nearest >= 0 && nearestD < (boxes[nearest]!.r || 40) * 1.4;
+  if (hit) {
+    const id = tiles[nearest]!.dataset.id!;
+    if (id !== readoutId) {
+      const a = getAvatar(id)!;
+      readout.innerHTML = `<b>${a.id}</b> <span>${a.light} · ${a.setting}</span>`;
+      readoutId = id;
+    }
+  }
+  readout.classList.toggle('on', hit);
+  readout.style.transform = `translate3d(${(aim.x + origin.left + 16).toFixed(1)}px, ${(aim.y + origin.top + 18).toFixed(1)}px, 0)`;
+
+  if (busy) loop = requestAnimationFrame(tick);
+  else last = 0;
+}
+const wake = () => (loop ||= requestAnimationFrame(tick));
+
+/** Snap everything back without animation (layout is about to change). */
 function resetLens() {
-  touched.forEach((i) => {
-    faces[i]!.style.transform = '';
-    faces[i]!.style.zIndex = '';
-  });
-  touched.clear();
-  stage.classList.remove('is-lit');
+  if (loop) cancelAnimationFrame(loop);
+  loop = 0;
+  last = 0;
+  Object.assign(strength, { k: 0, v: 0, goal: 0 });
+  bodies.forEach((_, i) => settle(i));
+  spotlight.style.setProperty('--lens', '0');
   readout.classList.remove('on');
-  pointer = null;
+  client = null;
 }
 
 function enableLens() {
@@ -158,14 +222,22 @@ function enableLens() {
   stage.addEventListener('pointerenter', measure);
   stage.addEventListener('pointermove', (e) => {
     if (e.pointerType !== 'mouse') return;
-    const origin = stage.getBoundingClientRect();
-    pointer = { x: e.clientX - origin.left, y: e.clientY - origin.top };
-    readout.style.transform = `translate(${e.clientX + 16}px, ${e.clientY + 18}px)`;
-    stage.classList.add('is-lit');
-    raf ||= requestAnimationFrame(frame);
+    const entering = strength.k < 0.02 && strength.goal === 0;
+    client = { x: e.clientX, y: e.clientY };
+    if (entering) {
+      // start the trail at the cursor instead of flying in from the last spot
+      const origin = stage.getBoundingClientRect();
+      Object.assign(aim, { x: e.clientX - origin.left, y: e.clientY - origin.top, vx: 0, vy: 0 });
+    }
+    strength.goal = 1;
+    wake();
   });
-  stage.addEventListener('pointerleave', resetLens);
-  addEventListener('scroll', () => { if (pointer) resetLens(); }, { passive: true });
+  stage.addEventListener('pointerleave', () => {
+    strength.goal = 0; // ease out: faces glide home instead of snapping
+    wake();
+  });
+  // smooth scrolling moves the grid under a still cursor; keep the lens tracking it
+  addEventListener('scroll', () => client && wake(), { passive: true });
 }
 
 /* ── collection filter (View Transitions) ───── */
@@ -180,7 +252,9 @@ function setFilter(filter: string) {
 }
 function applyFilter(filter: string) {
   resetLens();
-  const stageTop = stage.getBoundingClientRect().top + scrollY - 120;
+  const chromeHeight = chrome.getBoundingClientRect().height;
+  const stageTop = stage.getBoundingClientRect().top + scrollY - chromeHeight;
+  const gridBelowFold = stage.getBoundingClientRect().top > innerHeight * 0.6;
   const willShow = (t: HTMLElement) => filter === 'all' || t.dataset.collection === filter;
   // Name only what can be seen before or after, so the rest rides the root cross-fade.
   const before = new Set(tiles.filter((t) => !t.hidden && inView(t)));
@@ -194,7 +268,7 @@ function applyFilter(filter: string) {
   named.forEach((t) => (t.style.viewTransitionName = `t-${t.dataset.id}`));
   withTransition(() => {
     setFilter(filter);
-    if (scrollY > stageTop) scrollTo({ top: stageTop, behavior: 'instant' });
+    if (scrollY > stageTop || gridBelowFold) scrollInstant(stageTop);
   }).then(() => {
     named.forEach((t) => (t.style.viewTransitionName = ''));
     measure();
@@ -247,7 +321,10 @@ function openDetail(a: Avatar, from: HTMLElement | null) {
     if (from) from.style.viewTransitionName = '';
     dImg.style.viewTransitionName = 'detail-face';
     fillDetail(a);
-    if (!dialog.open) dialog.showModal();
+    if (!dialog.open) {
+      lenis?.stop();
+      dialog.showModal();
+    }
   }).then(() => (dImg.style.viewTransitionName = ''));
   track('avatar_open', { avatar_id: a.id, collection: a.collection });
 }
@@ -259,6 +336,7 @@ function closeDetail() {
   withTransition(() => {
     dImg.style.viewTransitionName = '';
     dialog.close();
+    lenis?.start();
     if (face) face.style.viewTransitionName = 'detail-face';
   }).then(() => {
     if (face) face.style.viewTransitionName = '';
@@ -292,6 +370,7 @@ dialog.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowRight') step(1);
   if (e.key === 'ArrowLeft') step(-1);
 });
+dialog.addEventListener('close', () => lenis?.start());
 $('#close').addEventListener('click', closeDetail);
 $('#next').addEventListener('click', () => step(1));
 $('#prev').addEventListener('click', () => step(-1));

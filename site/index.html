@@ -31,14 +31,16 @@
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <header class="bar">
+    <div class="chrome-blur" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <header class="chrome">
       <a class="mark" href="/" aria-label="human-avatar home"><span class="dot" aria-hidden="true"></span>human-avatar</a>
-      <span class="meta">v%VERSION% · CC0 · %COUNT% portraits</span>
+      <nav class="filters" aria-label="Collections"><!--filters--></nav>
       <a class="gh" href="https://github.com/BIAsia/human-avatar" rel="noopener">GitHub ↗</a>
     </header>
 
     <main>
       <section class="hero" aria-labelledby="title">
+        <p class="meta">v%VERSION% · CC0 · %COUNT% portraits</p>
         <h1 id="title"><span>%COUNT% faces.</span> <span class="dim">None of them real.</span></h1>
         <div class="lede">
           <p>A free avatar library of synthetic portraits, <strong>generated with OpenAI's GPT image model</strong> and hand-picked into five collections. Every face is fictional. Use them anywhere: CC0.</p>
@@ -47,8 +49,6 @@
           </button>
         </div>
       </section>
-
-      <nav class="filters" aria-label="Collections"><!--filters--></nav>
 
       <section class="stage" aria-label="All avatars">
         <ul class="grid" id="grid"><!--grid--></ul>
@@ -102,7 +102,7 @@ const avatar = pickAvatar(user.id, { collection: 'everyday' });
       <p>Curated by <a href="https://bymona.dev" rel="noopener">Mona</a> · Released under <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0 1.0</a></p>
     </footer>
 
-    <dialog id="detail" aria-labelledby="detail-id">
+    <dialog id="detail" aria-labelledby="detail-id" data-lenis-prevent>
       <div class="sheet">
         <div class="portrait"><img id="detail-img" alt="" width="1024" height="1024" /></div>
         <div class="info">
